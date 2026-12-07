@@ -2,10 +2,10 @@
   "scheme_id": "icici-small-cap",
   "source_url": "https://groww.in/mutual-funds/icici-prudential-small-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-06T16:35:45+00:00",
+  "fetched_at": "2026-12-07T16:09:25+00:00",
   "html_path": "data/raw/icici-small-cap.html",
   "meta_path": "data/raw/icici-small-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 594882
+  "html_bytes": 594913
 }

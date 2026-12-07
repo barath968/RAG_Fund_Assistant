@@ -113,124 +113,124 @@ NAV by date, 3Y range
 Date
 NAV
 06 Dec 2023
-₹15.39
-26 Dec 2023
+₹15.40
+25 Dec 2023
 ₹15.73
 11 Jan 2024
-₹16.16
-01 Feb 2024
+₹16.27
+31 Jan 2024
 ₹16.42
 19 Feb 2024
-₹16.83
-07 Mar 2024
+₹16.85
+06 Mar 2024
 ₹16.75
 27 Mar 2024
-₹16.47
-16 Apr 2024
+₹16.57
+15 Apr 2024
 ₹16.84
 06 May 2024
-₹17.44
-24 May 2024
+₹17.23
+23 May 2024
 ₹17.99
 11 Jun 2024
-₹18.52
-01 Jul 2024
+₹18.68
+30 Jun 2024
 ₹19.45
 18 Jul 2024
-₹19.79
-06 Aug 2024
+₹19.46
+05 Aug 2024
 ₹19.21
-23 Aug 2024
-₹20.09
-11 Sep 2024
+25 Aug 2024
+₹20.19
+10 Sep 2024
 ₹20.29
-27 Sep 2024
-₹20.88
-17 Oct 2024
+29 Sep 2024
+₹20.72
+16 Oct 2024
 ₹20.21
 05 Nov 2024
-₹19.45
-26 Nov 2024
+₹19.76
+25 Nov 2024
 ₹19.28
 12 Dec 2024
-₹20.05
-01 Jan 2025
+₹20.12
+31 Dec 2024
 ₹19.62
-17 Jan 2025
-₹18.67
-05 Feb 2025
+19 Jan 2025
+₹18.77
+04 Feb 2025
 ₹18.51
-21 Feb 2025
-₹17.35
-13 Mar 2025
+23 Feb 2025
+₹17.17
+12 Mar 2025
 ₹16.84
 01 Apr 2025
-₹17.71
-23 Apr 2025
+₹17.86
+22 Apr 2025
 ₹18.66
 12 May 2025
-₹18.86
-29 May 2025
+₹18.84
+28 May 2025
 ₹19.42
 16 Jun 2025
-₹19.72
-03 Jul 2025
+₹19.65
+02 Jul 2025
 ₹20.15
 21 Jul 2025
-₹20.15
-07 Aug 2025
+₹20.08
+06 Aug 2025
 ₹19.35
-26 Aug 2025
-₹19.54
-15 Sep 2025
+27 Aug 2025
+₹19.37
+14 Sep 2025
 ₹20.00
-01 Oct 2025
-₹19.68
-23 Oct 2025
+02 Oct 2025
+₹19.75
+22 Oct 2025
 ₹20.33
 11 Nov 2025
-₹20.24
-28 Nov 2025
+₹20.37
+27 Nov 2025
 ₹20.32
 16 Dec 2025
-₹20.04
-05 Jan 2026
+₹19.93
+04 Jan 2026
 ₹20.26
 22 Jan 2026
-₹19.33
-11 Feb 2026
+₹19.06
+10 Feb 2026
 ₹20.14
-27 Feb 2026
-₹19.52
-19 Mar 2026
+01 Mar 2026
+₹19.21
+18 Mar 2026
 ₹17.91
 08 Apr 2026
-₹18.71
-28 Apr 2026
+₹18.64
+27 Apr 2026
 ₹19.21
-15 May 2026
-₹18.99
-04 Jun 2026
+17 May 2026
+₹18.90
+03 Jun 2026
 ₹18.85
 22 Jun 2026
-₹19.80
-10 Jul 2026
+₹19.63
+09 Jul 2026
 ₹19.92
 28 Jul 2026
-₹19.67
-14 Aug 2026
+₹19.88
+13 Aug 2026
 ₹20.15
 01 Sep 2026
-₹19.97
-21 Sep 2026
+₹19.82
+20 Sep 2026
 ₹19.64
 08 Oct 2026
-₹18.58
-28 Oct 2026
+₹18.73
+27 Oct 2026
 ₹18.43
 16 Nov 2026
-₹19.99
-04 Dec 2026
+₹20.03
+03 Dec 2026
 ₹20.33
 1M
 6M
@@ -847,7 +847,7 @@ Compare
 Fund management
 AK
 Amar Kalkundrikar
-Sep 2025
+Aug 2025
 - Present
 View details
 Education
@@ -909,8 +909,8 @@ HDFC Manufacturing Fund Direct Growth
 HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Multi Cap Fund Direct Growth
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹20.33.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹20.33.
 The HDFC Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -925,7 +925,7 @@ Rank (total assets)
 Total AUM
 ₹9,33,671.14 Cr
 Date of Incorporation
-10 Dec 1999
+09 Dec 1999
 Phone
 022 – 66316333
 E-mail
@@ -933,7 +933,7 @@ shareholders.relations@hdfcfund.com
 Website
 http://www.hdfcfund.com
 Launch Date
-10 Dec 1999
+09 Dec 1999
 Address
 "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
 Custodian
@@ -979,11 +979,11 @@ The term
 Expense Ratio
 used for HDFC Multi Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 06 Dec 2026...
+The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 07 Dec 2026...
 What is the AUM of HDFC Multi Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Multi Cap Fund Direct Growth is ₹19,080.08Cr as of 06 Dec 2026.
+of HDFC Multi Cap Fund Direct Growth is ₹19,080.08Cr as of 07 Dec 2026.
 How to Redeem HDFC Multi Cap Fund Direct Growth?
 If you want to sell your HDFC Multi Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

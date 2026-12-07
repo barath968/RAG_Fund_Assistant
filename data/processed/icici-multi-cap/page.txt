@@ -124,124 +124,124 @@ NAV by date, 3Y range
 Date
 NAV
 06 Dec 2023
-₹666.13
-26 Dec 2023
+₹669.15
+25 Dec 2023
 ₹687.42
 11 Jan 2024
-₹704.28
-01 Feb 2024
+₹708.90
+31 Jan 2024
 ₹717.71
 19 Feb 2024
-₹747.34
-07 Mar 2024
+₹746.43
+06 Mar 2024
 ₹746.80
 27 Mar 2024
-₹741.08
-16 Apr 2024
+₹743.45
+15 Apr 2024
 ₹755.43
 06 May 2024
-₹769.33
-24 May 2024
+₹763.29
+23 May 2024
 ₹791.79
 11 Jun 2024
-₹809.99
-01 Jul 2024
+₹814.13
+30 Jun 2024
 ₹836.94
 18 Jul 2024
-₹861.01
-06 Aug 2024
+₹849.06
+05 Aug 2024
 ₹850.31
-23 Aug 2024
-₹883.77
-11 Sep 2024
+25 Aug 2024
+₹890.69
+10 Sep 2024
 ₹898.23
-27 Sep 2024
-₹924.37
-17 Oct 2024
+29 Sep 2024
+₹917.62
+16 Oct 2024
 ₹887.63
 05 Nov 2024
-₹871.57
-26 Nov 2024
+₹881.76
+25 Nov 2024
 ₹859.41
 12 Dec 2024
-₹879.72
-01 Jan 2025
+₹881.78
+31 Dec 2024
 ₹850.85
-17 Jan 2025
-₹828.73
-05 Feb 2025
+19 Jan 2025
+₹831.38
+04 Feb 2025
 ₹835.83
-21 Feb 2025
-₹796.20
-13 Mar 2025
+23 Feb 2025
+₹788.06
+12 Mar 2025
 ₹774.59
 01 Apr 2025
-₹811.98
-23 Apr 2025
+₹818.20
+22 Apr 2025
 ₹850.50
 12 May 2025
-₹854.47
-29 May 2025
+₹851.74
+28 May 2025
 ₹877.49
 16 Jun 2025
-₹885.32
-03 Jul 2025
+₹881.40
+02 Jul 2025
 ₹895.71
 21 Jul 2025
-₹898.34
-07 Aug 2025
+₹896.42
+06 Aug 2025
 ₹873.12
-26 Aug 2025
-₹876.61
-15 Sep 2025
+27 Aug 2025
+₹868.34
+14 Sep 2025
 ₹891.70
-01 Oct 2025
-₹874.98
-23 Oct 2025
+02 Oct 2025
+₹879.99
+22 Oct 2025
 ₹899.51
 11 Nov 2025
-₹900.43
-28 Nov 2025
+₹905.62
+27 Nov 2025
 ₹898.96
 16 Dec 2025
-₹884.18
-05 Jan 2026
+₹880.05
+04 Jan 2026
 ₹913.37
 22 Jan 2026
-₹866.45
-11 Feb 2026
+₹854.45
+10 Feb 2026
 ₹917.05
-27 Feb 2026
-₹898.92
-19 Mar 2026
+01 Mar 2026
+₹885.37
+18 Mar 2026
 ₹829.50
 08 Apr 2026
-₹867.95
-28 Apr 2026
+₹868.87
+27 Apr 2026
 ₹921.62
-15 May 2026
-₹924.29
-04 Jun 2026
+17 May 2026
+₹918.00
+03 Jun 2026
 ₹934.21
 22 Jun 2026
-₹971.00
-10 Jul 2026
+₹958.25
+09 Jul 2026
 ₹958.36
 28 Jul 2026
-₹948.47
-14 Aug 2026
+₹960.33
+13 Aug 2026
 ₹979.76
 01 Sep 2026
-₹976.04
-21 Sep 2026
+₹969.86
+20 Sep 2026
 ₹956.43
 08 Oct 2026
-₹895.98
-28 Oct 2026
+₹901.84
+27 Oct 2026
 ₹884.65
 16 Nov 2026
-₹936.45
-04 Dec 2026
+₹935.33
+03 Dec 2026
 ₹940.65
 1M
 6M
@@ -1069,7 +1069,7 @@ Compare
 Fund management
 SD
 Sharmila D'Silva
-Jul 2022
+Jun 2022
 - Present
 View details
 Education
@@ -1142,8 +1142,8 @@ ICICI Prudential Large & Mid Cap Fund Direct Plan Growth
 ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Multi Cap Fund Direct Growth
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 12 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 12 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 04 Dec 2026 is ₹940.65.
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 04 Dec 2026 is ₹940.65.
 The ICICI Prudential Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
@@ -1158,7 +1158,7 @@ Rank (total assets)
 Total AUM
 ₹11,06,099.91 Cr
 Date of Incorporation
-12 Oct 1993
+11 Oct 1993
 Phone
 --
 E-mail
@@ -1166,7 +1166,7 @@ E-mail
 Website
 http://www.icicipruamc.com
 Launch Date
-12 Oct 1993
+11 Oct 1993
 Address
 One BKC , A Wing ,13th Floor, Bandra Kurla Complex, Mumbai 400051
 Custodian

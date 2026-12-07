@@ -124,124 +124,124 @@ NAV by date, 3Y range
 Date
 NAV
 06 Dec 2023
-₹11.82
-22 Dec 2023
-₹11.88
+₹11.79
+25 Dec 2023
+₹11.85
 11 Jan 2024
-₹11.39
+₹11.37
 31 Jan 2024
-₹11.40
-16 Feb 2024
-₹11.34
-07 Mar 2024
-₹11.52
+₹11.29
+19 Feb 2024
+₹11.29
+10 Mar 2024
+₹11.63
 27 Mar 2024
-₹11.71
+₹11.77
 18 Apr 2024
-₹13.27
-08 May 2024
-₹12.94
-28 May 2024
-₹14.70
-13 Jun 2024
-₹14.03
-03 Jul 2024
-₹14.14
-22 Jul 2024
-₹14.01
-07 Aug 2024
-₹12.62
-27 Aug 2024
-₹13.56
-12 Sep 2024
 ₹13.18
-01 Oct 2024
+08 May 2024
+₹13.06
+28 May 2024
+₹14.95
+13 Jun 2024
+₹13.95
+03 Jul 2024
 ₹14.21
-21 Oct 2024
+22 Jul 2024
+₹13.64
+07 Aug 2024
+₹12.51
+27 Aug 2024
+₹13.48
+12 Sep 2024
+₹13.57
+02 Oct 2024
+₹14.31
+20 Oct 2024
 ₹15.33
 07 Nov 2024
-₹14.29
+₹14.42
 27 Nov 2024
-₹14.02
-16 Dec 2024
+₹13.82
+15 Dec 2024
 ₹14.12
 02 Jan 2025
-₹13.73
+₹13.88
 20 Jan 2025
-₹14.19
-06 Feb 2025
+₹14.21
+05 Feb 2025
 ₹14.87
-25 Feb 2025
-₹15.04
+26 Feb 2025
+₹14.86
 17 Mar 2025
-₹15.64
-04 Apr 2025
+₹15.76
+03 Apr 2025
 ₹14.54
-25 Apr 2025
-₹15.31
+27 Apr 2025
+₹15.08
 15 May 2025
-₹14.87
-03 Jun 2025
+₹14.97
+02 Jun 2025
 ₹15.70
 19 Jun 2025
-₹16.86
-08 Jul 2025
+₹16.70
+07 Jul 2025
 ₹16.84
-24 Jul 2025
+23 Jul 2025
 ₹17.95
 11 Aug 2025
-₹17.71
-01 Sep 2025
+₹17.69
+31 Aug 2025
 ₹19.16
-18 Sep 2025
+17 Sep 2025
 ₹19.87
 07 Oct 2025
-₹23.33
-28 Oct 2025
+₹23.81
+27 Oct 2025
 ₹21.50
-14 Nov 2025
+13 Nov 2025
 ₹24.60
 02 Dec 2025
-₹26.57
-19 Dec 2025
+₹27.24
+18 Dec 2025
 ₹30.97
-07 Jan 2026
+06 Jan 2026
 ₹37.60
 27 Jan 2026
-₹51.18
-13 Feb 2026
+₹53.50
+12 Feb 2026
 ₹37.28
-05 Mar 2026
+04 Mar 2026
 ₹39.72
-23 Mar 2026
+22 Mar 2026
 ₹30.75
-13 Apr 2026
+12 Apr 2026
 ₹36.02
-30 Apr 2026
+29 Apr 2026
 ₹36.39
-19 May 2026
+18 May 2026
 ₹40.58
-08 Jun 2026
+07 Jun 2026
 ₹36.58
-24 Jun 2026
+23 Jun 2026
 ₹34.14
-13 Jul 2026
+12 Jul 2026
 ₹33.22
-30 Jul 2026
+29 Jul 2026
 ₹33.12
-17 Aug 2026
+16 Aug 2026
 ₹35.80
-02 Sep 2026
+01 Sep 2026
 ₹34.61
-22 Sep 2026
+21 Sep 2026
 ₹35.31
-09 Oct 2026
+08 Oct 2026
 ₹33.56
-28 Oct 2026
+27 Oct 2026
 ₹29.41
-17 Nov 2026
+16 Nov 2026
 ₹25.70
-04 Dec 2026
+03 Dec 2026
 ₹22.91
 1M
 6M
@@ -359,7 +359,7 @@ Check past data
 Fund management
 AJB
 Ashwini Jemin Bharucha
-Nov 2025
+Oct 2025
 - Present
 View details
 Education
@@ -395,7 +395,7 @@ ICICI Prudential Nifty Midcap 150 Index Fund Direct Growth
 ICICI Prudential Silver ETF FoF Direct Growth
 VA
 Venus Ahuja
-Nov 2025
+Oct 2025
 - Present
 View details
 Education
@@ -513,8 +513,8 @@ ICICI Prudential BSE 500 ETF FOF Direct Growth
 ICICI Prudential Nifty Midcap 150 Index Fund Direct Growth
 ICICI Prudential Silver ETF FoF Direct Growth
 About ICICI Prudential Silver ETF FoF Direct Growth
-ICICI Prudential Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 12 Oct 1993. Ashwini Jemin Bharucha is the Current Fund Manager of ICICI Prudential Silver ETF FoF Direct Growth fund. The fund c
-ICICI Prudential Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 12 Oct 1993. Ashwini Jemin Bharucha is the Current Fund Manager of ICICI Prudential Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 04 Dec 2026 is ₹22.91.
+ICICI Prudential Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Ashwini Jemin Bharucha is the Current Fund Manager of ICICI Prudential Silver ETF FoF Direct Growth fund. The fund c
+ICICI Prudential Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Ashwini Jemin Bharucha is the Current Fund Manager of ICICI Prudential Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 04 Dec 2026 is ₹22.91.
 The ICICI Prudential Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% If redeemed within 15 days.
 ...Read more
 Investment Objective
@@ -529,7 +529,7 @@ Rank (total assets)
 Total AUM
 ₹11,06,099.91 Cr
 Date of Incorporation
-12 Oct 1993
+11 Oct 1993
 Phone
 --
 E-mail
@@ -537,7 +537,7 @@ E-mail
 Website
 http://www.icicipruamc.com
 Launch Date
-12 Oct 1993
+11 Oct 1993
 Address
 One BKC , A Wing ,13th Floor, Bandra Kurla Complex, Mumbai 400051
 Custodian
@@ -580,11 +580,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Silver ETF FoF Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Silver ETF FoF Direct Growth is 0.20% as of 06 Dec 2026...
+The Expense Ratio of ICICI Prudential Silver ETF FoF Direct Growth is 0.20% as of 07 Dec 2026...
 What is the AUM of ICICI Prudential Silver ETF FoF Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Silver ETF FoF Direct Growth is ₹5,183.69Cr as of 06 Dec 2026.
+of ICICI Prudential Silver ETF FoF Direct Growth is ₹5,183.69Cr as of 07 Dec 2026.
 How to Redeem ICICI Prudential Silver ETF FoF Direct Growth?
 If you want to sell your ICICI Prudential Silver ETF FoF Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

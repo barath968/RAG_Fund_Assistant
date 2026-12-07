@@ -113,124 +113,124 @@ NAV by date, 3Y range
 Date
 NAV
 06 Dec 2023
-₹126.17
-26 Dec 2023
+₹126.22
+25 Dec 2023
 ₹127.96
 11 Jan 2024
-₹131.95
-01 Feb 2024
+₹132.88
+31 Jan 2024
 ₹136.90
 19 Feb 2024
-₹136.96
-07 Mar 2024
+₹136.78
+06 Mar 2024
 ₹134.52
 27 Mar 2024
-₹131.93
-16 Apr 2024
+₹132.27
+15 Apr 2024
 ₹137.83
 06 May 2024
-₹139.14
-24 May 2024
+₹137.47
+23 May 2024
 ₹141.50
 11 Jun 2024
-₹145.02
-01 Jul 2024
+₹146.34
+30 Jun 2024
 ₹151.48
 18 Jul 2024
-₹154.21
-06 Aug 2024
+₹150.82
+05 Aug 2024
 ₹150.56
-23 Aug 2024
-₹159.51
-11 Sep 2024
+25 Aug 2024
+₹159.11
+10 Sep 2024
 ₹160.67
-27 Sep 2024
-₹160.15
-17 Oct 2024
+29 Sep 2024
+₹160.25
+16 Oct 2024
 ₹159.66
 05 Nov 2024
-₹158.42
-26 Nov 2024
+₹160.95
+25 Nov 2024
 ₹155.40
 12 Dec 2024
-₹164.40
-01 Jan 2025
+₹163.46
+31 Dec 2024
 ₹158.76
-17 Jan 2025
-₹150.53
-05 Feb 2025
+19 Jan 2025
+₹150.64
+04 Feb 2025
 ₹146.18
-21 Feb 2025
-₹136.39
-13 Mar 2025
+23 Feb 2025
+₹134.77
+12 Mar 2025
 ₹128.81
 01 Apr 2025
-₹137.59
-23 Apr 2025
+₹138.12
+22 Apr 2025
 ₹143.21
 12 May 2025
-₹143.08
-29 May 2025
+₹144.82
+28 May 2025
 ₹153.31
 16 Jun 2025
-₹156.69
-03 Jul 2025
+₹155.62
+02 Jul 2025
 ₹161.61
 21 Jul 2025
-₹163.18
-07 Aug 2025
+₹162.89
+06 Aug 2025
 ₹158.57
-26 Aug 2025
-₹160.04
-15 Sep 2025
+27 Aug 2025
+₹158.68
+14 Sep 2025
 ₹163.29
-01 Oct 2025
-₹159.71
-23 Oct 2025
+02 Oct 2025
+₹160.87
+22 Oct 2025
 ₹162.46
 11 Nov 2025
-₹162.24
-28 Nov 2025
+₹163.35
+27 Nov 2025
 ₹160.65
 16 Dec 2025
-₹157.34
-05 Jan 2026
+₹156.50
+04 Jan 2026
 ₹159.67
 22 Jan 2026
-₹150.71
-11 Feb 2026
+₹148.82
+10 Feb 2026
 ₹157.94
-27 Feb 2026
-₹153.00
-19 Mar 2026
+01 Mar 2026
+₹150.04
+18 Mar 2026
 ₹140.19
 08 Apr 2026
-₹145.99
-28 Apr 2026
+₹145.59
+27 Apr 2026
 ₹151.64
-15 May 2026
-₹151.18
-04 Jun 2026
+17 May 2026
+₹149.37
+03 Jun 2026
 ₹152.20
 22 Jun 2026
-₹159.65
-10 Jul 2026
+₹158.00
+09 Jul 2026
 ₹160.27
 28 Jul 2026
-₹159.13
-14 Aug 2026
+₹161.02
+13 Aug 2026
 ₹162.28
 01 Sep 2026
-₹160.97
-21 Sep 2026
+₹160.42
+20 Sep 2026
 ₹160.56
 08 Oct 2026
-₹153.73
-28 Oct 2026
+₹154.45
+27 Oct 2026
 ₹150.90
 16 Nov 2026
 ₹155.89
-04 Dec 2026
+03 Dec 2026
 ₹156.46
 1M
 6M
@@ -747,7 +747,7 @@ HDFC Retirement Fund Hybrid Debt Plan Direct Growth
 HDFC Children's Fund Direct Plan
 GA
 Gopal Agrawal
-Sep 2026
+Aug 2026
 - Present
 View details
 Education
@@ -766,7 +766,7 @@ HDFC Retirement Fund Hybrid Debt Plan Direct Growth
 HDFC Dividend Yield Fund Direct Growth
 HB
 Harish Bihani
-Dec 2026
+Nov 2026
 - Present
 View details
 Education
@@ -776,8 +776,8 @@ Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI P
 Also manages these schemes
 HDFC Small Cap Fund Direct Growth
 About HDFC Small Cap Fund Direct Growth
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 10 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹156.46.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 04 Dec 2026 is ₹156.46.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -792,7 +792,7 @@ Rank (total assets)
 Total AUM
 ₹9,33,671.14 Cr
 Date of Incorporation
-10 Dec 1999
+09 Dec 1999
 Phone
 022 – 66316333
 E-mail
@@ -800,7 +800,7 @@ shareholders.relations@hdfcfund.com
 Website
 http://www.hdfcfund.com
 Launch Date
-10 Dec 1999
+09 Dec 1999
 Address
 "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
 Custodian
@@ -837,11 +837,11 @@ The term
 Expense Ratio
 used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 06 Dec 2026...
+The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 07 Dec 2026...
 What is the AUM of HDFC Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Small Cap Fund Direct Growth is ₹38,960.36Cr as of 06 Dec 2026.
+of HDFC Small Cap Fund Direct Growth is ₹38,960.36Cr as of 07 Dec 2026.
 How to Redeem HDFC Small Cap Fund Direct Growth?
 If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundFacts</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'warning': '#6E4600',
+            'on-warning': '#FFFFFF',
+            'warning-container': '#FFF4E0',
+            'on-warning-container': '#4A2E00',
+            'info': '#0F4C5C',
+            'on-info': '#FFFFFF',
+            'info-container': '#E6F2F5',
+            'on-info-container': '#003441',
+            'light-primary': '#003441',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#0F4C5C',
+            'light-on-primary-container': '#E0F4FD',
+            'light-secondary': '#4E6168',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#CFE3EB',
+            'light-on-secondary-container': '#21333A',
+            'light-tertiary': '#482700',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#FFEEE0',
+            'light-on-tertiary-container': '#492901',
+            'light-error': '#93000A',
+            'light-on-error': '#FFFFFF',
+            'light-error-container': '#FFEDEA',
+            'light-on-error-container': '#690005',
+            'light-background': '#FAF9F6',
+            'light-on-background': '#191C1D',
+            'light-surface': '#FAF9F6',
+            'light-surface-dim': '#E6E4DF',
+            'light-surface-bright': '#FFFFFF',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F4F2ED',
+            'light-surface-container': '#EDEBE5',
+            'light-surface-container-high': '#E6E4DD',
+            'light-surface-container-highest': '#DFDDD6',
+            'light-on-surface': '#191C1D',
+            'light-surface-variant': '#DCE4E7',
+            'light-on-surface-variant': '#40484B',
+            'light-outline': '#70787C',
+            'light-outline-variant': '#C8CFD2',
+            'light-inverse-surface': '#2E3132',
+            'light-inverse-on-surface': '#F0F1F2',
+            'light-inverse-primary': '#9ACEE1',
+          },
+          borderRadius: {
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          fontFamily: {
+            'display': ['"Crimson Pro"', 'Georgia', 'serif'],
+            'headline': ['"Crimson Pro"', 'Georgia', 'serif'],
+            'title': ['"Lato"', 'system-ui', 'sans-serif'],
+            'body': ['"Lato"', 'system-ui', 'sans-serif'],
+            'label': ['"Lato"', 'system-ui', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'ui-monospace', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+            'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+            'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+          },
+          transitionDuration: {
+            'state-change': '120ms',
+            'message-enter': '220ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'message-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+          keyframes: {
+            'msg-in': {
+              '0%': { opacity: '0', transform: 'translateY(6px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'msg-in': 'msg-in 220ms cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&family=Lato:wght@400;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    #thread-messages { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Sidebar: brand row aligns with main header; chats align with main content -->
+    <aside class="hidden md:flex md:w-60 shrink-0 flex-col border-r border-light-outline-variant bg-light-surface-container-low min-h-screen">
+      <div class="h-[57px] px-4 flex items-center gap-2.5 border-b border-light-outline-variant bg-light-surface shrink-0">
+        <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+        </div>
+        <span class="font-headline text-headline-md text-light-on-surface">FundFacts</span>
+      </div>
+      <div class="h-[37px] border-b border-light-outline-variant bg-light-surface-container-low shrink-0" aria-hidden="true"></div>
+      <div class="p-3 flex flex-col gap-2 flex-1 min-h-0">
+        <button id="new-chat-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">add</span>
+          <span class="font-label text-label-lg">New chat</span>
+        </button>
+        <nav id="thread-list" aria-label="Chats" class="flex-1 flex flex-col gap-1 overflow-y-auto"></nav>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-h-screen min-w-0">
+      <div class="sticky top-0 z-20 flex flex-col">
+        <header class="h-[57px] bg-light-surface border-b border-light-outline-variant px-4 sm:px-6 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3 min-w-0">
+            <button id="mobile-sidebar-btn" type="button" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest" aria-label="Open chats">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+            </button>
+            <div class="md:hidden flex items-center gap-2.5 min-w-0">
+              <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+              </div>
+              <span class="font-headline text-headline-md text-light-on-surface">FundFacts</span>
+            </div>
+          </div>
+          <button id="open-about-btn" type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[17px] text-light-primary shrink-0" aria-hidden="true">info</span>
+            <span class="font-label text-label-md">About</span>
+          </button>
+        </header>
+
+        <div role="region" aria-label="Disclaimer" class="h-[37px] w-full px-4 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-center">
+          <p class="font-label text-label-sm text-light-on-surface-variant">Facts-only. No investment advice.</p>
+        </div>
+      </div>
+
+      <main class="flex-1 flex flex-col items-center justify-between px-4 sm:px-6 py-6 sm:py-8">
+        <div id="chat-container" class="w-full max-w-2xl flex-1 flex flex-col justify-center min-h-0">
+
+          <section id="welcome-state" aria-label="Welcome" class="flex flex-col gap-6 py-4">
+            <div class="flex flex-col gap-2">
+              <h1 class="font-display text-[28px] leading-[34px] sm:text-display-lg text-light-on-surface text-balance">
+                Ask factual mutual fund questions
+              </h1>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+                Expense ratio, exit load, SIP, and other scheme facts — with a source link.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <div class="flex flex-col gap-2">
+                <button type="button" class="example-chip w-full text-left rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 flex items-center justify-between gap-3 hover:bg-light-surface-container-low hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change" data-example-query="What is the expense ratio of HDFC Large Cap Fund Direct Growth?">
+                  <span class="font-body text-body-md text-light-on-surface">What is the expense ratio of HDFC Large Cap Fund Direct Growth?</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </button>
+                <button type="button" class="example-chip w-full text-left rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 flex items-center justify-between gap-3 hover:bg-light-surface-container-low hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change" data-example-query="What is the exit load for ICICI Prudential Mid Cap Direct Plan Growth?">
+                  <span class="font-body text-body-md text-light-on-surface">What is the exit load for ICICI Prudential Mid Cap Direct Plan Growth?</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </button>
+                <button type="button" class="example-chip w-full text-left rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 flex items-center justify-between gap-3 hover:bg-light-surface-container-low hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change" data-example-query="What is the minimum SIP amount for HDFC Small Cap Fund Direct Growth?">
+                  <span class="font-body text-body-md text-light-on-surface">What is the minimum SIP amount for HDFC Small Cap Fund Direct Growth?</span>
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <div id="thread-messages" class="hidden flex-col gap-6 py-4 overflow-y-auto" aria-live="polite"></div>
+        </div>
+
+        <div class="w-full max-w-2xl pt-4 sticky bottom-0 bg-light-surface pb-2">
+          <form id="composer-form">
+            <label for="query-input" class="sr-only">Ask a question</label>
+            <div class="flex items-center gap-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-1.5 focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary/20 shadow-sm">
+              <input id="query-input" type="text" autocomplete="off" placeholder="Ask about a covered scheme…" class="flex-1 border-0 bg-transparent px-3 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 focus:outline-none">
+              <button id="send-btn" type="submit" aria-label="Send" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change shrink-0 disabled:opacity-50">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_upward</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="mobile-threads" class="md:hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface p-0 max-w-sm w-[90%] backdrop:bg-light-on-surface/40">
+    <header class="px-4 py-3 border-b border-light-outline-variant flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">menu_book</span>
+        </div>
+        <span class="font-headline text-title-md text-light-on-surface">FundFacts</span>
+      </div>
+      <button id="close-mobile-threads" type="button" aria-label="Close" class="w-8 h-8 rounded hover:bg-light-surface-container inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="p-3">
+      <button id="new-chat-btn-mobile" type="button" class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface mb-3">
+        <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">add</span>
+        <span class="font-label text-label-lg">New chat</span>
+      </button>
+      <div id="thread-list-mobile" class="flex flex-col gap-1 max-h-72 overflow-y-auto"></div>
+    </div>
+  </dialog>
+
+  <dialog id="about-modal" aria-labelledby="about-title" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface p-0 max-w-lg w-[min(100%,32rem)] max-h-[85vh] overflow-y-auto backdrop:bg-light-on-surface/40">
+    <header class="px-6 py-4 border-b border-light-outline-variant flex items-start justify-between gap-4 sticky top-0 bg-light-surface-container-lowest z-10">
+      <div>
+        <h2 id="about-title" class="font-headline text-headline-md text-light-on-surface">About FundFacts</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">How this assistant works</p>
+      </div>
+      <button id="close-about-x" type="button" aria-label="Close" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="p-6 flex flex-col gap-5">
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">Purpose</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+          Answers factual questions about a fixed set of mutual fund schemes using stored public Groww scheme-page data. It does not give investment advice or recommend funds.
+        </p>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">What you can ask</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+          Expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark, AUM, NAV, tax, stamp duty, fund manager, and ISIN — when available in the corpus.
+        </p>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">Covered schemes</h3>
+        <div id="covered-schemes" class="mt-2 grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">What it refuses</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+          Advice, comparisons, and return calculations. Those get a short refusal and an AMFI or SEBI education link.
+        </p>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">Privacy</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+          Do not enter PAN, Aadhaar, account numbers, OTP, email, or phone. Personal identifiers are blocked and not stored. No account or login.
+        </p>
+      </div>
+      <div>
+        <h3 class="font-title text-title-md text-light-on-surface mb-1">Answers</h3>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+          Factual replies are short (up to 3 sentences), include one Groww source link, and a last-updated date from the indexed corpus.
+        </p>
+      </div>
+    </div>
+    <footer class="px-6 py-3.5 border-t border-light-outline-variant bg-light-surface-container-low flex justify-end sticky bottom-0">
+      <button id="close-about-btn" type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+        Close
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Relative paths: work on Vercel (static root) and FastAPI (/app.js, /config.js routes). -->
+  <script src="./config.js"></script>
+  <script src="./app.js?v=4" defer></script>
+</body>
+</html>

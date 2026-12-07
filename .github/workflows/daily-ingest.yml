@@ -1,0 +1,127 @@
+# P6 Task 1 — Daily Groww corpus refresh
+# Cron 30 4 * * * UTC = 10:00 IST. Manual runs: Actions → this workflow → Run workflow.
+name: Daily Groww corpus ingest
+
+on:
+  schedule:
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright Chromium
+        run: |
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Run offline ingest pipeline
+        env:
+          CHROMA_PATH: data/chroma
+          EMBEDDING_MODEL: BAAI/bge-small-en-v1.5
+          # HF / sentence-transformers cache (embedding model download on cold runners)
+          HF_HOME: ${{ runner.temp }}/hf-home
+        run: python -m src.ingest.run_all
+
+      - name: Commit refreshed corpus artifacts
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Commit text/JSON corpus used for deploy rebuild.
+          # data/chroma/ stays gitignored (binary; rebuild with --from-stage index on PaaS volume).
+          git add data/raw data/processed data/chunks data/manifest
+
+          DATE="$(date -u +%Y-%m-%d)"
+          if git diff --staged --quiet; then
+            echo "No corpus changes to commit."
+          else
+            git commit -m "chore(ingest): daily corpus refresh ${DATE}"
+            git push
+          fi
+
+      - name: Open or comment on ingest-failure issue
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = '[ingest-failure] Daily Groww corpus refresh failed';
+            const runUrl = `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`;
+            const body = [
+              'The daily Groww corpus ingest workflow failed.',
+              '',
+              `**Run:** ${runUrl}`,
+              `**Workflow:** \`${process.env.GITHUB_WORKFLOW}\``,
+              `**Ref:** \`${process.env.GITHUB_REF_NAME}\``,
+              '',
+              'Last-good committed corpus was left unchanged (no partial commit on failure).',
+              'Do not invent facts — fix fetch/parse/verify, then re-run via Actions → **Daily Groww corpus ingest** → **Run workflow**.',
+            ].join('\n');
+
+            const label = 'ingest-failure';
+            try {
+              await github.rest.issues.getLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: label,
+              });
+            } catch (err) {
+              await github.rest.issues.createLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: label,
+                color: 'B60205',
+                description: 'Daily Groww corpus ingest failures',
+              });
+            }
+
+            const listed = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: label,
+              per_page: 20,
+            });
+            const existing = listed.data.find((issue) => issue.title === title);
+
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+                labels: [label],
+              });
+            }

@@ -1,0 +1,22 @@
+# Recommended: Python 3.11–3.13. System Python 3.14 may lack binary wheels.
+
+# P0 foundation
+python-dotenv>=1.0.1,<2.0.0
+PyYAML>=6.0.2,<7.0.0
+pytest>=8.3.0,<9.0.0
+
+# P1 ingest (BeautifulSoup uses stdlib html.parser; no lxml required)
+playwright>=1.49.0,<2.0.0
+beautifulsoup4>=4.12.3,<5.0.0
+
+# P1/P2 embeddings + vector store
+sentence-transformers>=3.3.0,<4.0.0
+chromadb>=1.0.0,<2.0.0
+
+# P2 generation
+groq>=0.13.0,<1.0.0
+
+# P4 app / UI
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.32.0,<1.0.0
+streamlit>=1.40.0,<2.0.0

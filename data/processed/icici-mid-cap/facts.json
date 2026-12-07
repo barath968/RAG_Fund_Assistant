@@ -1,0 +1,32 @@
+{
+  "scheme_id": "icici-mid-cap",
+  "scheme_name": "ICICI Prudential Mid Cap Direct Plan Growth",
+  "amc": "icici",
+  "category": "Mid Cap",
+  "source_url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth",
+  "fetched_at": "2026-12-06T16:35:36+00:00",
+  "parsed_at": "2026-12-06T16:47:02+00:00",
+  "facts": {
+    "expense_ratio": "0.85%",
+    "exit_load": "Exit load of 1% if redeemed within 1 year.",
+    "min_sip": "₹100",
+    "lock_in": "No lock-in period",
+    "riskometer": "Very High Risk",
+    "benchmark": "NIFTY Midcap 150 Total Return Index",
+    "fund_size": "₹7,695.30 Cr",
+    "statement_process": null,
+    "nav": "₹380.20",
+    "nav_date": "04-Dec-2026",
+    "isin": "INF109K011N7",
+    "fund_manager": "Sharmila D'Silva, Lalit Kumar",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "min_lumpsum": "₹5000"
+  },
+  "missing_fields": [
+    "statement_process"
+  ],
+  "page_txt": "data/processed/icici-mid-cap/page.txt",
+  "parse_status": "ok",
+  "error": null
+}

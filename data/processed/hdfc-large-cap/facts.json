@@ -1,0 +1,32 @@
+{
+  "scheme_id": "hdfc-large-cap",
+  "scheme_name": "HDFC Large Cap Fund Direct Growth",
+  "amc": "hdfc",
+  "category": "Large Cap",
+  "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "fetched_at": "2026-12-06T16:35:13+00:00",
+  "parsed_at": "2026-12-06T16:47:01+00:00",
+  "facts": {
+    "expense_ratio": "0.81%",
+    "exit_load": "Exit load of 1% if redeemed within 1 year",
+    "min_sip": "₹100",
+    "lock_in": "No lock-in period",
+    "riskometer": "Very High Risk",
+    "benchmark": "NIFTY 100 Total Return Index",
+    "fund_size": "₹37,466.30 Cr",
+    "statement_process": null,
+    "nav": "₹1,286.99",
+    "nav_date": "04-Dec-2026",
+    "isin": "INF179K01YV8",
+    "fund_manager": "Rahul Baijal, Dhruv Muchhal",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "min_lumpsum": "₹100"
+  },
+  "missing_fields": [
+    "statement_process"
+  ],
+  "page_txt": "data/processed/hdfc-large-cap/page.txt",
+  "parse_status": "ok",
+  "error": null
+}

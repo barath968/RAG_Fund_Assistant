@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundFacts — About &amp; Scope Panel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#6E4600',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF4E0',
+        'on-warning-container': '#4A2E00',
+        'info': '#0F4C5C',
+        'on-info': '#FFFFFF',
+        'info-container': '#E6F2F5',
+        'on-info-container': '#003441',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#E0F4FD',
+        'light-secondary': '#4E6168',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFE3EB',
+        'light-on-secondary-container': '#21333A',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEE0',
+        'light-on-tertiary-container': '#492901',
+        'light-error': '#93000A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEA',
+        'light-on-error-container': '#690005',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#191C1D',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#E6E4DF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2ED',
+        'light-surface-container': '#EDEBE5',
+        'light-surface-container-high': '#E6E4DD',
+        'light-surface-container-highest': '#DFDDD6',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C8CFD2',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#DCF5FF',
+        'dark-secondary': '#B6CAD2',
+        'dark-on-secondary': '#21333A',
+        'dark-secondary-container': '#394C53',
+        'dark-on-secondary-container': '#D2E6EE',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFEEE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'message-enter': '220ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'message-enter': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'message-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Background Shell (Dimmed behind modal scrim) -->
+    <aside class="hidden md:flex md:w-64 shrink-0 flex-col border-r border-light-outline-variant bg-light-surface-container-low min-h-[1024px]" aria-hidden="true" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-4 border-b border-light-outline-variant flex items-center justify-between">
+        <span class="font-label text-label-sm text-light-on-surface uppercase tracking-wider">Session threads</span>
+        <span class="font-mono text-mono-sm text-light-on-surface">Local only</span>
+      </div>
+      <div class="p-3">
+        <div class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-[18px] text-light-primary">add</span>
+          <span class="font-label text-label-lg">New chat</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-h-[1024px]" aria-hidden="true" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <header class="bg-light-surface border-b border-light-outline-variant px-6 py-3.5 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]">menu_book</span>
+          </div>
+          <span class="font-headline text-headline-md text-light-on-surface">FundFacts</span>
+        </div>
+      </header>
+      <div class="w-full px-4 py-2 bg-light-surface-container-low border-b border-light-outline-variant text-center">
+        <p class="font-label text-label-sm text-light-on-surface">
+          Facts-only. No investment advice. Answers are retrieved from public Groww scheme pages.
+        </p>
+      </div>
+    </div>
+
+    <!-- Scrim + Centered About & Scope Panel -->
+    <div class="fixed inset-0 z-30 bg-light-on-surface/40 flex items-center justify-center p-6">
+      <section role="dialog" aria-modal="true" aria-labelledby="about-panel-title" class="w-full max-w-xl rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface flex flex-col overflow-hidden">
+        <header class="px-6 py-4 border-b border-light-outline-variant flex items-start justify-between gap-4">
+          <div>
+            <h1 id="about-panel-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              About &amp; Scope
+            </h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+              What FundFacts covers, what it refuses, and how citations work
+            </p>
+          </div>
+          <!-- COMPONENT: button-icon-ghost -->
+          <button data-component-id="button-icon-ghost" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close About and Scope" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <div class="p-6 flex flex-col gap-5">
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-title text-title-md text-light-on-surface flex items-center gap-2" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">verified</span>
+              <span>Covered schemes &amp; facts</span>
+            </h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Answers objective queries (expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark, AUM, NAV, tax, stamp duty, fund manager, ISIN) for 10 Direct Growth plans: HDFC (Mid Cap, Small Cap, Large Cap, Silver ETF FoF, Multi Cap) and ICICI Prudential (Mid Cap, Small Cap, Large Cap, Silver ETF FoF, Multi Cap).
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-title text-title-md text-light-on-surface flex items-center gap-2" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">policy</span>
+              <span>What it refuses</span>
+            </h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Does not give investment advice, suitability recommendations, fund-to-fund comparisons, or return calculations. Advisory questions are redirected to AMFI or SEBI investor education resources.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-title text-title-md text-light-on-surface flex items-center gap-2" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">shield</span>
+              <span>Privacy &amp; zero-account policy</span>
+            </h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              No login, signup, or portfolio tracking. Personal identifiers (PAN, Aadhaar, account numbers, OTP, email, phone) are hard-blocked and never stored.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-title text-title-md text-light-on-surface flex items-center gap-2" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">link</span>
+              <span>Citation policy</span>
+            </h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Every factual answer is capped at 3 sentences, cites exactly one public Groww scheme URL, and displays the source freshness date.
+            </p>
+          </div>
+        </div>
+
+        <footer class="px-6 py-3.5 border-t border-light-outline-variant bg-light-surface-container-low flex justify-end">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">Back to chat</span>
+          </button>
+        </footer>
+      </section>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,32 @@
+{
+  "scheme_id": "hdfc-small-cap",
+  "scheme_name": "HDFC Small Cap Fund Direct Growth",
+  "amc": "hdfc",
+  "category": "Small Cap",
+  "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+  "fetched_at": "2026-12-06T16:35:06+00:00",
+  "parsed_at": "2026-12-06T16:47:01+00:00",
+  "facts": {
+    "expense_ratio": "0.64%",
+    "exit_load": "Exit load of 1% if redeemed within 1 year",
+    "min_sip": "₹100",
+    "lock_in": "No lock-in period",
+    "riskometer": "Very High Risk",
+    "benchmark": "BSE 250 SmallCap Total Return Index",
+    "fund_size": "₹38,960.36 Cr",
+    "statement_process": null,
+    "nav": "₹156.46",
+    "nav_date": "04-Dec-2026",
+    "isin": "INF179KA1RW5",
+    "fund_manager": "Chirag Setalvad, Gopal Agrawal, Harish Bihani",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "min_lumpsum": "₹100"
+  },
+  "missing_fields": [
+    "statement_process"
+  ],
+  "page_txt": "data/processed/hdfc-small-cap/page.txt",
+  "parse_status": "ok",
+  "error": null
+}

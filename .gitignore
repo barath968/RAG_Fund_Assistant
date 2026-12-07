@@ -1,0 +1,40 @@
+# Environment / secrets (never commit API keys)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# P6: track Groww corpus text artifacts so daily Actions can commit refreshes.
+# data/raw/, data/processed/, data/chunks/, data/manifest/ are committed.
+#
+# Chroma stays local/CI-only (binary HNSW); rebuild on deploy or with:
+#   python -m src.ingest.run_all --from-stage index
+data/chroma/**
+!data/chroma/.gitkeep
+
+# Large model / HF caches if created under the repo
+.cache/
+**/hf-home/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

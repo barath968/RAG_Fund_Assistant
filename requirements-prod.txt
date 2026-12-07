@@ -1,0 +1,16 @@
+# Production API image (Railway). No Playwright / Streamlit / pytest.
+# Ingest fetch stays on GitHub Actions with full requirements.txt.
+
+python-dotenv>=1.0.1,<2.0.0
+PyYAML>=6.0.2,<7.0.0
+
+# Embeddings + vector store (ask path)
+sentence-transformers>=3.3.0,<4.0.0
+chromadb>=1.0.0,<2.0.0
+
+# Generation
+groq>=0.13.0,<1.0.0
+
+# App
+fastapi>=0.115.0,<1.0.0
+uvicorn>=0.32.0,<1.0.0

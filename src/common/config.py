@@ -38,10 +38,19 @@ class Settings:
 
 
 def parse_cors_origins(raw: str | None) -> tuple[str, ...]:
-    """Parse comma-separated CORS origins; empty/whitespace → no CORS middleware."""
+    """Parse comma-separated CORS origins; empty/whitespace → no CORS middleware.
+
+    Strips whitespace, surrounding quotes, and trailing slashes so dashboard
+    paste mistakes (e.g. https://app.vercel.app/) still match browser Origin.
+    """
     if not raw or not raw.strip():
         return ()
-    return tuple(origin.strip() for origin in raw.split(",") if origin.strip())
+    origins: list[str] = []
+    for part in raw.split(","):
+        origin = part.strip().strip("\"'").rstrip("/")
+        if origin:
+            origins.append(origin)
+    return tuple(origins)
 
 
 def _validate_scheme(raw: dict[str, Any], index: int) -> Scheme:

@@ -55,7 +55,7 @@ if _cors_origins:
         allow_origins=list(_cors_origins),
         allow_credentials=False,
         allow_methods=["GET", "POST", "OPTIONS"],
-        allow_headers=["Content-Type"],
+        allow_headers=["*"],
     )
 
 _retriever: Retriever | None = None
@@ -93,6 +93,7 @@ def health() -> dict:
         "chroma_path": str(settings.chroma_path),
         "embedding_model": settings.embedding_model,
         "groq_configured": bool(settings.groq_api_key),
+        "cors_origins": list(settings.cors_origins),
     }
 
 

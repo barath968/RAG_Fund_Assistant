@@ -1,4 +1,8 @@
-"""P1 Task 6: Run offline pipeline fetch → parse → chunk → index → verify."""
+"""P1 Task 6: Run offline pipeline fetch → parse → chunk → index → verify.
+
+Stage modules are imported lazily so production (no Playwright) can run
+`--from-stage index` without installing fetch deps.
+"""
 
 from __future__ import annotations
 
@@ -6,15 +10,14 @@ import argparse
 import sys
 
 from src.common.logging import get_logger
-from src.ingest import chunk as chunk_mod
-from src.ingest import fetch as fetch_mod
-from src.ingest import index as index_mod
-from src.ingest import parse as parse_mod
-from src.ingest import verify as verify_mod
 
 logger = get_logger("faq_rag.run_all")
 
 STAGES = ("fetch", "parse", "chunk", "index", "verify")
+
+# Mirrors src.ingest.fetch defaults (avoid importing playwright at module load).
+_DEFAULT_SLEEP_SECONDS = 2.0
+_DEFAULT_TIMEOUT_MS = 60_000
 
 
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -44,14 +47,14 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--sleep",
         type=float,
-        default=fetch_mod.DEFAULT_SLEEP_SECONDS,
-        help=f"Fetch sleep between pages (default: {fetch_mod.DEFAULT_SLEEP_SECONDS})",
+        default=_DEFAULT_SLEEP_SECONDS,
+        help=f"Fetch sleep between pages (default: {_DEFAULT_SLEEP_SECONDS})",
     )
     parser.add_argument(
         "--timeout-ms",
         type=int,
-        default=fetch_mod.DEFAULT_TIMEOUT_MS,
-        help=f"Fetch timeout ms (default: {fetch_mod.DEFAULT_TIMEOUT_MS})",
+        default=_DEFAULT_TIMEOUT_MS,
+        help=f"Fetch timeout ms (default: {_DEFAULT_TIMEOUT_MS})",
     )
     parser.add_argument(
         "--headed",
@@ -69,14 +72,16 @@ def run_pipeline(
     *,
     scheme_ids: list[str] | None = None,
     from_stage: str = "fetch",
-    sleep_seconds: float = fetch_mod.DEFAULT_SLEEP_SECONDS,
-    timeout_ms: int = fetch_mod.DEFAULT_TIMEOUT_MS,
+    sleep_seconds: float = _DEFAULT_SLEEP_SECONDS,
+    timeout_ms: int = _DEFAULT_TIMEOUT_MS,
     headless: bool = True,
 ) -> int:
     """Execute pipeline stages in order. Returns process exit code."""
     start = _stage_index(from_stage)
 
     if start <= _stage_index("fetch"):
+        from src.ingest import fetch as fetch_mod
+
         logger.info("=== Stage: fetch ===")
         results = fetch_mod.fetch_all(
             scheme_ids=scheme_ids,
@@ -91,6 +96,8 @@ def run_pipeline(
             return 1
 
     if start <= _stage_index("parse"):
+        from src.ingest import parse as parse_mod
+
         logger.info("=== Stage: parse ===")
         results = parse_mod.parse_all(scheme_ids=scheme_ids)
         failed = [r for r in results if r.parse_status != "ok"]
@@ -100,6 +107,8 @@ def run_pipeline(
             return 1
 
     if start <= _stage_index("chunk"):
+        from src.ingest import chunk as chunk_mod
+
         logger.info("=== Stage: chunk ===")
         try:
             chunk_mod.chunk_all(scheme_ids=scheme_ids)
@@ -108,6 +117,8 @@ def run_pipeline(
             return 1
 
     if start <= _stage_index("index"):
+        from src.ingest import index as index_mod
+
         logger.info("=== Stage: index ===")
         try:
             index_mod.index_chunks(scheme_ids=scheme_ids, reset_collection=True)
@@ -116,6 +127,8 @@ def run_pipeline(
             return 1
 
     if start <= _stage_index("verify"):
+        from src.ingest import verify as verify_mod
+
         logger.info("=== Stage: verify ===")
         errors = verify_mod.verify_corpus(scheme_ids=scheme_ids)
         if errors:

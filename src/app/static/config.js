@@ -1,3 +1,2 @@
-/* Local / Railway monolith: empty base → same-origin /api/*.
-   Vercel build overwrites this via write-config.mjs + FUNDFACHS_API_BASE. */
-window.FUNDFACHS_API_BASE = "";
+/* Production default: Railway API. Vercel build may overwrite via write-config.mjs. */
+window.FUNDFACHS_API_BASE = "https://ragfundassistant-production.up.railway.app";

@@ -49,14 +49,16 @@ class NoCacheStaticMiddleware(BaseHTTPMiddleware):
 app.add_middleware(NoCacheStaticMiddleware)
 
 _cors_origins = get_settings().cors_origins
-if _cors_origins:
-    app.add_middleware(
-        CORSMiddleware,
-        allow_origins=list(_cors_origins),
-        allow_credentials=False,
-        allow_methods=["GET", "POST", "OPTIONS"],
-        allow_headers=["*"],
-    )
+# Always allow Vercel production + preview hosts; CORS_ORIGINS adds exact extras.
+_VERCEL_ORIGIN_RE = r"https://[\w.-]+\.vercel\.app"
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=list(_cors_origins),
+    allow_origin_regex=_VERCEL_ORIGIN_RE,
+    allow_credentials=False,
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["*"],
+)
 
 _retriever: Retriever | None = None
 _generator: Generator | None = None
@@ -94,6 +96,7 @@ def health() -> dict:
         "embedding_model": settings.embedding_model,
         "groq_configured": bool(settings.groq_api_key),
         "cors_origins": list(settings.cors_origins),
+        "cors_vercel_regex": True,
     }
 
 

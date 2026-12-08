@@ -1,6 +1,5 @@
 {
   "buildCommand": "node write-config.mjs",
-  "outputDirectory": ".",
   "headers": [
     {
       "source": "/(.*)",
@@ -8,5 +7,6 @@
         { "key": "Cache-Control", "value": "no-store, max-age=0" }
       ]
     }
-  ]
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

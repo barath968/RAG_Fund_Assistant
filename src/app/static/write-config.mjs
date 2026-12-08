@@ -7,13 +7,12 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const dir = dirname(fileURLToPath(import.meta.url));
-const base = process.env.FUNDFACHS_API_BASE || "";
+const DEFAULT_API = "https://ragfundassistant-production.up.railway.app";
+const base = (process.env.FUNDFACHS_API_BASE || DEFAULT_API).replace(/\/$/, "");
 const out = join(dir, "config.js");
 writeFileSync(
   out,
   `window.FUNDFACHS_API_BASE = ${JSON.stringify(base)};\n`,
   "utf8"
 );
-console.log(
-  `Wrote ${out} with FUNDFACHS_API_BASE=${base ? JSON.stringify(base) : '""'}`
-);
+console.log(`Wrote ${out} with FUNDFACHS_API_BASE=${JSON.stringify(base)}`);

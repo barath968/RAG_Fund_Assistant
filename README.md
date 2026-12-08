@@ -93,14 +93,15 @@ Artifacts:
 uvicorn src.app.main:app --host 127.0.0.1 --port 8000
 ```
 
-Open http://127.0.0.1:8000
+Open http://127.0.0.1:8000 — API status JSON (production UI is on **Vercel**).
 
 | Endpoint | Purpose |
 | --- | --- |
-| `GET /` | FundFacts chat UI |
+| `GET /` | API status (same payload as health) |
 | `POST /api/ask` | Guarded Q&A `{"question":"..."}` |
 | `GET /api/health` | Health check |
 | `GET /api/meta` | Covered schemes |
+| `GET /static/` | Optional local FundFacts files (dev fallback) |
 
 Stitch design exports: `stitch_fundfacts_mutual_fund_assistant/`.
 

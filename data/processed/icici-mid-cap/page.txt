@@ -82,7 +82,7 @@ Very High Risk
 7
 8
 9
-7
+6
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-1
+8
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-3
+4
 0
 1
 2
@@ -118,139 +118,139 @@ Very High Risk
 9
 %
 3Y annualised
--0.40%
++0.39%
 1D
 NAV by date, 3Y range
 Date
 NAV
-06 Dec 2023
-₹239.19
-25 Dec 2023
-₹242.90
-11 Jan 2024
-₹255.85
-31 Jan 2024
-₹260.32
-19 Feb 2024
-₹267.65
-06 Mar 2024
-₹266.86
-27 Mar 2024
-₹266.48
-15 Apr 2024
-₹272.41
-06 May 2024
-₹277.90
-23 May 2024
-₹299.48
-11 Jun 2024
-₹312.37
-30 Jun 2024
-₹321.63
-18 Jul 2024
-₹314.62
-05 Aug 2024
-₹309.49
-25 Aug 2024
-₹324.22
-10 Sep 2024
-₹325.66
-29 Sep 2024
-₹336.71
-16 Oct 2024
-₹327.67
-05 Nov 2024
-₹323.22
-25 Nov 2024
-₹315.24
-12 Dec 2024
-₹330.85
-31 Dec 2024
-₹317.90
-19 Jan 2025
-₹304.13
-04 Feb 2025
-₹300.73
-23 Feb 2025
-₹279.91
-12 Mar 2025
-₹271.14
-01 Apr 2025
-₹289.35
-22 Apr 2025
-₹299.17
-12 May 2025
-₹306.08
-28 May 2025
-₹321.62
-16 Jun 2025
-₹332.54
-02 Jul 2025
-₹342.58
-21 Jul 2025
-₹341.76
-06 Aug 2025
-₹330.15
-27 Aug 2025
-₹326.66
-14 Sep 2025
-₹337.09
-02 Oct 2025
-₹334.30
-22 Oct 2025
-₹344.21
-11 Nov 2025
-₹351.22
-27 Nov 2025
-₹351.17
-16 Dec 2025
-₹344.91
-04 Jan 2026
-₹359.91
-22 Jan 2026
-₹335.05
-10 Feb 2026
-₹367.07
-01 Mar 2026
-₹356.87
-18 Mar 2026
-₹335.33
-08 Apr 2026
-₹350.31
-27 Apr 2026
-₹373.21
-17 May 2026
-₹374.38
-03 Jun 2026
-₹376.66
-22 Jun 2026
-₹385.79
-09 Jul 2026
-₹382.35
-28 Jul 2026
-₹380.60
-13 Aug 2026
-₹391.32
-01 Sep 2026
-₹391.24
-20 Sep 2026
-₹385.19
-08 Oct 2026
-₹361.68
-27 Oct 2026
-₹353.35
-16 Nov 2026
-₹377.61
-03 Dec 2026
-₹380.20
+07 Dec 2023
+₹238.44
+26 Dec 2023
+₹244.10
+14 Jan 2024
+₹256.47
+01 Feb 2024
+₹263.61
+20 Feb 2024
+₹265.79
+10 Mar 2024
+₹265.75
+30 Mar 2024
+₹266.47
+17 Apr 2024
+₹272.28
+07 May 2024
+₹280.26
+26 May 2024
+₹300.17
+12 Jun 2024
+₹314.50
+01 Jul 2024
+₹320.91
+21 Jul 2024
+₹316.72
+06 Aug 2024
+₹315.83
+26 Aug 2024
+₹323.88
+11 Sep 2024
+₹329.37
+30 Sep 2024
+₹337.92
+17 Oct 2024
+₹328.80
+06 Nov 2024
+₹320.80
+26 Nov 2024
+₹316.52
+15 Dec 2024
+₹332.17
+01 Jan 2025
+₹320.64
+20 Jan 2025
+₹298.49
+05 Feb 2025
+₹297.98
+24 Feb 2025
+₹279.24
+16 Mar 2025
+₹274.22
+02 Apr 2025
+₹288.62
+23 Apr 2025
+₹298.84
+13 May 2025
+₹310.66
+29 May 2025
+₹321.23
+17 Jun 2025
+₹330.84
+03 Jul 2025
+₹341.21
+22 Jul 2025
+₹342.26
+07 Aug 2025
+₹325.71
+28 Aug 2025
+₹324.01
+15 Sep 2025
+₹339.74
+05 Oct 2025
+₹335.60
+23 Oct 2025
+₹343.90
+12 Nov 2025
+₹350.88
+30 Nov 2025
+₹350.99
+17 Dec 2025
+₹345.46
+05 Jan 2026
+₹359.01
+26 Jan 2026
+₹338.63
+11 Feb 2026
+₹367.15
+03 Mar 2026
+₹347.85
+19 Mar 2026
+₹336.37
+09 Apr 2026
+₹357.09
+28 Apr 2026
+₹375.01
+18 May 2026
+₹377.36
+04 Jun 2026
+₹374.63
+23 Jun 2026
+₹385.77
+12 Jul 2026
+₹380.84
+29 Jul 2026
+₹378.77
+16 Aug 2026
+₹392.86
+02 Sep 2026
+₹393.51
+21 Sep 2026
+₹384.97
+11 Oct 2026
+₹365.37
+28 Oct 2026
+₹355.42
+17 Nov 2026
+₹371.83
+06 Dec 2026
+₹381.69
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 04 Dec '26
-₹380.20
+NAV: 07 Dec '26
+₹381.69
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -271,20 +271,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,247
-+3.92%
+₹1,251
++4.25%
 3 years
 ₹3,600
-₹4,232
-+17.56%
+₹4,244
++17.89%
 5 years
 ₹6,000
-₹9,176
-+52.93%
+₹9,200
++53.33%
 10 years
 ₹12,000
-₹31,190
-+159.92%
+₹31,273
++160.61%
 Holdings (88)
 Name
 Sector
@@ -664,8 +664,8 @@ Name
 10Y
 All
 Fund returns
-+17.1%
-+16.7%
++16.8%
++16.9%
 +17.3%
 +18.8%
 Category average (Equity Mid Cap)
@@ -708,24 +708,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Mid Cap Fund Direct Growth
-+14.46%
++14.86%
 +22.95%
-15,831.37
+18,844.76
 HSBC Midcap Fund Direct Growth
-+19.44%
-+19.76%
++20.05%
++19.74%
 16,771.54
 WhiteOak Capital Mid Cap Fund Direct Growth
-+11.37%
-+18.46%
++12.25%
++18.77%
 7,785.51
 Edelweiss Mid Cap Direct Plan Growth
-+5.42%
-+17.17%
++5.44%
++17.12%
 18,724.52
 Nippon India Growth Mid Cap Fund Direct Growth
-+7.25%
-+14.56%
++7.28%
++14.31%
 48,905.07
 Compare
 Fund management
@@ -805,7 +805,7 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Mid Cap Direct Plan Growth
 ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an
-ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 04 Dec 2026 is ₹380.20.
+ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 07 Dec 2026 is ₹381.69.
 The ICICI Prudential Mid Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -846,16 +846,16 @@ Name
 ICICI Prudential Mid Cap Direct Plan IDCW
 Recently viewed
 HDFC Multi Cap Fund Direct Growth
-+9.97%
++9.88%
 3Y
 HDFC Silver ETF FoF Direct Growth
-+23.67%
++27.00%
 3Y
 HDFC Large Cap Fund Direct Growth
-+8.83%
++8.60%
 3Y
 HDFC Small Cap Fund Direct Growth
-+7.52%
++7.60%
 3Y
 FAQs
 How to Invest in ICICI Prudential Mid Cap Direct Plan Growth?
@@ -868,17 +868,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Mid Cap Direct Plan Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does ICICI Prudential Mid Cap Direct Plan Growth provide?
-The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.81% since its inception.
+The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.83% since its inception.
 How much expense ratio is charged by ICICI Prudential Mid Cap Direct Plan Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 07 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 08 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Mid Cap Direct Plan Growth is ₹7,695.30Cr as of 07 Dec 2026.
+of ICICI Prudential Mid Cap Direct Plan Growth is ₹7,695.30Cr as of 08 Dec 2026.
 How to Redeem ICICI Prudential Mid Cap Direct Plan Growth?
 If you want to sell your ICICI Prudential Mid Cap Direct Plan Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -891,7 +891,7 @@ Lumpsum
 investment of ICICI Prudential Mid Cap Direct Plan Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Mid Cap Direct Plan Growth?
-The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹380.20 as of 04 Dec 2026.
+The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹381.69 as of 07 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Mid Cap Direct Plan Growth?
 The
 PE ratio
@@ -945,7 +945,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.2.6
+Version: 8.2.8
 Share Market
 Indices
 F&O

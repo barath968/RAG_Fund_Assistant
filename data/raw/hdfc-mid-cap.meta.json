@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-mid-cap",
   "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-07T16:08:47+00:00",
+  "fetched_at": "2026-12-08T15:53:48+00:00",
   "html_path": "data/raw/hdfc-mid-cap.html",
   "meta_path": "data/raw/hdfc-mid-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 578816
+  "html_bytes": 579239
 }

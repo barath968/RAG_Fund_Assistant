@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-silver-etf-fof",
   "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-07T16:09:06+00:00",
+  "fetched_at": "2026-12-08T15:54:08+00:00",
   "html_path": "data/raw/hdfc-silver-etf-fof.html",
   "meta_path": "data/raw/hdfc-silver-etf-fof.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 463569
+  "html_bytes": 463931
 }

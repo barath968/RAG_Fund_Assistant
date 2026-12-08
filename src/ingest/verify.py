@@ -10,7 +10,7 @@ from typing import Any
 from src.common.config import PROJECT_ROOT, get_settings, load_schemes
 from src.common.logging import get_logger
 from src.ingest.index import COLLECTION_NAME
-from src.ingest.parse import CORE_FACT_FIELDS
+from src.ingest.constants import CORE_FACT_FIELDS
 
 logger = get_logger("faq_rag.verify")
 

@@ -58,8 +58,9 @@ def main() -> None:
             "Rebuilding Chroma index from data/chunks (SKIP_INDEX_ON_START unset)...",
             flush=True,
         )
+        # Call index module directly — avoid verify/parse (needs beautifulsoup) on boot.
         subprocess.run(
-            [sys.executable, "-m", "src.ingest.run_all", "--from-stage", "index"],
+            [sys.executable, "-m", "src.ingest.index"],
             check=True,
         )
 

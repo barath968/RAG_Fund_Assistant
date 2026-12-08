@@ -40,6 +40,12 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Start from this stage (default: fetch).",
     )
     parser.add_argument(
+        "--to-stage",
+        choices=STAGES,
+        default="verify",
+        help="Stop after this stage (default: verify). Use with --from-stage index --to-stage index on prod boot.",
+    )
+    parser.add_argument(
         "--skip-fetch",
         action="store_true",
         help="Alias for --from-stage parse (use existing data/raw).",
@@ -72,14 +78,22 @@ def run_pipeline(
     *,
     scheme_ids: list[str] | None = None,
     from_stage: str = "fetch",
+    to_stage: str = "verify",
     sleep_seconds: float = _DEFAULT_SLEEP_SECONDS,
     timeout_ms: int = _DEFAULT_TIMEOUT_MS,
     headless: bool = True,
 ) -> int:
     """Execute pipeline stages in order. Returns process exit code."""
     start = _stage_index(from_stage)
+    end = _stage_index(to_stage)
+    if end < start:
+        logger.error("--to-stage (%s) is before --from-stage (%s)", to_stage, from_stage)
+        return 1
 
-    if start <= _stage_index("fetch"):
+    def _run(stage: str) -> bool:
+        return start <= _stage_index(stage) <= end
+
+    if _run("fetch"):
         from src.ingest import fetch as fetch_mod
 
         logger.info("=== Stage: fetch ===")
@@ -95,7 +109,7 @@ def run_pipeline(
                 logger.error("%s -> %s (%s)", item.scheme_id, item.status, item.error)
             return 1
 
-    if start <= _stage_index("parse"):
+    if _run("parse"):
         from src.ingest import parse as parse_mod
 
         logger.info("=== Stage: parse ===")
@@ -106,7 +120,7 @@ def run_pipeline(
                 logger.error("%s -> %s", item.scheme_id, item.error)
             return 1
 
-    if start <= _stage_index("chunk"):
+    if _run("chunk"):
         from src.ingest import chunk as chunk_mod
 
         logger.info("=== Stage: chunk ===")
@@ -116,7 +130,7 @@ def run_pipeline(
             logger.error("%s", exc)
             return 1
 
-    if start <= _stage_index("index"):
+    if _run("index"):
         from src.ingest import index as index_mod
 
         logger.info("=== Stage: index ===")
@@ -126,7 +140,7 @@ def run_pipeline(
             logger.error("%s", exc)
             return 1
 
-    if start <= _stage_index("verify"):
+    if _run("verify"):
         from src.ingest import verify as verify_mod
 
         logger.info("=== Stage: verify ===")
@@ -148,6 +162,7 @@ def main(argv: list[str] | None = None) -> int:
     return run_pipeline(
         scheme_ids=args.scheme_ids,
         from_stage=from_stage,
+        to_stage=args.to_stage,
         sleep_seconds=args.sleep,
         timeout_ms=args.timeout_ms,
         headless=not args.headed,

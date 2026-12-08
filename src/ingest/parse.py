@@ -14,36 +14,12 @@ from bs4 import BeautifulSoup
 
 from src.common.config import PROJECT_ROOT, Scheme, load_schemes
 from src.common.logging import get_logger
+from src.ingest.constants import CORE_FACT_FIELDS, EXTRA_FACT_FIELDS, FACT_FIELDS
 
 logger = get_logger("faq_rag.parse")
 
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
-
-# Core fields from problem statement / architecture (used for missing_fields).
-CORE_FACT_FIELDS = (
-    "expense_ratio",
-    "exit_load",
-    "min_sip",
-    "lock_in",
-    "riskometer",
-    "benchmark",
-    "fund_size",
-    "statement_process",
-)
-
-# Additional factual fields requested beyond the core list.
-EXTRA_FACT_FIELDS = (
-    "nav",
-    "nav_date",
-    "isin",
-    "fund_manager",
-    "tax_implication",
-    "stamp_duty",
-    "min_lumpsum",
-)
-
-FACT_FIELDS = CORE_FACT_FIELDS + EXTRA_FACT_FIELDS
 
 
 @dataclass

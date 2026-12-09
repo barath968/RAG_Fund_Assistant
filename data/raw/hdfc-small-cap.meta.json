@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-small-cap",
   "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-08T15:53:55+00:00",
+  "fetched_at": "2026-12-09T18:22:50+00:00",
   "html_path": "data/raw/hdfc-small-cap.html",
   "meta_path": "data/raw/hdfc-small-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 579818
+  "html_bytes": 605049
 }

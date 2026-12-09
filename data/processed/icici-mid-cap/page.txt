@@ -82,7 +82,7 @@ Very High Risk
 7
 8
 9
-6
+7
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-8
+4
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-4
+9
 0
 1
 2
@@ -118,139 +118,139 @@ Very High Risk
 9
 %
 3Y annualised
-+0.39%
++1.36%
 1D
 NAV by date, 3Y range
 Date
 NAV
-07 Dec 2023
-₹238.44
-26 Dec 2023
-₹244.10
-14 Jan 2024
-₹256.47
-01 Feb 2024
-₹263.61
-20 Feb 2024
-₹265.79
-10 Mar 2024
-₹265.75
-30 Mar 2024
-₹266.47
-17 Apr 2024
-₹272.28
-07 May 2024
-₹280.26
-26 May 2024
-₹300.17
-12 Jun 2024
-₹314.50
-01 Jul 2024
-₹320.91
-21 Jul 2024
-₹316.72
-06 Aug 2024
-₹315.83
-26 Aug 2024
-₹323.88
-11 Sep 2024
-₹329.37
-30 Sep 2024
-₹337.92
-17 Oct 2024
-₹328.80
-06 Nov 2024
-₹320.80
-26 Nov 2024
-₹316.52
-15 Dec 2024
-₹332.17
-01 Jan 2025
-₹320.64
-20 Jan 2025
-₹298.49
-05 Feb 2025
-₹297.98
-24 Feb 2025
-₹279.24
-16 Mar 2025
-₹274.22
-02 Apr 2025
-₹288.62
-23 Apr 2025
-₹298.84
-13 May 2025
-₹310.66
-29 May 2025
-₹321.23
-17 Jun 2025
-₹330.84
-03 Jul 2025
-₹341.21
-22 Jul 2025
-₹342.26
-07 Aug 2025
-₹325.71
-28 Aug 2025
-₹324.01
-15 Sep 2025
-₹339.74
-05 Oct 2025
-₹335.60
-23 Oct 2025
-₹343.90
-12 Nov 2025
-₹350.88
-30 Nov 2025
-₹350.99
-17 Dec 2025
-₹345.46
-05 Jan 2026
-₹359.01
-26 Jan 2026
-₹338.63
-11 Feb 2026
-₹367.15
-03 Mar 2026
-₹347.85
-19 Mar 2026
-₹336.37
-09 Apr 2026
-₹357.09
-28 Apr 2026
-₹375.01
-18 May 2026
-₹377.36
-04 Jun 2026
-₹374.63
-23 Jun 2026
-₹385.77
-12 Jul 2026
-₹380.84
-29 Jul 2026
-₹378.77
-16 Aug 2026
-₹392.86
-02 Sep 2026
-₹393.51
-21 Sep 2026
-₹384.97
-11 Oct 2026
-₹365.37
-28 Oct 2026
-₹355.42
-17 Nov 2026
-₹371.83
-06 Dec 2026
-₹381.69
+10 Dec 2023
+₹240.06
+28 Dec 2023
+₹247.23
+15 Jan 2024
+₹254.84
+05 Feb 2024
+₹266.55
+21 Feb 2024
+₹267.14
+12 Mar 2024
+₹252.91
+31 Mar 2024
+₹270.68
+21 Apr 2024
+₹274.37
+08 May 2024
+₹275.13
+28 May 2024
+₹297.27
+13 Jun 2024
+₹318.45
+03 Jul 2024
+₹323.75
+22 Jul 2024
+₹315.53
+08 Aug 2024
+₹316.67
+27 Aug 2024
+₹324.10
+15 Sep 2024
+₹332.59
+02 Oct 2024
+₹331.74
+21 Oct 2024
+₹315.26
+07 Nov 2024
+₹316.16
+28 Nov 2024
+₹318.13
+16 Dec 2024
+₹328.68
+05 Jan 2025
+₹312.39
+21 Jan 2025
+₹295.08
+09 Feb 2025
+₹293.00
+26 Feb 2025
+₹274.98
+18 Mar 2025
+₹285.35
+03 Apr 2025
+₹277.64
+27 Apr 2025
+₹296.00
+14 May 2025
+₹313.72
+02 Jun 2025
+₹324.09
+18 Jun 2025
+₹326.37
+07 Jul 2025
+₹339.30
+23 Jul 2025
+₹340.67
+11 Aug 2025
+₹326.35
+31 Aug 2025
+₹328.89
+17 Sep 2025
+₹341.13
+06 Oct 2025
+₹336.10
+27 Oct 2025
+₹347.25
+13 Nov 2025
+₹350.81
+02 Dec 2025
+₹346.46
+18 Dec 2025
+₹349.38
+07 Jan 2026
+₹352.22
+27 Jan 2026
+₹346.27
+15 Feb 2026
+₹357.83
+04 Mar 2026
+₹354.50
+23 Mar 2026
+₹331.23
+12 Apr 2026
+₹354.62
+03 May 2026
+₹374.62
+19 May 2026
+₹380.27
+08 Jun 2026
+₹370.23
+24 Jun 2026
+₹382.14
+14 Jul 2026
+₹382.78
+30 Jul 2026
+₹382.26
+18 Aug 2026
+₹391.23
+03 Sep 2026
+₹391.79
+23 Sep 2026
+₹379.58
+12 Oct 2026
+₹366.75
+01 Nov 2026
+₹356.78
+18 Nov 2026
+₹375.59
+08 Dec 2026
+₹386.69
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 07 Dec '26
-₹381.69
+NAV: 09 Dec '26
+₹386.69
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -271,20 +271,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,251
-+4.25%
+₹1,267
++5.58%
 3 years
 ₹3,600
-₹4,244
-+17.89%
+₹4,300
++19.44%
 5 years
 ₹6,000
-₹9,200
-+53.33%
+₹9,318
++55.30%
 10 years
 ₹12,000
-₹31,273
-+160.61%
+₹31,676
++163.97%
 Holdings (88)
 Name
 Sector
@@ -664,17 +664,17 @@ Name
 10Y
 All
 Fund returns
++17.5%
 +16.8%
-+16.9%
-+17.3%
-+18.8%
++17.4%
++18.9%
 Category average (Equity Mid Cap)
 +13.3%
 +15.5%
 +17.3%
 +18.4%
 Rank (Equity Mid Cap)
-5
+4
 9
 11
 --
@@ -708,25 +708,25 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Mid Cap Fund Direct Growth
-+14.86%
-+22.95%
++18.41%
++23.36%
 18,844.76
 HSBC Midcap Fund Direct Growth
-+20.05%
-+19.74%
++23.52%
++20.46%
 16,771.54
 WhiteOak Capital Mid Cap Fund Direct Growth
-+12.25%
-+18.77%
++14.40%
++19.01%
 7,785.51
 Edelweiss Mid Cap Direct Plan Growth
-+5.44%
-+17.12%
++7.84%
++17.38%
 18,724.52
 Nippon India Growth Mid Cap Fund Direct Growth
-+7.28%
-+14.31%
-48,905.07
++9.82%
++14.57%
+53,832.19
 Compare
 Fund management
 SD
@@ -805,7 +805,7 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Mid Cap Direct Plan Growth
 ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an
-ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 07 Dec 2026 is ₹381.69.
+ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 09 Dec 2026 is ₹386.69.
 The ICICI Prudential Mid Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -846,16 +846,16 @@ Name
 ICICI Prudential Mid Cap Direct Plan IDCW
 Recently viewed
 HDFC Multi Cap Fund Direct Growth
-+9.88%
++10.03%
 3Y
 HDFC Silver ETF FoF Direct Growth
-+27.00%
++26.81%
 3Y
 HDFC Large Cap Fund Direct Growth
-+8.60%
++8.55%
 3Y
 HDFC Small Cap Fund Direct Growth
-+7.60%
++7.92%
 3Y
 FAQs
 How to Invest in ICICI Prudential Mid Cap Direct Plan Growth?
@@ -868,17 +868,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Mid Cap Direct Plan Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does ICICI Prudential Mid Cap Direct Plan Growth provide?
-The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.83% since its inception.
+The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.94% since its inception.
 How much expense ratio is charged by ICICI Prudential Mid Cap Direct Plan Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 08 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 09 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Mid Cap Direct Plan Growth is ₹7,695.30Cr as of 08 Dec 2026.
+of ICICI Prudential Mid Cap Direct Plan Growth is ₹7,695.30Cr as of 09 Dec 2026.
 How to Redeem ICICI Prudential Mid Cap Direct Plan Growth?
 If you want to sell your ICICI Prudential Mid Cap Direct Plan Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -891,7 +891,7 @@ Lumpsum
 investment of ICICI Prudential Mid Cap Direct Plan Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Mid Cap Direct Plan Growth?
-The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹381.69 as of 07 Dec 2026.
+The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹386.69 as of 09 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Mid Cap Direct Plan Growth?
 The
 PE ratio
@@ -1018,4 +1018,3 @@ NIFTY Pharma
 HANG SENG Index
 BSE 100
 FTSE 100 Index
-S

@@ -2,10 +2,10 @@
   "scheme_id": "icici-silver-etf-fof",
   "source_url": "https://groww.in/mutual-funds/icici-prudential-silver-etf-fof-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-08T15:54:40+00:00",
+  "fetched_at": "2026-12-09T18:23:34+00:00",
   "html_path": "data/raw/icici-silver-etf-fof.html",
   "meta_path": "data/raw/icici-silver-etf-fof.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 487780
+  "html_bytes": 488117
 }

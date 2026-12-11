@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-multi-cap",
   "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-09T18:23:09+00:00",
+  "fetched_at": "2026-12-11T21:21:08+00:00",
   "html_path": "data/raw/hdfc-multi-cap.html",
   "meta_path": "data/raw/hdfc-multi-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 630939
+  "html_bytes": 629966
 }

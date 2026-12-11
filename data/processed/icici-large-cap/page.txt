@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-7
+4
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-5
+2
 0
 1
 2
@@ -118,143 +118,143 @@ Very High Risk
 9
 %
 3Y annualised
-+0.10%
+-0.69%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹93.57
-28 Dec 2023
-₹96.64
-15 Jan 2024
-₹98.55
-05 Feb 2024
-₹101.13
-21 Feb 2024
-₹102.92
-12 Mar 2024
-₹101.99
-31 Mar 2024
-₹105.40
-21 Apr 2024
-₹104.57
-08 May 2024
-₹103.81
-28 May 2024
-₹107.42
-13 Jun 2024
-₹111.29
-03 Jul 2024
-₹114.52
-22 Jul 2024
-₹115.16
-08 Aug 2024
-₹115.87
-27 Aug 2024
-₹119.40
-15 Sep 2024
-₹120.80
-02 Oct 2024
-₹120.24
-21 Oct 2024
-₹117.32
-07 Nov 2024
-₹115.44
-28 Nov 2024
-₹115.91
-16 Dec 2024
-₹116.91
-05 Jan 2025
-₹113.40
-21 Jan 2025
-₹110.47
-09 Feb 2025
-₹111.62
-26 Feb 2025
-₹107.43
-18 Mar 2025
-₹109.89
-03 Apr 2025
-₹110.21
-27 Apr 2025
-₹116.80
-14 May 2025
-₹119.98
-02 Jun 2025
-₹118.33
-18 Jun 2025
-₹119.46
-07 Jul 2025
-₹122.78
-23 Jul 2025
-₹120.92
-11 Aug 2025
-₹119.70
-31 Aug 2025
-₹120.55
-17 Sep 2025
-₹123.87
-06 Oct 2025
+11 Dec 2023
+₹93.24
+31 Dec 2023
+₹96.72
+16 Jan 2024
+₹97.39
+06 Feb 2024
+₹101.34
+22 Feb 2024
+₹102.93
+13 Mar 2024
+₹102.94
+01 Apr 2024
+₹105.17
+22 Apr 2024
+₹104.78
+09 May 2024
+₹104.55
+29 May 2024
+₹106.59
+17 Jun 2024
+₹111.48
+04 Jul 2024
+₹114.99
+23 Jul 2024
+₹115.47
+11 Aug 2024
+₹115.99
+28 Aug 2024
+₹119.62
+16 Sep 2024
+₹121.06
+03 Oct 2024
+₹119.29
+22 Oct 2024
+₹117.04
+10 Nov 2024
+₹115.43
+01 Dec 2024
+₹116.57
+18 Dec 2024
+₹115.24
+06 Jan 2025
+₹113.91
+23 Jan 2025
+₹110.31
+10 Feb 2025
+₹110.08
+02 Mar 2025
+₹105.60
+19 Mar 2025
+₹111.11
+07 Apr 2025
+₹108.63
+28 Apr 2025
+₹116.54
+18 May 2025
+₹119.87
+03 Jun 2025
+₹118.64
+22 Jun 2025
+₹119.95
+08 Jul 2025
 ₹122.64
-27 Oct 2025
-₹125.70
-13 Nov 2025
-₹126.42
-02 Dec 2025
-₹127.07
-18 Dec 2025
-₹126.44
-07 Jan 2026
-₹126.30
-27 Jan 2026
-₹123.06
-15 Feb 2026
-₹125.24
-04 Mar 2026
-₹121.28
-23 Mar 2026
-₹112.73
-12 Apr 2026
-₹117.54
-03 May 2026
-₹118.34
-19 May 2026
-₹116.53
-08 Jun 2026
-₹114.77
-24 Jun 2026
-₹119.69
-14 Jul 2026
-₹119.83
-30 Jul 2026
-₹121.20
-18 Aug 2026
-₹120.05
-03 Sep 2026
-₹118.90
-23 Sep 2026
-₹115.14
-12 Oct 2026
-₹113.18
-01 Nov 2026
-₹115.13
-18 Nov 2026
-₹125.26
-08 Dec 2026
-₹126.64
+27 Jul 2025
+₹119.79
+12 Aug 2025
+₹120.22
+02 Sep 2025
+₹120.85
+18 Sep 2025
+₹123.61
+08 Oct 2025
+₹122.56
+28 Oct 2025
+₹126.34
+17 Nov 2025
+₹126.62
+03 Dec 2025
+₹127.29
+22 Dec 2025
+₹127.35
+11 Jan 2026
+₹125.59
+29 Jan 2026
+₹123.16
+17 Feb 2026
+₹126.11
+08 Mar 2026
+₹117.90
+26 Mar 2026
+₹112.42
+15 Apr 2026
+₹119.47
+05 May 2026
+₹119.39
+21 May 2026
+₹117.10
+10 Jun 2026
+₹114.42
+29 Jun 2026
+₹118.73
+16 Jul 2026
+₹120.56
+03 Aug 2026
+₹122.14
+20 Aug 2026
+₹120.83
+07 Sep 2026
+₹117.56
+27 Sep 2026
+₹113.83
+14 Oct 2026
+₹114.31
+03 Nov 2026
+₹118.02
+22 Nov 2026
+₹124.45
+10 Dec 2026
+₹126.80
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 09 Dec '26
-₹126.64
+NAV: 11 Dec '26
+₹126.80
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹76,895.25 Cr
+₹83,737.79 Cr
 Expense ratio
 0.99%
 Rating
@@ -271,21 +271,21 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,273
-+6.08%
+₹1,262
++5.17%
 3 years
 ₹3,600
-₹3,947
-+9.64%
+₹3,914
++8.72%
 5 years
 ₹6,000
-₹7,996
-+33.27%
+₹7,925
++32.08%
 10 years
 ₹12,000
-₹25,132
-+109.43%
-Holdings (107)
+₹24,907
++107.56%
+Holdings (94)
 Name
 Sector
 Instruments
@@ -293,395 +293,347 @@ Assets
 ICICI Bank Ltd
 Financial
 Equity
-9.37%
+10.16%
 HDFC Bank Ltd
 Financial
 Equity
-8.28%
+9.96%
 Reliance Industries Ltd
 Energy & Utilities
 Equity
-5.32%
+5.14%
 Axis Bank Ltd
 Financial
 Equity
-4.08%
+4.28%
 Larsen & Toubro Ltd
 Industrials
 Equity
-3.90%
+3.65%
 Bharti Airtel Ltd
 Technology
 Equity
-3.81%
+3.13%
 Ultratech Cement Ltd
 Materials
 Equity
-2.93%
-Maruti Suzuki India Ltd
-Consumer Discretionary
-Equity
-2.52%
-Life Insurance Corporation of India
-Financial
-Equity
-2.50%
-Mahindra & Mahindra Ltd
-Consumer Discretionary
-Equity
-2.47%
-Kotak Mahindra Bank Ltd
-Financial
-Equity
-2.34%
-Infosys Ltd
-Technology
-Equity
-2.12%
+3.12%
 Repo
 Unspecified
 Repo
-2.08%
+3.03%
+Mahindra & Mahindra Ltd
+Consumer Discretionary
+Equity
+2.65%
+Maruti Suzuki India Ltd
+Consumer Discretionary
+Equity
+2.56%
+Life Insurance Corporation of India
+Financial
+Equity
+2.43%
+Kotak Mahindra Bank Ltd
+Financial
+Equity
+2.20%
+Infosys Ltd
+Technology
+Equity
+1.94%
 Sun Pharmaceutical Industries Ltd
 Healthcare
 Equity
-2.02%
+1.94%
 NTPC Ltd
 Energy & Utilities
 Equity
-2.01%
-ITC Ltd
-Consumer Staples
-Equity
-1.60%
-Asian Paints Ltd
-Materials
-Equity
-1.47%
+1.80%
 Tata Steel Ltd
 Materials
 Equity
-1.42%
+1.56%
+ITC Ltd
+Consumer Staples
+Equity
+1.49%
 State Bank of India
 Financial
+Equity
+1.34%
+Asian Paints Ltd
+Materials
 Equity
 1.33%
 Interglobe Aviation Ltd
 Industrials
 Equity
-1.18%
-Dr. Reddy's Laboratories Ltd
-Healthcare
-Equity
-1.11%
-Avenue Supermarts Ltd
-Consumer Staples
-Equity
-1.10%
-United Spirits Ltd
-Consumer Staples
-Equity
-1.09%
-HDFC Life Insurance Co Ltd
-Financial
-Equity
-1.08%
-DLF Ltd
-Real Estate
-Equity
-1.07%
-Tech Mahindra Ltd
-Technology
-Equity
-1.03%
-Hindustan Aeronautics Ltd
-Industrials
-Equity
-1.02%
-HDFC Asset Management Company Ltd
-Financial
-Equity
-1.01%
-Trent Ltd
-Consumer Discretionary
-Equity
-1.00%
-Cummins India Ltd
-Industrials
-Equity
-0.99%
-Oil & Natural Gas Corporation Ltd
-Energy & Utilities
-Equity
-0.97%
-ICICI Prudential Life Insurance Company Ltd
-Financial
-Equity
-0.89%
-Shree Cement Ltd
-Materials
-Equity
-0.89%
-SBI Life Insurance Company Ltd
-Financial
-Equity
-0.88%
-Max Healthcare Institute Ltd
-Healthcare
-Equity
-0.87%
+1.21%
 Hindustan Unilever Ltd
 Consumer Staples
 Equity
-0.84%
+1.20%
+Avenue Supermarts Ltd
+Consumer Staples
+Equity
+1.15%
+HDFC Life Insurance Co Ltd
+Financial
+Equity
+1.14%
+United Spirits Ltd
+Consumer Staples
+Equity
+1.11%
+Shree Cement Ltd
+Materials
+Equity
+1.09%
+Cummins India Ltd
+Industrials
+Equity
+1.05%
+DLF Ltd
+Real Estate
+Equity
+1.05%
+HDFC Asset Management Company Ltd
+Financial
+Equity
+1.04%
+Dr. Reddy's Laboratories Ltd
+Healthcare
+Equity
+1.03%
+Tech Mahindra Ltd
+Technology
+Equity
+1.00%
+Hindustan Aeronautics Ltd
+Industrials
+Equity
+1.00%
+ICICI Prudential Life Insurance Company Ltd
+Financial
+Equity
+0.99%
+Max Healthcare Institute Ltd
+Healthcare
+Equity
+0.98%
+Trent Ltd
+Consumer Discretionary
+Equity
+0.94%
+SBI Life Insurance Company Ltd
+Financial
+Equity
+0.92%
+Oil & Natural Gas Corporation Ltd
+Energy & Utilities
+Equity
+0.89%
 Britannia Industries Ltd
 Consumer Staples
 Equity
-0.84%
+0.83%
 Eicher Motors Ltd
-Consumer Discretionary
-Equity
-0.73%
-Power Grid Corporation of India Ltd
-Energy & Utilities
-Equity
-0.72%
-Cipla Ltd
-Healthcare
-Equity
-0.71%
-Hyundai Motor India Ltd.
 Consumer Discretionary
 Equity
 0.71%
 TVS Motor Company Ltd
 Consumer Discretionary
 Equity
-0.69%
-TITAN COMPANY LIMITED 90D CP 05NOV26
-Consumer Discretionary
-Commercial Paper
-0.65%
-Siemens Ltd
-Diversified
+0.70%
+Power Grid Corporation of India Ltd
+Energy & Utilities
 Equity
-0.62%
+0.70%
+Cipla Ltd
+Healthcare
+Equity
+0.69%
+Siemens Ltd
+Industrials
+Equity
+0.64%
 ICICI Lombard General Insurance Company Ltd
 Financial
 Equity
-0.61%
-BSE Ltd
-Financial
-Equity
-0.59%
-Bharat Electronics Ltd
-Industrials
-Equity
-0.58%
-Tata Motors Ltd
-Industrials
-Equity
-0.58%
-Info Edge (India) Ltd
-Technology
-Equity
-0.57%
+0.62%
 Bharat Petroleum Corporation Ltd
 Energy & Utilities
 Equity
-0.56%
-Zomato Ltd
-Technology
+0.61%
+Bharat Electronics Ltd
+Industrials
 Equity
-0.54%
+0.59%
+Hyundai Motor India Ltd.
+Consumer Discretionary
+Equity
+0.56%
+Tata Motors Ltd
+Industrials
+Equity
+0.55%
 Bajaj Finserv Ltd
 Financial
 Equity
-0.52%
-Page Industries Ltd
-Consumer Discretionary
+0.54%
+BSE Ltd
+Financial
 Equity
-0.50%
+0.54%
+Info Edge (India) Ltd
+Technology
+Equity
+0.53%
+Zomato Ltd
+Technology
+Equity
+0.53%
 Godrej Consumer Products Ltd
 Consumer Staples
 Equity
-0.47%
-Container Corporation Of India Ltd
-Industrials
-Equity
-0.46%
-Swiggy Ltd.
-Technology
-Equity
-0.45%
+0.48%
 Vedanta Aluminium Metal Ltd
 Materials
 Equity
-0.44%
+0.46%
+Bajaj Finance Ltd
+Financial
+Equity
+0.46%
+Hindustan Zinc Ltd
+Materials
+Equity
+0.45%
 Tata Motors Ltd
 Consumer Discretionary
 Equity
-0.41%
-Zydus Lifesciences Ltd
-Healthcare
+0.45%
+Hindalco Industries Ltd
+Materials
+Equity
+0.45%
+Grasim Industries Ltd
+Materials
+Equity
+0.43%
+Container Corporation Of India Ltd
+Industrials
+Equity
+0.43%
+Swiggy Ltd.
+Technology
+Equity
+0.42%
+Page Industries Ltd
+Consumer Discretionary
 Equity
 0.40%
 Procter & Gamble Hygiene & Health Care Ltd
 Consumer Staples
-Equity
-0.40%
-NHPC Ltd
-Energy & Utilities
 Equity
 0.37%
 Havells India Ltd
 Consumer Discretionary
 Equity
 0.37%
-Biocon Ltd
-Healthcare
-Equity
-0.36%
-Hindalco Industries Ltd
-Materials
-Equity
-0.36%
 Jindal Steel & Power Ltd
 Materials
 Equity
 0.35%
-The Indian Hotels Company Ltd
-Consumer Discretionary
+Biocon Ltd
+Healthcare
+Equity
+0.35%
+Shriram Transport Finance Company Ltd
+Financial
+Equity
+0.34%
+National Stock Exchange Of India Ltd Equity
+Financial
 Equity
 0.33%
 Muthoot Finance Ltd
 Financial
 Equity
-0.33%
-Shriram Transport Finance Company Ltd
-Financial
-Equity
-0.33%
-Titan Company Ltd
-Consumer Discretionary
-Equity
-0.33%
-NTPC LIMITED 87D CP 06NOV26
-Energy & Utilities
-Commercial Paper
 0.32%
 Adani Enterprises Ltd
 Materials
-Equity
-0.30%
-National Stock Exchange Of India Ltd Equity
-Financial
 Equity
 0.28%
 91 DTB (17-DEC-2026)
 Financial
 Treasury Bills
-0.28%
+0.25%
 Polycab India Ltd
 Industrials
 Equity
-0.26%
-Grasim Industries Ltd
-Materials
-Equity
-0.24%
-Hindustan Zinc Ltd
-Materials
-Equity
-0.24%
-GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100
-Financial
-Treasury Bills
 0.23%
 ABB India Ltd
 Industrials
 Equity
+0.22%
+GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100
+Financial
+Treasury Bills
 0.21%
-Tata Power Company Ltd
+Oil India Ltd
 Energy & Utilities
 Equity
-0.20%
+0.19%
 GE T&D India Ltd
 Industrials
 Equity
-0.19%
-Supreme Industries Ltd
-Materials
-Equity
-0.19%
-Hero Motocorp Ltd
-Consumer Discretionary
-Equity
-0.18%
-HCL Technologies Ltd
-Technology
-Equity
-0.18%
-ITC Hotels Ltd
-Consumer Discretionary
-Equity
-0.16%
+0.17%
 Cash Margin
 Unspecified
 Cash Margin
-0.15%
-GMR Airports Infrastructure Ltd
-Industrials
-Equity
-0.13%
-GOVERNMENT OF INDIA 37816 091 DAYS TBILL 05NV26 FV RS 100
+0.14%
+91 DAY T-BILL 28.01.27
 Financial
 Treasury Bills
-0.13%
-JIO CREDIT LIMITED 90D CP 09NOV26
-Financial
-Commercial Paper
-0.13%
+0.08%
+Tata Steel Ltd Futures
+Materials
+Futures
+0.08%
 Jio Platforms Ltd
 Technology
 Equity
-0.08%
+0.07%
 91 Days Treasury Bill 03-Dec-2026
 Financial
 Treasury Bills
-0.08%
-Apollo Hospitals Enterprise Ltd
-Healthcare
-Equity
-0.08%
+0.07%
 HDFC Life Insurance Co Ltd Futures
 Financial
 Futures
 0.07%
-Oil India Ltd
-Energy & Utilities
-Equity
-0.07%
 91 DTB (24-DEC-2026)
 Financial
 Treasury Bills
-0.07%
-HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
-Technology
+0.06%
+Supreme Industries Ltd
+Industrials
 Equity
 0.05%
-National Aluminium Company Ltd
-Materials
-Equity
-0.04%
-LTIMindtree Ltd
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
 Technology
 Equity
 0.04%
 91 Days Tbill (MD 31/12/2026)
 Financial
 Treasury Bills
-0.04%
+0.03%
+Tata Motors Ltd Futures
+Consumer Discretionary
+Futures
+0.01%
 GOVERNMENT OF INDIA 37630 182 DAYS TBILL 31DC26 FV RS 100
 Financial
 Treasury Bills
@@ -702,22 +654,18 @@ Treasury Bills
 Financial
 Treasury Bills
 0.01%
-91 DAY T-BILL 28.01.27
-Financial
-Treasury Bills
-0.00%
-Zomato Ltd
-Technology
+Interglobe Aviation Ltd Futures
+Industrials
 Futures
 -0.00%
-Larsen & Toubro Ltd Futures
-Industrials
+Hindustan Unilever Ltd Futures
+Consumer Staples
 Futures
 -0.00%
 Net Payables
 Unspecified
 Net Payables
--0.07%
+-0.01%
 See All
 Minimum investments
 Min. for 1st investment
@@ -740,9 +688,9 @@ Name
 10Y
 All
 Fund returns
-+10.8%
-+12.5%
-+14.7%
++10.4%
++12.3%
++14.6%
 +14.7%
 Category average (Equity Large Cap)
 +10.8%
@@ -750,7 +698,7 @@ Category average (Equity Large Cap)
 +13.9%
 +13.2%
 Rank (Equity Large Cap)
-34
+36
 7
 6
 --
@@ -782,25 +730,25 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Large Cap Fund Direct Growth
-+11.01%
-+14.75%
-2,358.89
++11.48%
++14.57%
+2,355.46
 Bandhan Large Cap Fund Direct Growth
-+7.72%
-+13.58%
-2,134.77
++7.54%
++13.30%
+2,473.86
 Nippon India Large Cap Fund Direct Growth
-+3.80%
-+11.92%
++3.52%
++11.67%
 59,236.23
 DSP Large Cap Fund Direct Growth
-+2.32%
-+11.52%
++1.71%
++11.15%
 7,740.28
 HDFC Large Cap Fund Direct Growth
-+2.23%
-+8.55%
-37,466.30
++2.01%
++8.35%
+41,863.23
 Compare
 Fund management
 SD
@@ -898,7 +846,7 @@ ICICI Prudential Technology Direct Plan Growth
 ICICI Prudential Innovation Fund Direct Growth
 About ICICI Prudential Large Cap Fund Direct Growth
 ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 09 Dec 2026 is ₹126.64.
+ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 11 Dec 2026 is ₹126.80.
 The ICICI Prudential Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
@@ -939,16 +887,16 @@ Name
 ICICI Prudential Large Cap Fund Direct IDCW
 Recently viewed
 ICICI Prudential Small Cap Fund Direct Growth
-+8.63%
++8.37%
 3Y
 ICICI Prudential Mid Cap Direct Plan Growth
-+17.49%
++16.98%
 3Y
 HDFC Multi Cap Fund Direct Growth
-+10.03%
++9.79%
 3Y
 HDFC Silver ETF FoF Direct Growth
-+26.81%
++26.36%
 3Y
 FAQs
 How to Invest in ICICI Prudential Large Cap Fund Direct Growth?
@@ -961,17 +909,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Large Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does ICICI Prudential Large Cap Fund Direct Growth provide?
-The ICICI Prudential Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 14.74% since its inception.
+The ICICI Prudential Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 14.66% since its inception.
 How much expense ratio is charged by ICICI Prudential Large Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 0.99% as of 09 Dec 2026...
+The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 0.99% as of 11 Dec 2026...
 What is the AUM of ICICI Prudential Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Large Cap Fund Direct Growth is ₹76,895.25Cr as of 09 Dec 2026.
+of ICICI Prudential Large Cap Fund Direct Growth is ₹83,737.79Cr as of 11 Dec 2026.
 How to Redeem ICICI Prudential Large Cap Fund Direct Growth?
 If you want to sell your ICICI Prudential Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -984,5 +932,39 @@ Lumpsum
 investment of ICICI Prudential Large Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Large Cap Fund Direct Growth?
-The NAV of ICICI Prudential Large Cap Fund Direct Growth is ₹126.64 as of 09 Dec 2026.
-What is the PE and PB ratio of I
+The NAV of ICICI Prudential Large Cap Fund Direct Growth is ₹126.80 as of 11 Dec 2026.
+What is the PE and PB ratio of ICICI Prudential Large Cap Fund Direct Growth?
+The
+PE ratio
+ratio of ICICI Prudential Large Cap Fund Direct Growth is determined by dividing the market price by
+ its earnings per share and the
+PB ratio
+of the same is evaluated by dividing the stock price per share by its book value
+ per share (BVPS).
+Looking to invest in mutual funds?
+Explore diversified funds designed for every investor
+Invest Now
+Home
+>
+Mutual Funds
+>
+ICICI Prudential Mutual Fund
+>
+ICICI Prudential Large Cap Fund Direct Growth
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Pricing
+Blog
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+Stocks
+F&

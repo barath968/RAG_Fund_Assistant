@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-6
+2
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-1
+4
 0
 1
 2
@@ -118,143 +118,143 @@ Very High Risk
 9
 %
 3Y annualised
-+0.95%
+-0.84%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹671.10
-28 Dec 2023
-₹696.06
-15 Jan 2024
-₹710.96
-05 Feb 2024
-₹730.96
-21 Feb 2024
-₹746.36
-12 Mar 2024
-₹718.67
-31 Mar 2024
-₹752.11
-21 Apr 2024
-₹759.96
-08 May 2024
-₹755.11
-28 May 2024
-₹784.16
-13 Jun 2024
-₹819.59
-03 Jul 2024
-₹845.03
-22 Jul 2024
-₹853.60
-08 Aug 2024
-₹866.31
-27 Aug 2024
-₹893.61
-15 Sep 2024
-₹911.91
-02 Oct 2024
-₹901.79
-21 Oct 2024
-₹870.39
-07 Nov 2024
-₹868.87
-28 Nov 2024
-₹866.12
-16 Dec 2024
-₹874.07
-05 Jan 2025
-₹842.95
-21 Jan 2025
-₹819.67
-09 Feb 2025
-₹821.78
-26 Feb 2025
-₹778.92
-18 Mar 2025
-₹799.26
-03 Apr 2025
-₹802.22
-27 Apr 2025
-₹845.37
-14 May 2025
-₹867.54
-02 Jun 2025
-₹872.26
-18 Jun 2025
-₹870.70
-07 Jul 2025
-₹898.06
-23 Jul 2025
-₹893.83
-11 Aug 2025
-₹871.41
-31 Aug 2025
-₹873.29
-17 Sep 2025
-₹901.23
-06 Oct 2025
-₹886.07
-27 Oct 2025
-₹904.72
-13 Nov 2025
-₹904.78
-02 Dec 2025
-₹888.13
-18 Dec 2025
-₹890.06
-07 Jan 2026
-₹895.44
-27 Jan 2026
-₹874.87
-15 Feb 2026
-₹902.30
-04 Mar 2026
-₹877.83
-23 Mar 2026
-₹817.36
-12 Apr 2026
-₹880.44
-03 May 2026
-₹925.02
-19 May 2026
-₹930.25
-08 Jun 2026
-₹922.20
-24 Jun 2026
-₹955.15
-14 Jul 2026
-₹957.35
-30 Jul 2026
-₹965.32
-18 Aug 2026
-₹975.12
-03 Sep 2026
-₹974.60
-23 Sep 2026
-₹946.04
-12 Oct 2026
-₹915.01
-01 Nov 2026
-₹892.40
-18 Nov 2026
-₹931.48
-08 Dec 2026
-₹954.15
+11 Dec 2023
+₹668.45
+31 Dec 2023
+₹699.72
+16 Jan 2024
+₹702.56
+06 Feb 2024
+₹733.56
+22 Feb 2024
+₹746.82
+13 Mar 2024
+₹728.97
+01 Apr 2024
+₹756.68
+22 Apr 2024
+₹762.33
+09 May 2024
+₹759.32
+29 May 2024
+₹776.31
+17 Jun 2024
+₹822.44
+04 Jul 2024
+₹849.15
+23 Jul 2024
+₹859.67
+11 Aug 2024
+₹867.74
+28 Aug 2024
+₹893.25
+16 Sep 2024
+₹910.91
+03 Oct 2024
+₹894.70
+22 Oct 2024
+₹871.18
+10 Nov 2024
+₹864.82
+01 Dec 2024
+₹870.86
+18 Dec 2024
+₹862.11
+06 Jan 2025
+₹849.34
+23 Jan 2025
+₹815.26
+10 Feb 2025
+₹807.53
+02 Mar 2025
+₹764.99
+19 Mar 2025
+₹806.44
+07 Apr 2025
+₹791.99
+28 Apr 2025
+₹845.93
+18 May 2025
+₹871.66
+03 Jun 2025
+₹874.61
+22 Jun 2025
+₹876.22
+08 Jul 2025
+₹897.90
+27 Jul 2025
+₹882.46
+12 Aug 2025
+₹874.71
+02 Sep 2025
+₹879.53
+18 Sep 2025
+₹899.49
+08 Oct 2025
+₹885.89
+28 Oct 2025
+₹909.99
+17 Nov 2025
+₹904.61
+03 Dec 2025
+₹888.55
+22 Dec 2025
+₹899.54
+11 Jan 2026
+₹885.05
+29 Jan 2026
+₹876.82
+17 Feb 2026
+₹909.40
+08 Mar 2026
+₹853.98
+26 Mar 2026
+₹821.28
+15 Apr 2026
+₹905.82
+05 May 2026
+₹941.40
+21 May 2026
+₹934.98
+10 Jun 2026
+₹906.77
+29 Jun 2026
+₹952.70
+16 Jul 2026
+₹953.53
+03 Aug 2026
+₹978.95
+20 Aug 2026
+₹982.19
+07 Sep 2026
+₹971.20
+27 Sep 2026
+₹931.41
+14 Oct 2026
+₹909.87
+03 Nov 2026
+₹917.19
+22 Nov 2026
+₹922.41
+10 Dec 2026
+₹946.24
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 09 Dec '26
-₹954.15
+NAV: 11 Dec '26
+₹946.24
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹17,967.42 Cr
+₹19,469.49 Cr
 Expense ratio
 0.99%
 Rating
@@ -271,21 +271,21 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,252
-+4.33%
+₹1,240
++3.33%
 3 years
 ₹3,600
-₹4,009
-+11.36%
+₹3,971
++10.31%
 5 years
 ₹6,000
-₹8,443
-+40.72%
+₹8,359
++39.32%
 10 years
 ₹12,000
-₹27,325
-+127.71%
-Holdings (172)
+₹27,051
++125.43%
+Holdings (174)
 Name
 Sector
 Instruments
@@ -293,615 +293,611 @@ Assets
 BSE Ltd
 Financial
 Equity
-3.02%
+3.21%
 Interglobe Aviation Ltd
 Industrials
 Equity
-2.70%
-Apar Industries Ltd
-Diversified
-Equity
-2.62%
+2.88%
 Ultratech Cement Ltd
 Materials
 Equity
-2.57%
-Vedanta Aluminium Metal Ltd
-Materials
-Equity
-2.55%
-Jindal Steel & Power Ltd
-Materials
-Equity
-2.34%
-Repo
-Unspecified
-Repo
-2.30%
-KPR Mills Ltd
-Consumer Discretionary
-Equity
-2.27%
-Samvardhana Motherson International Ltd
-Consumer Discretionary
-Equity
-2.17%
+2.75%
 Multi Commodity Exchange Of India Ltd
 Financial
 Equity
-2.14%
+2.72%
+Vedanta Aluminium Metal Ltd
+Materials
+Equity
+2.54%
+Jindal Steel & Power Ltd
+Materials
+Equity
+2.33%
+KPR Mills Ltd
+Consumer Discretionary
+Equity
+2.28%
+Samvardhana Motherson International Ltd
+Consumer Discretionary
+Equity
+2.21%
+Apar Industries Ltd
+Industrials
+Equity
+2.16%
 ABB India Ltd
 Industrials
 Equity
-1.91%
+2.01%
+PB Fintech Ltd
+Financial
+Equity
+2.00%
 Bharat Forge Ltd
 Consumer Discretionary
 Equity
-1.90%
+1.87%
+Syngene International Ltd
+Healthcare
+Equity
+1.84%
 Hindustan Aeronautics Ltd
 Industrials
 Equity
 1.79%
-Syngene International Ltd
-Healthcare
-Equity
-1.78%
-Manappuram Finance Ltd
-Financial
-Equity
-1.71%
-PB Fintech Ltd
-Financial
-Equity
-1.66%
-APL Apollo Tubes Ltd
-Industrials
-Equity
-1.62%
 JSW Steel Ltd
 Materials
 Equity
-1.56%
-Vedanta Ltd
-Materials
-Equity
-1.50%
+1.54%
 Paradeep Phosphates Ltd
 Materials
 Equity
-1.49%
+1.48%
+Vedanta Ltd
+Materials
+Equity
+1.47%
+Manappuram Finance Ltd
+Financial
+Equity
+1.45%
+Repo
+Unspecified
+Repo
+1.42%
 CG Power & Industrial Solutions Ltd
 Industrials
 Equity
-1.45%
+1.35%
+APL Apollo Tubes Ltd
+Industrials
+Equity
+1.29%
 Hindustan Petroleum Corporation Ltd
 Energy & Utilities
 Equity
-1.18%
-Bharat Petroleum Corporation Ltd
-Energy & Utilities
-Equity
-1.15%
+1.23%
 Oberoi Realty Ltd
 Real Estate
 Equity
-1.10%
+1.22%
+Bharat Petroleum Corporation Ltd
+Energy & Utilities
+Equity
+1.16%
 TVS Motor Company Ltd
+Consumer Discretionary
+Equity
+1.09%
+Mahindra & Mahindra Ltd
 Consumer Discretionary
 Equity
 1.07%
 Grasim Industries Ltd
 Materials
 Equity
-1.06%
-Sona BLW Precision Forgings Ltd
-Consumer Discretionary
+1.07%
+Jyoti CNC Automation Ltd.
+Industrials
+Equity
+1.07%
+Cummins India Ltd
+Industrials
 Equity
 1.05%
+GE T&D India Ltd
+Industrials
+Equity
+1.03%
 Blue Star Ltd
 Industrials
 Equity
 1.01%
-Jyoti CNC Automation Ltd.
-Industrials
-Equity
-0.95%
-Bajaj Finance Ltd
-Financial
-Equity
-0.95%
-Mahindra & Mahindra Ltd
+Sona BLW Precision Forgings Ltd
 Consumer Discretionary
 Equity
-0.94%
-UPL Ltd
-Materials
-Equity
-0.93%
-Kei Industries Ltd
-Industrials
-Equity
-0.91%
-GE T&D India Ltd
-Industrials
-Equity
-0.91%
-Muthoot Finance Ltd
-Financial
-Equity
-0.90%
-Tata Steel Ltd
-Materials
-Equity
-0.90%
+1.00%
 Sobha Ltd
 Real Estate
 Equity
-0.87%
-Aarti Industries Ltd
+0.97%
+UPL Ltd
 Materials
 Equity
-0.81%
+0.95%
+Welspun Corp Ltd
+Industrials
+Equity
+0.90%
+Lenskart Solutions Ltd.
+Consumer Discretionary
+Equity
+0.90%
+Muthoot Finance Ltd
+Financial
+Equity
+0.87%
 Ceat Ltd
 Consumer Discretionary
 Equity
-0.80%
-Hindalco Industries Ltd
+0.85%
+Kei Industries Ltd
+Industrials
+Equity
+0.84%
+Tata Steel Ltd
 Materials
 Equity
-0.80%
+0.82%
+Prestige Estates Projects Ltd
+Real Estate
+Equity
+0.81%
 SBI Cards & Payments Services Ltd
 Financial
 Equity
-0.77%
-Bajaj Auto Ltd
-Consumer Discretionary
-Equity
-0.76%
-Ami Organics Ltd
-Healthcare
-Equity
-0.75%
+0.78%
 SRF Ltd
+Materials
+Equity
+0.78%
+Hindalco Industries Ltd
+Materials
+Equity
+0.77%
+Aarti Industries Ltd
 Materials
 Equity
 0.75%
 PG Electroplast Ltd
 Industrials
 Equity
-0.72%
-Lenskart Solutions Ltd.
+0.71%
+Bajaj Auto Ltd
 Consumer Discretionary
 Equity
 0.71%
-Triveni Turbine Ltd
-Industrials
+Ami Organics Ltd
+Healthcare
 Equity
 0.71%
-CreditAccess Grameen Ltd
-Financial
-Equity
-0.70%
-Cummins India Ltd
-Industrials
-Equity
-0.68%
-Nippon Life India Asset Management Ltd
-Financial
-Equity
-0.68%
-Prestige Estates Projects Ltd
-Real Estate
-Equity
-0.67%
 Indusind Bank Ltd
 Financial
 Equity
-0.66%
-Ambuja Cements Ltd
-Materials
-Equity
-0.65%
-AIA Engineering Ltd
-Industrials
-Equity
-0.63%
-Atul Ltd
-Materials
-Equity
-0.61%
-Deepak Nitrite Ltd
-Materials
-Equity
-0.61%
-Piramal Pharma Ltd
-Healthcare
-Equity
-0.61%
-Titan Company Ltd
-Consumer Discretionary
-Equity
-0.60%
-Bharti Hexacom Ltd.
-Technology
-Equity
-0.59%
-IIFL Wealth Management Ltd
-Financial
-Equity
-0.58%
-Solar Industries India Ltd
-Materials
-Equity
-0.57%
+0.69%
 Kirloskar Oil Engines Ltd
 Industrials
 Equity
-0.56%
+0.69%
+Nippon Life India Asset Management Ltd
+Financial
+Equity
+0.69%
+IIFL Wealth Management Ltd
+Financial
+Equity
+0.68%
+Ambuja Cements Ltd
+Materials
+Equity
+0.68%
+Astra Microwave Products Ltd
+Industrials
+Equity
+0.64%
+Triveni Turbine Ltd
+Industrials
+Equity
+0.64%
 Godrej Properties Ltd
 Real Estate
 Equity
-0.56%
-Astra Microwave Products Ltd
-Technology
+0.63%
+Sansera Engineering Ltd
+Consumer Discretionary
 Equity
-0.55%
+0.62%
+CreditAccess Grameen Ltd
+Financial
+Equity
+0.62%
+Titan Company Ltd
+Consumer Discretionary
+Equity
+0.59%
+Deepak Nitrite Ltd
+Materials
+Equity
+0.57%
+Atul Ltd
+Materials
+Equity
+0.57%
 Aditya Birla Lifestyle Brands Ltd
 Consumer Discretionary
 Equity
-0.54%
-Rain Industries Ltd
+0.57%
+Piramal Pharma Ltd
+Healthcare
+Equity
+0.56%
+Solar Industries India Ltd
 Materials
 Equity
-0.53%
-Welspun Corp Ltd
+0.56%
+AIA Engineering Ltd
 Materials
+Equity
+0.54%
+Bharti Hexacom Ltd.
+Technology
 Equity
 0.52%
-Thermax Ltd
-Industrials
+Neogen Chemicals Ltd
+Materials
 Equity
-0.48%
-TBO Tek Ltd.
-Consumer Discretionary
+0.51%
+Dixon Technologies (India) Ltd
+Technology
 Equity
-0.48%
+0.50%
 Bajaj Finserv Ltd
 Financial
 Equity
-0.48%
-Indian Railway Catering & Tourism Corporation Ltd
-Industrials
-Equity
-0.48%
+0.50%
 Gujarat Fluorochemicals Ltd
 Materials
 Equity
-0.47%
-Gujarat Narmada Valley Fertilizers & Chemicals Ltd
-Materials
+0.50%
+Graphite India Ltd
+Industrials
 Equity
-0.45%
-Rainbow Childrens Medicare Ltd
-Healthcare
-Equity
-0.44%
+0.49%
 Apollo Tyres Ltd
 Consumer Discretionary
 Equity
-0.44%
-Polycab India Ltd
-Industrials
+0.46%
+TBO Tek Ltd.
+Consumer Discretionary
 Equity
-0.43%
+0.44%
 The Indian Hotels Company Ltd
 Consumer Discretionary
 Equity
-0.43%
-Bajaj Electricals Ltd
-Consumer Discretionary
-Equity
-0.43%
-Suven Pharmaceuticals Ltd
-Healthcare
-Equity
-0.43%
+0.44%
 Amber Enterprises India Ltd
 Consumer Discretionary
 Equity
-0.41%
-Neogen Chemicals Ltd
+0.44%
+Suven Pharmaceuticals Ltd
+Healthcare
+Equity
+0.44%
+Rainbow Childrens Medicare Ltd
+Healthcare
+Equity
+0.42%
+Rain Industries Ltd
 Materials
+Equity
+0.42%
+Bajaj Electricals Ltd
+Consumer Discretionary
+Equity
+0.41%
+Cash Margin
+Unspecified
+Cash Margin
+0.41%
+Voltas Ltd
+Industrials
 Equity
 0.40%
 Mahindra CIE Automotive Ltd
 Consumer Discretionary
 Equity
+0.40%
+Thermax Ltd
+Industrials
+Equity
 0.39%
-Voltas Ltd
-Industrials
-Equity
-0.38%
 Siemens Ltd
-Diversified
-Equity
-0.38%
-Graphite India Ltd
 Industrials
 Equity
-0.37%
+0.39%
+Polycab India Ltd
+Industrials
+Equity
+0.39%
 Shriram Transport Finance Company Ltd
 Financial
 Equity
-0.37%
+0.39%
 HDFC Asset Management Company Ltd
 Financial
 Equity
-0.36%
-Laxmi Organic Industries Ltd
+0.37%
+Gujarat Narmada Valley Fertilizers & Chemicals Ltd
 Materials
 Equity
-0.35%
-VIP Industries Ltd
-Consumer Discretionary
-Equity
-0.35%
+0.37%
 IRB Infrastructure Developers Ltd
 Industrials
+Equity
+0.35%
+Balkrishna Industries Ltd
+Consumer Discretionary
 Equity
 0.35%
 Gufic Biosciences Ltd
 Healthcare
 Equity
 0.34%
-Balkrishna Industries Ltd
+Zetwerk Manufacturing Businesses Ltd.
+Industrials
+Equity
+0.34%
+Fine Organic Industries Ltd
+Materials
+Equity
+0.32%
+Laxmi Organic Industries Ltd
+Materials
+Equity
+0.32%
+VIP Industries Ltd
 Consumer Discretionary
 Equity
 0.32%
 Carborundum Universal Ltd
 Materials
 Equity
-0.32%
-Astral Ltd
-Industrials
-Equity
-0.32%
-Zetwerk Manufacturing Businesses Ltd.
-Industrials
-Equity
-0.31%
-Dixon Technologies (India) Ltd
-Consumer Discretionary
-Equity
-0.31%
-Fine Organic Industries Ltd
+0.30%
+Navin Fluorine International Ltd
 Materials
 Equity
-0.31%
-Sansera Engineering Ltd
+0.30%
+EIH Ltd
 Consumer Discretionary
 Equity
-0.30%
-Dr. Reddy's Laboratories Ltd
-Healthcare
-Equity
-0.29%
+0.28%
 Kanohar Electricals Ltd Equity
 Industrials
 Equity
-0.29%
-RHI Magnesita India Ltd
-Materials
-Equity
 0.28%
-CSB Bank Ltd
-Financial
-Equity
-0.28%
-Astrazeneca Pharma India Ltd
-Healthcare
+Belrise Industries Ltd.
+Consumer Discretionary
 Equity
 0.28%
 Eicher Motors Ltd
 Consumer Discretionary
 Equity
-0.27%
-Navin Fluorine International Ltd
-Materials
-Equity
-0.27%
-Equitas Small Finance Bank Ltd
-Financial
-Equity
-0.26%
-Vesuvius India Ltd
+0.28%
+Astral Ltd
 Industrials
 Equity
-0.26%
-EIH Ltd
-Consumer Discretionary
-Equity
-0.25%
-National Aluminium Company Ltd
-Materials
-Equity
-0.24%
-Whirlpool Of India Ltd
-Consumer Discretionary
-Equity
-0.24%
+0.28%
 Coromandel International Ltd
 Materials
 Equity
-0.23%
-Cholamandalam Investment & Finance Company Ltd
+0.27%
+Dr. Reddy's Laboratories Ltd
+Healthcare
+Equity
+0.27%
+CSB Bank Ltd
 Financial
 Equity
-0.23%
-Grindwell Norton Ltd
+0.26%
+Astrazeneca Pharma India Ltd
+Healthcare
+Equity
+0.25%
+Vesuvius India Ltd
+Industrials
+Equity
+0.24%
+National Aluminium Company Ltd
 Materials
 Equity
-0.23%
-Belrise Industries Ltd.
+0.22%
+BEML Ltd
+Industrials
+Equity
+0.22%
+Whirlpool Of India Ltd
 Consumer Discretionary
 Equity
 0.22%
-Archean Chemical Industries Ltd
-Materials
-Equity
-0.21%
 Supreme Industries Ltd
-Materials
+Industrials
 Equity
 0.21%
 Birla Corporation Ltd
 Materials
 Equity
 0.20%
+Grindwell Norton Ltd
+Materials
+Equity
+0.20%
+Minda Corporation Ltd
+Consumer Discretionary
+Equity
+0.20%
+Archean Chemical Industries Ltd
+Materials
+Equity
+0.20%
+Indian Railway Catering & Tourism Corporation Ltd
+Consumer Discretionary
+Equity
+0.19%
+Vedanta Iron And Steel Ltd
+Materials
+Equity
+0.19%
+FSN E-Commerce Ventures Ltd
+Consumer Discretionary
+Equity
+0.19%
 Akzo Nobel India Ltd
 Materials
 Equity
-0.18%
-Usha Martin Ltd
+0.17%
+Jindal Saw Ltd
 Materials
 Equity
-0.18%
-Tata Motors Ltd
+0.17%
+UNO Minda Ltd
 Consumer Discretionary
 Equity
-0.18%
-Voltamp Transformers Ltd
-Industrials
-Equity
-0.18%
-BEML Ltd
-Industrials
+0.17%
+Usha Martin Ltd
+Materials
 Equity
 0.17%
 Aequs Ltd.
 Technology
 Equity
-0.17%
-Vedanta Iron And Steel Ltd
-Materials
+0.16%
+Tata Motors Ltd
+Consumer Discretionary
 Equity
 0.16%
-Camlin Fine Sciences Ltd
-Materials
-Equity
-0.16%
-PCBL Ltd
-Materials
+Voltamp Transformers Ltd
+Industrials
 Equity
 0.15%
-PI Industries Ltd
-Materials
+Equitas Small Finance Bank Ltd
+Financial
 Equity
-0.14%
-UNO Minda Ltd
-Consumer Discretionary
-Equity
-0.14%
-Steel Authority Of India Ltd
-Materials
-Equity
-0.14%
-Minda Corporation Ltd
-Consumer Discretionary
-Equity
-0.13%
+0.15%
 Schloss Bangalore Ltd.
 Consumer Discretionary
 Equity
-0.13%
-Bandhan Bank Ltd
-Financial
-Equity
-0.13%
-NOCIL Ltd
+0.14%
+PCBL Ltd
 Materials
 Equity
 0.13%
+Century Textiles & Industries Ltd
+Real Estate
+Equity
+0.13%
+Steel Authority Of India Ltd
+Materials
+Equity
+0.13%
+Camlin Fine Sciences Ltd
+Materials
+Equity
+0.12%
 ZF Commercial Vehicle Control Systems India Ltd
 Consumer Discretionary
+Equity
+0.12%
+Delhivery Ltd
+Industrials
 Equity
 0.12%
 Sudarshan Chemical Industries Ltd
 Materials
 Equity
 0.12%
-CMR Green Technologies Ltd.
+NOCIL Ltd
 Materials
 Equity
 0.12%
-Century Textiles & Industries Ltd
+CMR Green Technologies Ltd.
 Materials
+Equity
+0.11%
+Siemens Energy India Ltd
+Industrials
 Equity
 0.11%
 Clean Max Enviro Energy Solutions Ltd.
 Energy & Utilities
 Equity
-0.11%
-Delhivery Ltd
-Industrials
-Equity
-0.11%
-Cyient Ltd
-Technology
-Equity
-0.11%
-Siemens Energy India Ltd
-Energy & Utilities
-Equity
 0.10%
-Finolex Cables Ltd
-Industrials
+Deepak Fertilisers & Petrochemicals Corporation Ltd
+Materials
 Equity
 0.10%
 Jindal Stainless Ltd
 Materials
 Equity
+0.10%
+Finolex Cables Ltd
+Industrials
+Equity
 0.09%
 UTI Asset Management Company Ltd
 Financial
 Equity
-0.09%
+0.08%
 Chambal Fertilisers & Chemicals Ltd
 Materials
 Equity
 0.08%
+VA Tech Wabag Ltd
+Industrials
+Equity
+0.07%
 JSW Energy Ltd
 Energy & Utilities
 Equity
-0.08%
-Deepak Fertilisers & Petrochemicals Corporation Ltd
+0.07%
+PI Industries Ltd
 Materials
 Equity
-0.08%
-VA Tech Wabag Ltd
-Energy & Utilities
-Equity
-0.08%
+0.07%
 Universal Cables Ltd
 Industrials
 Equity
-0.08%
-KALPATARU LIMITED EQ
-Unspecified
-Equity
 0.07%
-Hero Motocorp Ltd
-Consumer Discretionary
+KALPATARU LIMITED EQ
+Real Estate
 Equity
 0.06%
 Aditya Birla Sun Life AMC Ltd
 Financial
 Equity
-0.05%
+0.06%
+Hero Motocorp Ltd
+Consumer Discretionary
+Equity
+0.06%
 Endurance Technologies Ltd
 Consumer Discretionary
 Equity
-0.05%
+0.06%
+Varroc Engineering Ltd
+Consumer Discretionary
+Equity
+0.06%
 Escorts Kubota Ltd
 Industrials
 Equity
@@ -909,7 +905,7 @@ Equity
 Exide Industries Ltd
 Consumer Discretionary
 Equity
-0.04%
+0.05%
 Cyient DLM Ltd.
 Industrials
 Equity
@@ -918,6 +914,10 @@ Elgi Equipments Ltd
 Industrials
 Equity
 0.04%
+Mahindra & Mahindra Financial Services Ltd
+Financial
+Equity
+0.03%
 Aditya Birla Fashion and Retail Ltd
 Consumer Discretionary
 Equity
@@ -928,14 +928,6 @@ Equity
 0.03%
 SKF India Ltd
 Industrials
-Equity
-0.03%
-Indian Energy Exchange Ltd
-Financial
-Equity
-0.03%
-Jindal Saw Ltd
-Materials
 Equity
 0.03%
 Arvind Ltd
@@ -954,10 +946,6 @@ Thirumalai Chemicals Ltd
 Materials
 Equity
 0.01%
-AFCONS INFRASTRUCTURE LIMITED EQ
-Industrials
-Equity
-0.01%
 Ingersoll Rand India Ltd
 Industrials
 Equity
@@ -970,20 +958,40 @@ Alkyl Amines Chemicals Ltd
 Materials
 Equity
 0.01%
+Indian Energy Exchange Ltd
+Financial
+Equity
+0.01%
 Premier Energies Ltd.
 Energy & Utilities
 Equity
 0.00%
+Lumax Industries Ltd
+Consumer Discretionary
+Equity
+0.00%
+Standard Glass Lining Technology Ltd.
+Industrials
+Equity
+0.00%
+Net Current Assets
+Unspecified
+Net Current Assets
+0.00%
 Net Payables
 Unspecified
 Net Payables
--0.13%
+-0.00%
+SBI Cards & Payments Services Ltd Futures
+Financial
+Futures
+-0.25%
 See All
 Minimum investments
 Min. for 1st investment
 ₹5,000
 Min. for 2nd investment
-₹1,000
+₹100
 Min. for SIP
 ₹100
 Understand terms
@@ -1000,10 +1008,10 @@ Name
 10Y
 All
 Fund returns
-+12.6%
-+14.6%
-+15.3%
-+15.8%
++12.2%
++14.3%
++15.2%
++15.7%
 Category average (Equity Multi Cap)
 +13.6%
 +15.1%
@@ -1011,7 +1019,7 @@ Category average (Equity Multi Cap)
 +19.3%
 Rank (Equity Multi Cap)
 15
-5
+6
 --
 --
 Understand terms
@@ -1046,24 +1054,24 @@ Name
 3Y
 Fund Size(Cr)
 Axis Multicap Fund Direct Growth
-+19.96%
-+19.25%
-12,234.02
++20.19%
++19.14%
+14,021.18
 WhiteOak Capital Multi Cap Fund Direct Growth
-+11.23%
-+17.03%
-4,377.31
++11.44%
++16.86%
+4,930.88
 Kotak Multi Cap Fund Direct Growth
-+7.22%
-+14.83%
-29,757.15
++6.75%
++14.68%
+33,544.12
 ICICI Prudential Multi Cap Fund Direct Growth
-+9.14%
-+12.61%
-17,967.42
++8.27%
++12.24%
+19,469.49
 Nippon India Multi Cap Fund Direct Growth
-+4.13%
-+12.05%
++3.59%
++11.84%
 58,200.05
 Compare
 Fund management
@@ -1143,7 +1151,7 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 09 Dec 2026 is ₹954.15.
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 11 Dec 2026 is ₹946.24.
 The ICICI Prudential Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
@@ -1181,12 +1189,4 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Other plans in the same fund
 Name
-ICICI Prudential Multi Cap Fund Direct IDCW
-Recently viewed
-ICICI Prudential Silver ETF FoF Direct Growth
-+26.82%
-3Y
-ICICI Prudential Large Cap Fund Direct Growth
-+10.75%
-3Y
-ICICI Prude
+ICICI Prudenti

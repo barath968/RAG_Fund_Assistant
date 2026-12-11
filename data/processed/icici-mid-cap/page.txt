@@ -82,7 +82,7 @@ Very High Risk
 7
 8
 9
-7
+6
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-4
+9
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-9
+8
 0
 1
 2
@@ -118,143 +118,143 @@ Very High Risk
 9
 %
 3Y annualised
-+1.36%
+-1.16%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹240.06
-28 Dec 2023
-₹247.23
-15 Jan 2024
-₹254.84
-05 Feb 2024
-₹266.55
-21 Feb 2024
-₹267.14
-12 Mar 2024
-₹252.91
-31 Mar 2024
-₹270.68
-21 Apr 2024
-₹274.37
-08 May 2024
-₹275.13
-28 May 2024
-₹297.27
-13 Jun 2024
-₹318.45
-03 Jul 2024
-₹323.75
-22 Jul 2024
-₹315.53
-08 Aug 2024
-₹316.67
-27 Aug 2024
-₹324.10
-15 Sep 2024
-₹332.59
-02 Oct 2024
-₹331.74
-21 Oct 2024
-₹315.26
-07 Nov 2024
-₹316.16
-28 Nov 2024
-₹318.13
-16 Dec 2024
-₹328.68
-05 Jan 2025
-₹312.39
-21 Jan 2025
-₹295.08
-09 Feb 2025
-₹293.00
-26 Feb 2025
-₹274.98
-18 Mar 2025
-₹285.35
-03 Apr 2025
-₹277.64
-27 Apr 2025
-₹296.00
-14 May 2025
-₹313.72
-02 Jun 2025
-₹324.09
-18 Jun 2025
-₹326.37
-07 Jul 2025
-₹339.30
-23 Jul 2025
-₹340.67
-11 Aug 2025
-₹326.35
-31 Aug 2025
-₹328.89
-17 Sep 2025
-₹341.13
-06 Oct 2025
-₹336.10
-27 Oct 2025
-₹347.25
-13 Nov 2025
-₹350.81
-02 Dec 2025
-₹346.46
-18 Dec 2025
-₹349.38
-07 Jan 2026
-₹352.22
-27 Jan 2026
-₹346.27
-15 Feb 2026
-₹357.83
-04 Mar 2026
-₹354.50
-23 Mar 2026
-₹331.23
-12 Apr 2026
-₹354.62
-03 May 2026
-₹374.62
-19 May 2026
-₹380.27
-08 Jun 2026
-₹370.23
-24 Jun 2026
-₹382.14
-14 Jul 2026
-₹382.78
-30 Jul 2026
-₹382.26
-18 Aug 2026
-₹391.23
-03 Sep 2026
-₹391.79
-23 Sep 2026
-₹379.58
-12 Oct 2026
-₹366.75
-01 Nov 2026
-₹356.78
-18 Nov 2026
-₹375.59
-08 Dec 2026
-₹386.69
+11 Dec 2023
+₹239.77
+31 Dec 2023
+₹248.35
+16 Jan 2024
+₹252.15
+06 Feb 2024
+₹266.54
+22 Feb 2024
+₹268.21
+13 Mar 2024
+₹257.52
+01 Apr 2024
+₹273.93
+22 Apr 2024
+₹276.34
+09 May 2024
+₹276.80
+29 May 2024
+₹293.37
+17 Jun 2024
+₹320.45
+04 Jul 2024
+₹324.92
+23 Jul 2024
+₹318.26
+11 Aug 2024
+₹317.25
+28 Aug 2024
+₹323.76
+16 Sep 2024
+₹332.30
+03 Oct 2024
+₹328.49
+22 Oct 2024
+₹315.97
+10 Nov 2024
+₹314.58
+01 Dec 2024
+₹322.32
+18 Dec 2024
+₹324.32
+06 Jan 2025
+₹314.04
+23 Jan 2025
+₹295.11
+10 Feb 2025
+₹284.71
+02 Mar 2025
+₹270.44
+19 Mar 2025
+₹286.16
+07 Apr 2025
+₹271.31
+28 Apr 2025
+₹296.45
+18 May 2025
+₹317.79
+03 Jun 2025
+₹326.98
+22 Jun 2025
+₹332.95
+08 Jul 2025
+₹338.71
+27 Jul 2025
+₹331.34
+12 Aug 2025
+₹328.55
+02 Sep 2025
+₹332.69
+18 Sep 2025
+₹340.79
+08 Oct 2025
+₹337.35
+28 Oct 2025
+₹349.19
+17 Nov 2025
+₹350.91
+03 Dec 2025
+₹346.66
+22 Dec 2025
+₹354.32
+11 Jan 2026
+₹347.26
+29 Jan 2026
+₹345.91
+17 Feb 2026
+₹361.68
+08 Mar 2026
+₹345.77
+26 Mar 2026
+₹332.13
+15 Apr 2026
+₹364.49
+05 May 2026
+₹380.50
+21 May 2026
+₹380.93
+10 Jun 2026
+₹364.96
+29 Jun 2026
+₹380.58
+16 Jul 2026
+₹379.80
+03 Aug 2026
+₹386.22
+20 Aug 2026
+₹394.15
+07 Sep 2026
+₹390.97
+27 Sep 2026
+₹372.71
+14 Oct 2026
+₹364.74
+03 Nov 2026
+₹368.53
+22 Nov 2026
+₹370.13
+10 Dec 2026
+₹381.19
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 09 Dec '26
-₹386.69
+NAV: 11 Dec '26
+₹381.19
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹7,695.30 Cr
+₹8,453.30 Cr
 Expense ratio
 1.06%
 Rating
@@ -271,241 +271,245 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,267
-+5.58%
+₹1,252
++4.33%
 3 years
 ₹3,600
-₹4,300
-+19.44%
+₹4,246
++17.94%
 5 years
 ₹6,000
-₹9,318
-+55.30%
+₹9,200
++53.33%
 10 years
 ₹12,000
-₹31,676
-+163.97%
-Holdings (88)
+₹31,273
++160.61%
+Holdings (89)
 Name
 Sector
 Instruments
 Assets
-Apar Industries Ltd
-Diversified
-Equity
-5.58%
-Hindustan Petroleum Corporation Ltd
-Energy & Utilities
-Equity
-5.46%
 Multi Commodity Exchange Of India Ltd
 Financial
 Equity
-5.43%
+6.35%
+Hindustan Petroleum Corporation Ltd
+Energy & Utilities
+Equity
+5.63%
+Apar Industries Ltd
+Industrials
+Equity
+4.53%
 BSE Ltd
 Financial
 Equity
-4.62%
-APL Apollo Tubes Ltd
-Industrials
-Equity
-4.04%
+4.49%
 Jindal Steel & Power Ltd
 Materials
 Equity
-3.84%
-Jindal Stainless Ltd
-Materials
-Equity
-2.72%
+3.77%
 Prestige Estates Projects Ltd
 Real Estate
 Equity
-2.72%
-Kei Industries Ltd
+3.22%
+APL Apollo Tubes Ltd
 Industrials
 Equity
-2.63%
-Bharat Forge Ltd
-Consumer Discretionary
-Equity
-2.63%
+2.79%
 PB Fintech Ltd
 Financial
 Equity
-2.61%
+2.73%
+Jindal Stainless Ltd
+Materials
+Equity
+2.70%
+Bharat Forge Ltd
+Consumer Discretionary
+Equity
+2.55%
 Muthoot Finance Ltd
 Financial
 Equity
-2.58%
-Repo
-Unspecified
-Repo
-2.43%
-UPL Ltd
-Materials
+2.47%
+Kei Industries Ltd
+Industrials
 Equity
-2.31%
-KPR Mills Ltd
-Consumer Discretionary
-Equity
-2.22%
+2.40%
 Navin Fluorine International Ltd
 Materials
 Equity
-2.15%
+2.35%
+UPL Ltd
+Materials
+Equity
+2.33%
+KPR Mills Ltd
+Consumer Discretionary
+Equity
+2.20%
 Sona BLW Precision Forgings Ltd
 Consumer Discretionary
 Equity
-2.09%
+1.96%
 Nippon Life India Asset Management Ltd
 Financial
 Equity
 1.93%
-GE T&D India Ltd
-Industrials
-Equity
-1.87%
-Cummins India Ltd
-Industrials
-Equity
-1.72%
 UNO Minda Ltd
 Consumer Discretionary
 Equity
-1.64%
+1.92%
+Repo
+Unspecified
+Repo
+1.91%
+GE T&D India Ltd
+Industrials
+Equity
+1.88%
+Dixon Technologies (India) Ltd
+Technology
+Equity
+1.76%
 Hitachi Energy India Ltd
 Industrials
 Equity
-1.64%
-Vedanta Aluminium Metal Ltd
-Materials
-Equity
-1.57%
-SRF Ltd
-Materials
-Equity
-1.55%
+1.75%
 Godrej Properties Ltd
 Real Estate
 Equity
-1.51%
+1.69%
 IIFL Wealth Management Ltd
 Financial
 Equity
-1.45%
-Escorts Kubota Ltd
+1.68%
+SRF Ltd
+Materials
+Equity
+1.58%
+Vedanta Aluminium Metal Ltd
+Materials
+Equity
+1.53%
+Cummins India Ltd
 Industrials
 Equity
-1.42%
-Dixon Technologies (India) Ltd
-Consumer Discretionary
-Equity
-1.39%
-Schaeffler India Ltd
-Industrials
-Equity
-1.32%
-Samvardhana Motherson International Ltd
-Consumer Discretionary
-Equity
-1.31%
+1.51%
 Gujarat Fluorochemicals Ltd
 Materials
 Equity
-1.28%
+1.35%
+Samvardhana Motherson International Ltd
+Consumer Discretionary
+Equity
+1.32%
+Escorts Kubota Ltd
+Industrials
+Equity
+1.31%
 Indusind Bank Ltd
 Financial
 Equity
-1.25%
+1.29%
+Schaeffler India Ltd
+Industrials
+Equity
+1.23%
 Lenskart Solutions Ltd.
 Consumer Discretionary
 Equity
-1.20%
+1.18%
+Welspun Corp Ltd
+Industrials
+Equity
+1.12%
+Oberoi Realty Ltd
+Real Estate
+Equity
+1.07%
 Steel Authority Of India Ltd
 Materials
 Equity
-1.14%
+1.05%
 Supreme Industries Ltd
-Materials
-Equity
-1.05%
-Vedanta Ltd
-Materials
-Equity
-1.05%
-Polycab India Ltd
 Industrials
 Equity
-0.97%
-Oberoi Realty Ltd
-Real Estate
+1.02%
+Vedanta Ltd
+Materials
 Equity
 0.97%
 Thermax Ltd
 Industrials
 Equity
-0.94%
+0.92%
+Polycab India Ltd
+Industrials
+Equity
+0.86%
 National Aluminium Company Ltd
 Materials
 Equity
-0.92%
-Dr. Reddy's Laboratories Ltd
-Healthcare
-Equity
-0.80%
+0.83%
 Voltas Ltd
 Industrials
 Equity
-0.79%
-Blue Star Ltd
-Industrials
-Equity
-0.76%
-Astral Ltd
-Industrials
-Equity
-0.74%
-Grindwell Norton Ltd
+0.81%
+Coromandel International Ltd
 Materials
 Equity
-0.73%
+0.80%
 BEML Ltd
 Industrials
 Equity
-0.71%
+0.78%
+Blue Star Ltd
+Industrials
+Equity
+0.75%
+Dr. Reddy's Laboratories Ltd
+Healthcare
+Equity
+0.74%
 Jyoti CNC Automation Ltd.
 Industrials
+Equity
+0.70%
+Astral Ltd
+Industrials
+Equity
+0.64%
+Grindwell Norton Ltd
+Materials
 Equity
 0.63%
 Deepak Nitrite Ltd
 Materials
 Equity
-0.63%
-Coromandel International Ltd
-Materials
-Equity
-0.60%
+0.58%
 Ambuja Cements Ltd
 Materials
 Equity
-0.55%
+0.57%
+FSN E-Commerce Ventures Ltd
+Consumer Discretionary
+Equity
+0.53%
 One 97 Communications Ltd
 Industrials
 Equity
-0.42%
+0.44%
 Endurance Technologies Ltd
 Consumer Discretionary
 Equity
-0.41%
+0.43%
 Aarti Industries Ltd
 Materials
 Equity
-0.40%
-Indian Railway Catering & Tourism Corporation Ltd
-Industrials
-Equity
-0.38%
+0.36%
 SBI Cards & Payments Services Ltd
 Financial
 Equity
@@ -513,47 +517,43 @@ Equity
 Piramal Pharma Ltd
 Healthcare
 Equity
-0.34%
-FSN E-Commerce Ventures Ltd
+0.31%
+Indian Railway Catering & Tourism Corporation Ltd
 Consumer Discretionary
 Equity
-0.33%
+0.30%
 IRB Infrastructure Developers Ltd
 Industrials
 Equity
-0.29%
-Atul Ltd
-Materials
-Equity
-0.27%
+0.28%
 Ather Energy Ltd.
 Consumer Discretionary
 Equity
+0.27%
+Bharat Heavy Electricals Ltd
+Industrials
+Equity
 0.26%
+Cash Margin
+Unspecified
+Cash Margin
+0.25%
+Neogen Chemicals Ltd
+Materials
+Equity
+0.25%
+Atul Ltd
+Materials
+Equity
+0.25%
 Syngene International Ltd
 Healthcare
 Equity
 0.22%
-Neogen Chemicals Ltd
-Materials
-Equity
-0.20%
-Welspun Corp Ltd
-Materials
-Equity
-0.19%
 Ratnamani Metals & Tubes Ltd
-Materials
+Industrials
 Equity
-0.18%
-PI Industries Ltd
-Materials
-Equity
-0.18%
-Premier Energies Ltd.
-Energy & Utilities
-Equity
-0.17%
+0.16%
 JSW Infrastructure Ltd
 Industrials
 Equity
@@ -561,11 +561,11 @@ Equity
 MRF Ltd
 Consumer Discretionary
 Equity
-0.15%
-Honeywell Automation India Ltd
-Technology
+0.16%
+Premier Energies Ltd.
+Energy & Utilities
 Equity
-0.13%
+0.15%
 Interglobe Aviation Ltd
 Industrials
 Equity
@@ -573,24 +573,28 @@ Equity
 Balkrishna Industries Ltd
 Consumer Discretionary
 Equity
-0.12%
-Carborundum Universal Ltd
-Materials
+0.13%
+Honeywell Automation India Ltd
+Industrials
 Equity
 0.12%
 DEWAN HOUSING FINANCE CORP. LTD. EQ
 Financial
 Equity
-0.12%
-Vedanta Iron And Steel Ltd
+0.11%
+Carborundum Universal Ltd
 Materials
 Equity
 0.11%
-Crompton Greaves Consumer Electricals Ltd
-Consumer Discretionary
+JK Cement Ltd
+Materials
 Equity
 0.10%
-JK Cement Ltd
+Vedanta Iron And Steel Ltd
+Materials
+Equity
+0.09%
+PI Industries Ltd
 Materials
 Equity
 0.09%
@@ -630,18 +634,18 @@ Crisil Ltd
 Industrials
 Equity
 0.00%
-Gujarat Gas Ltd
-Energy & Utilities
-Equity
+Net Current Assets
+Unspecified
+Net Current Assets
 0.00%
-GSPL Transmission Ltd
-Energy & Utilities
-Equity
-0.00%
+SBI Cards & Payments Services Ltd Futures
+Financial
+Futures
+-0.16%
 Net Payables
 Unspecified
 Net Payables
--0.21%
+-0.23%
 See All
 Minimum investments
 Min. for 1st investment
@@ -664,17 +668,17 @@ Name
 10Y
 All
 Fund returns
-+17.5%
-+16.8%
-+17.4%
-+18.9%
++17.0%
++16.3%
++17.2%
++18.8%
 Category average (Equity Mid Cap)
 +13.3%
 +15.5%
 +17.3%
 +18.4%
 Rank (Equity Mid Cap)
-4
+5
 9
 11
 --
@@ -708,24 +712,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Mid Cap Fund Direct Growth
-+18.41%
-+23.36%
-18,844.76
++17.69%
++23.08%
+18,790.41
 HSBC Midcap Fund Direct Growth
-+23.52%
-+20.46%
-16,771.54
++23.42%
++20.12%
+18,512.78
 WhiteOak Capital Mid Cap Fund Direct Growth
-+14.40%
-+19.01%
-7,785.51
++14.48%
++18.76%
+8,759.60
 Edelweiss Mid Cap Direct Plan Growth
-+7.84%
-+17.38%
-18,724.52
++7.43%
++17.04%
+20,753.35
 Nippon India Growth Mid Cap Fund Direct Growth
-+9.82%
-+14.57%
++9.52%
++14.28%
 53,832.19
 Compare
 Fund management
@@ -805,7 +809,7 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Mid Cap Direct Plan Growth
 ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an
-ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 09 Dec 2026 is ₹386.69.
+ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 11 Dec 2026 is ₹381.19.
 The ICICI Prudential Mid Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -846,16 +850,16 @@ Name
 ICICI Prudential Mid Cap Direct Plan IDCW
 Recently viewed
 HDFC Multi Cap Fund Direct Growth
-+10.03%
++9.79%
 3Y
 HDFC Silver ETF FoF Direct Growth
-+26.81%
++26.36%
 3Y
 HDFC Large Cap Fund Direct Growth
-+8.55%
++8.35%
 3Y
 HDFC Small Cap Fund Direct Growth
-+7.92%
++7.68%
 3Y
 FAQs
 How to Invest in ICICI Prudential Mid Cap Direct Plan Growth?
@@ -868,17 +872,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Mid Cap Direct Plan Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does ICICI Prudential Mid Cap Direct Plan Growth provide?
-The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.94% since its inception.
+The ICICI Prudential Mid Cap Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 18.83% since its inception.
 How much expense ratio is charged by ICICI Prudential Mid Cap Direct Plan Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 09 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 11 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Mid Cap Direct Plan Growth is ₹7,695.30Cr as of 09 Dec 2026.
+of ICICI Prudential Mid Cap Direct Plan Growth is ₹8,453.30Cr as of 11 Dec 2026.
 How to Redeem ICICI Prudential Mid Cap Direct Plan Growth?
 If you want to sell your ICICI Prudential Mid Cap Direct Plan Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -891,7 +895,7 @@ Lumpsum
 investment of ICICI Prudential Mid Cap Direct Plan Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Mid Cap Direct Plan Growth?
-The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹386.69 as of 09 Dec 2026.
+The NAV of ICICI Prudential Mid Cap Direct Plan Growth is ₹381.19 as of 11 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Mid Cap Direct Plan Growth?
 The
 PE ratio
@@ -945,7 +949,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.2.8
+Version: 8.3.0
 Share Market
 Indices
 F&O
@@ -1014,7 +1018,4 @@ Dow Jones Index
 Gift Nifty
 BSE BANKEX
 India VIX
-NIFTY Pharma
-HANG SENG Index
-BSE 100
-FTSE 100 Index
+NIFTY Ph

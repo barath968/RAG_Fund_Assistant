@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-large-cap",
   "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-09T18:22:56+00:00",
+  "fetched_at": "2026-12-11T21:20:56+00:00",
   "html_path": "data/raw/hdfc-large-cap.html",
   "meta_path": "data/raw/hdfc-large-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 561864
+  "html_bytes": 564219
 }

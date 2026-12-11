@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-3
+1
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-9
+0
 0
 1
 2
@@ -118,143 +118,143 @@ Very High Risk
 9
 %
 3Y annualised
-+0.37%
+-0.90%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹157.48
-28 Dec 2023
-₹161.48
-15 Jan 2024
-₹164.83
-05 Feb 2024
-₹171.80
-21 Feb 2024
-₹172.37
-12 Mar 2024
-₹164.19
-31 Mar 2024
-₹173.67
-21 Apr 2024
-₹174.09
-08 May 2024
-₹174.30
-28 May 2024
-₹185.41
-13 Jun 2024
-₹196.16
-03 Jul 2024
-₹200.70
-22 Jul 2024
-₹200.82
-08 Aug 2024
-₹201.97
-27 Aug 2024
-₹206.56
-15 Sep 2024
-₹211.88
-02 Oct 2024
-₹209.76
-21 Oct 2024
-₹201.88
-07 Nov 2024
-₹204.99
-28 Nov 2024
-₹205.51
-16 Dec 2024
-₹212.24
-05 Jan 2025
-₹206.22
-21 Jan 2025
-₹194.89
-09 Feb 2025
-₹193.17
-26 Feb 2025
-₹182.39
-18 Mar 2025
-₹186.67
-03 Apr 2025
-₹184.71
-27 Apr 2025
-₹196.00
-14 May 2025
-₹203.71
-02 Jun 2025
+11 Dec 2023
+₹157.40
+31 Dec 2023
+₹161.96
+16 Jan 2024
+₹163.22
+06 Feb 2024
+₹172.16
+22 Feb 2024
+₹172.99
+13 Mar 2024
+₹167.46
+01 Apr 2024
+₹175.55
+22 Apr 2024
+₹174.40
+09 May 2024
+₹175.22
+29 May 2024
+₹183.32
+17 Jun 2024
+₹196.89
+04 Jul 2024
+₹201.37
+23 Jul 2024
+₹203.14
+11 Aug 2024
+₹201.18
+28 Aug 2024
+₹205.80
+16 Sep 2024
+₹212.15
+03 Oct 2024
 ₹207.53
-18 Jun 2025
-₹207.64
-07 Jul 2025
+22 Oct 2024
+₹203.37
+10 Nov 2024
+₹203.85
+01 Dec 2024
+₹206.72
+18 Dec 2024
+₹210.88
+06 Jan 2025
+₹207.12
+23 Jan 2025
+₹194.56
+10 Feb 2025
+₹188.39
+02 Mar 2025
+₹178.67
+19 Mar 2025
+₹188.32
+07 Apr 2025
+₹181.74
+28 Apr 2025
+₹196.38
+18 May 2025
+₹205.71
+03 Jun 2025
+₹208.46
+22 Jun 2025
+₹209.36
+08 Jul 2025
 ₹217.45
-23 Jul 2025
-₹216.85
-11 Aug 2025
-₹209.87
-31 Aug 2025
-₹211.77
-17 Sep 2025
-₹218.33
-06 Oct 2025
-₹215.97
-27 Oct 2025
-₹221.83
-13 Nov 2025
-₹224.35
-02 Dec 2025
-₹224.19
-18 Dec 2025
-₹224.13
-07 Jan 2026
-₹223.69
-27 Jan 2026
-₹219.87
-15 Feb 2026
-₹224.57
-04 Mar 2026
-₹217.05
-23 Mar 2026
-₹202.87
-12 Apr 2026
-₹213.69
-03 May 2026
-₹218.53
-19 May 2026
-₹220.39
-08 Jun 2026
-₹220.41
-24 Jun 2026
-₹226.92
-14 Jul 2026
-₹230.53
-30 Jul 2026
-₹233.49
-18 Aug 2026
-₹235.53
-03 Sep 2026
-₹234.58
-23 Sep 2026
-₹226.84
-12 Oct 2026
-₹221.29
-01 Nov 2026
-₹218.23
-18 Nov 2026
-₹230.39
-08 Dec 2026
-₹234.93
+27 Jul 2025
+₹213.15
+12 Aug 2025
+₹210.62
+02 Sep 2025
+₹213.16
+18 Sep 2025
+₹218.77
+08 Oct 2025
+₹216.54
+28 Oct 2025
+₹222.52
+17 Nov 2025
+₹224.79
+03 Dec 2025
+₹224.27
+22 Dec 2025
+₹224.89
+11 Jan 2026
+₹221.70
+29 Jan 2026
+₹221.44
+17 Feb 2026
+₹226.72
+08 Mar 2026
+₹210.94
+26 Mar 2026
+₹204.04
+15 Apr 2026
+₹218.21
+05 May 2026
+₹222.53
+21 May 2026
+₹220.36
+10 Jun 2026
+₹216.81
+29 Jun 2026
+₹226.77
+16 Jul 2026
+₹229.28
+03 Aug 2026
+₹235.31
+20 Aug 2026
+₹236.59
+07 Sep 2026
+₹233.75
+27 Sep 2026
+₹223.17
+14 Oct 2026
+₹221.57
+03 Nov 2026
+₹223.14
+22 Nov 2026
+₹231.35
+10 Dec 2026
+₹233.35
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 09 Dec '26
-₹234.93
+NAV: 11 Dec '26
+₹233.35
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹1,00,687.07 Cr
+₹1,09,847.79 Cr
 Expense ratio
 0.73%
 Rating
@@ -271,21 +271,21 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,261
-+5.08%
+₹1,252
++4.33%
 3 years
 ₹3,600
-₹4,120
-+14.44%
+₹4,091
++13.64%
 5 years
 ₹6,000
-₹9,150
-+52.50%
+₹9,080
++51.33%
 10 years
 ₹12,000
-₹32,809
-+173.41%
-Holdings (81)
+₹32,548
++171.23%
+Holdings (78)
 Name
 Sector
 Instruments
@@ -293,43 +293,43 @@ Assets
 Repo
 Unspecified
 Repo
-7.02%
+6.04%
 The Federal Bank Ltd
 Financial
 Equity
-4.31%
-Ipca Laboratories Ltd
-Healthcare
-Equity
-3.47%
+4.39%
 AU Small Finance Bank Ltd
 Financial
 Equity
-3.47%
-Indian Bank
-Financial
-Equity
-3.17%
-Coforge Ltd
-Technology
-Equity
-3.17%
+3.76%
 Max Financial Services Ltd
 Financial
 Equity
-3.11%
+3.40%
 Glenmark Pharmaceuticals Ltd
 Healthcare
 Equity
-3.06%
+3.39%
+Indian Bank
+Financial
+Equity
+3.22%
 Balkrishna Industries Ltd
 Consumer Discretionary
 Equity
-2.95%
+3.16%
+Coforge Ltd
+Technology
+Equity
+2.99%
+Ipca Laboratories Ltd
+Healthcare
+Equity
+2.90%
 Marico Ltd
 Consumer Staples
 Equity
-2.54%
+2.66%
 Fortis Healthcare Ltd
 Healthcare
 Equity
@@ -337,164 +337,172 @@ Equity
 Aurobindo Pharma Ltd
 Healthcare
 Equity
-2.23%
-Persistent Systems Ltd
-Technology
-Equity
-2.06%
+2.26%
 Hindustan Petroleum Corporation Ltd
 Energy & Utilities
 Equity
-2.06%
-Mphasis Ltd
-Technology
+2.14%
+Vishal Mega Mart Ltd.
+Consumer Discretionary
 Equity
-2.06%
+2.10%
 United Spirits Ltd
 Consumer Staples
 Equity
-2.03%
+2.07%
+Persistent Systems Ltd
+Technology
+Equity
+2.02%
 Alkem Laboratories Ltd
 Healthcare
 Equity
-1.94%
-Vishal Mega Mart Ltd.
-Consumer Staples
-Equity
-1.94%
+1.92%
 Gland Pharma Ltd
 Healthcare
 Equity
-1.87%
-Tata Communications Ltd
+1.92%
+Mphasis Ltd
 Technology
+Equity
+1.87%
+Dabur India Ltd
+Consumer Staples
 Equity
 1.86%
 Mahindra & Mahindra Financial Services Ltd
 Financial
 Equity
-1.83%
-Dabur India Ltd
-Consumer Staples
+1.85%
+Tata Communications Ltd
+Technology
 Equity
-1.80%
-Cummins India Ltd
-Industrials
-Equity
-1.72%
+1.78%
 Union Bank of India
 Financial
 Equity
-1.66%
+1.75%
 Apollo Tyres Ltd
 Consumer Discretionary
 Equity
-1.58%
+1.62%
 Jindal Steel & Power Ltd
 Materials
 Equity
-1.55%
-Zomato Ltd
-Technology
+1.53%
+Cummins India Ltd
+Industrials
 Equity
-1.47%
+1.52%
 Bosch Ltd
 Consumer Discretionary
 Equity
-1.46%
-Karur Vysya Bank Ltd
-Financial
+1.51%
+Zomato Ltd
+Technology
 Equity
-1.39%
+1.49%
 Coromandel International Ltd
 Materials
 Equity
-1.26%
-AIA Engineering Ltd
-Industrials
-Equity
-1.22%
-Delhivery Ltd
-Industrials
-Equity
-1.21%
+1.44%
 Godrej Consumer Products Ltd
 Consumer Staples
 Equity
-1.20%
-The Indian Hotels Company Ltd
-Consumer Discretionary
+1.36%
+Delhivery Ltd
+Industrials
 Equity
-1.14%
+1.33%
+Karur Vysya Bank Ltd
+Financial
+Equity
+1.25%
 Indusind Bank Ltd
 Financial
 Equity
-1.11%
-Bharat Forge Ltd
+1.19%
+The Indian Hotels Company Ltd
 Consumer Discretionary
 Equity
-1.10%
-Star Health & Allied Insurance Co. Ltd
-Financial
-Equity
-1.09%
-PB Fintech Ltd
-Financial
-Equity
-1.02%
-HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
-Technology
-Equity
-1.00%
+1.15%
 Aster DM Healthcare Ltd
 Healthcare
 Equity
-0.96%
+1.13%
+PB Fintech Ltd
+Financial
+Equity
+1.08%
+Star Health & Allied Insurance Co. Ltd
+Financial
+Equity
+1.08%
+Bharat Forge Ltd
+Consumer Discretionary
+Equity
+1.07%
+AIA Engineering Ltd
+Materials
+Equity
+1.04%
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
+Technology
+Equity
+0.98%
 ICICI Lombard General Insurance Company Ltd
 Financial
 Equity
-0.96%
+0.97%
 Havells India Ltd
 Consumer Discretionary
 Equity
-0.92%
-Redington Ltd
-Technology
+0.97%
+Nippon Life India Asset Management Ltd
+Financial
 Equity
 0.90%
 Sona BLW Precision Forgings Ltd
 Consumer Discretionary
 Equity
-0.89%
-Nippon Life India Asset Management Ltd
-Financial
+0.84%
+Redington Ltd
+Technology
 Equity
-0.89%
-Escorts Kubota Ltd
-Industrials
-Equity
-0.76%
-Sundram Fasteners Ltd
-Industrials
-Equity
-0.74%
-Indraprastha Gas Ltd
-Energy & Utilities
-Equity
-0.71%
-City Union Bank Ltd
-Financial
-Equity
-0.71%
-Gujarat Fluorochemicals Ltd
-Materials
-Equity
-0.59%
+0.82%
 Petronet LNG Ltd
 Energy & Utilities
 Equity
-0.58%
+0.75%
+City Union Bank Ltd
+Financial
+Equity
+0.70%
+Escorts Kubota Ltd
+Industrials
+Equity
+0.70%
+Indraprastha Gas Ltd
+Energy & Utilities
+Equity
+0.69%
+Sundram Fasteners Ltd
+Industrials
+Equity
+0.66%
+Gujarat Fluorochemicals Ltd
+Materials
+Equity
+0.62%
 Dixon Technologies (India) Ltd
+Technology
+Equity
+0.61%
+Timken India Ltd
+Industrials
+Equity
+0.57%
+Tube Investments Of India Ltd
 Consumer Discretionary
 Equity
 0.56%
@@ -502,118 +510,98 @@ Crompton Greaves Consumer Electricals Ltd
 Consumer Discretionary
 Equity
 0.55%
-Timken India Ltd
-Industrials
-Equity
-0.55%
 SKF India (Industrial) Ltd
 Industrials
 Equity
-0.55%
+0.54%
 ACC Ltd
 Materials
 Equity
-0.53%
+0.54%
 Supreme Industries Ltd
-Materials
+Industrials
 Equity
-0.52%
+0.51%
 Arvind Ltd
 Consumer Discretionary
 Equity
-0.40%
-Oracle Financial Services Software Ltd
-Technology
-Equity
-0.34%
+0.39%
 SKF India Ltd
 Industrials
 Equity
-0.33%
+0.31%
 Aarti Industries Ltd
 Materials
 Equity
-0.33%
+0.31%
+Oracle Financial Services Software Ltd
+Technology
+Equity
+0.30%
 Cholamandalam Financial Holdings Ltd
 Financial
 Equity
-0.30%
-Vardhman Textiles Ltd
-Consumer Discretionary
-Equity
-0.28%
-Tube Investments Of India Ltd
-Consumer Discretionary
-Equity
-0.27%
-Vesuvius India Ltd
-Industrials
-Equity
-0.26%
-KEC International Ltd
-Diversified
-Equity
-0.26%
+0.29%
 Mahindra CIE Automotive Ltd
 Consumer Discretionary
 Equity
-0.25%
+0.26%
+Vardhman Textiles Ltd
+Consumer Discretionary
+Equity
+0.24%
+Vesuvius India Ltd
+Industrials
+Equity
+0.24%
+KEC International Ltd
+Industrials
+Equity
+0.22%
 Bharti Hexacom Ltd.
 Technology
 Equity
-0.22%
-Billionbrains Garage Ventures Ltd.
-Financial
+0.19%
+Colgate-Palmolive (India) Ltd
+Consumer Staples
 Equity
 0.19%
 Symphony Ltd
 Consumer Discretionary
 Equity
 0.18%
-Colgate-Palmolive (India) Ltd
-Consumer Staples
-Equity
-0.18%
 LG Electronics India Ltd.
 Consumer Discretionary
 Equity
-0.17%
-Navneet Education Ltd
-Consumer Discretionary
-Equity
-0.17%
+0.16%
 Five-Star Business Finance Ltd
 Financial
 Equity
 0.15%
+Navneet Education Ltd
+Consumer Discretionary
+Equity
+0.14%
 Greenply Industries Ltd
 Materials
 Equity
-0.15%
-Greenlam Industries Ltd
-Materials
-Equity
 0.13%
+Billionbrains Garage Ventures Ltd.
+Financial
+Equity
+0.12%
 Dhanuka Agritech Ltd
 Materials
 Equity
-0.10%
+0.09%
 Jagran Prakashan Ltd
 Industrials
 Equity
-0.02%
-Greenpanel Industries Ltd
-Materials
-Equity
 0.01%
-KNR Constructions Ltd
-Industrials
-Equity
-0.00%
 Net Payables
 Unspecified
 Net Payables
--0.11%
+-0.06%
 See All
 Minimum investments
 Min. for 1st investment
@@ -636,9 +624,9 @@ Name
 10Y
 All
 Fund returns
-+14.4%
-+18.9%
-+17.9%
++14.1%
++18.6%
++17.8%
 +19.8%
 Category average (Equity Mid Cap)
 +13.3%
@@ -646,7 +634,7 @@ Category average (Equity Mid Cap)
 +17.3%
 +18.4%
 Rank (Equity Mid Cap)
-17
+18
 4
 8
 --
@@ -676,24 +664,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Mid Cap Fund Direct Growth
-+18.41%
-+23.36%
-18,844.76
++17.69%
++23.08%
+18,790.41
 HSBC Midcap Fund Direct Growth
-+23.52%
-+20.46%
-16,771.54
++23.42%
++20.12%
+18,512.78
 WhiteOak Capital Mid Cap Fund Direct Growth
-+14.40%
-+19.01%
-7,785.51
++14.48%
++18.76%
+8,759.60
 Edelweiss Mid Cap Direct Plan Growth
-+7.84%
-+17.38%
-18,724.52
++7.43%
++17.04%
+20,753.35
 Nippon India Growth Mid Cap Fund Direct Growth
-+9.82%
-+14.57%
++9.52%
++14.28%
 53,832.19
 Compare
 Fund management
@@ -809,7 +797,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Mid Cap Fund Direct Growth
 HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33
-HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹234.93.
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹233.35.
 The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -859,17 +847,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Mid Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Mid Cap Fund Direct Growth provide?
-The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.84% since its inception.
+The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.77% since its inception.
 How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 09 Dec 2026...
+The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 11 Dec 2026...
 What is the AUM of HDFC Mid Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Mid Cap Fund Direct Growth is ₹1,00,687.07Cr as of 09 Dec 2026.
+of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 11 Dec 2026.
 How to Redeem HDFC Mid Cap Fund Direct Growth?
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -882,7 +870,7 @@ Lumpsum
 investment of HDFC Mid Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Mid Cap Fund Direct Growth?
-The NAV of HDFC Mid Cap Fund Direct Growth is ₹234.93 as of 09 Dec 2026.
+The NAV of HDFC Mid Cap Fund Direct Growth is ₹233.35 as of 11 Dec 2026.
 What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?
 The
 PE ratio
@@ -936,7 +924,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.2.8
+Version: 8.3.0
 Share Market
 Indices
 F&O
@@ -1028,4 +1016,10 @@ ICICI Bank Futures
 Biocon Futures
 Indusind Bank Futures
 Crude Oil Mini Future Price
-Gold Pet
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Op

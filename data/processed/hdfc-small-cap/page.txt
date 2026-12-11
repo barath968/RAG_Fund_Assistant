@@ -83,7 +83,7 @@ Very High Risk
 8
 9
 .
-9
+6
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 7
 8
 9
-2
+8
 0
 1
 2
@@ -107,143 +107,143 @@ Very High Risk
 9
 %
 3Y annualised
-+0.14%
+-0.87%
 1D
 NAV by date, 3Y range
 Date
 NAV
-10 Dec 2023
-₹125.85
-28 Dec 2023
-₹129.59
-15 Jan 2024
-₹133.16
-05 Feb 2024
-₹138.13
-21 Feb 2024
-₹136.52
-12 Mar 2024
-₹125.48
-31 Mar 2024
-₹134.81
-21 Apr 2024
-₹138.67
-08 May 2024
-₹134.85
-28 May 2024
-₹139.89
-13 Jun 2024
-₹148.52
-03 Jul 2024
-₹153.66
-22 Jul 2024
-₹151.31
-08 Aug 2024
-₹153.19
-27 Aug 2024
-₹159.25
-15 Sep 2024
-₹162.38
-02 Oct 2024
-₹158.42
-21 Oct 2024
-₹152.54
-07 Nov 2024
-₹158.37
-28 Nov 2024
-₹158.28
-16 Dec 2024
-₹162.46
-05 Jan 2025
-₹155.79
-21 Jan 2025
-₹146.52
-09 Feb 2025
-₹142.70
-26 Feb 2025
-₹131.76
-18 Mar 2025
-₹133.26
-03 Apr 2025
-₹134.53
-27 Apr 2025
-₹141.76
-14 May 2025
-₹148.81
-02 Jun 2025
-₹154.31
-18 Jun 2025
-₹153.04
-07 Jul 2025
-₹160.80
-23 Jul 2025
-₹163.25
-11 Aug 2025
-₹158.59
-31 Aug 2025
-₹160.57
-17 Sep 2025
-₹165.08
-06 Oct 2025
-₹161.08
-27 Oct 2025
-₹164.07
-13 Nov 2025
-₹162.41
-02 Dec 2025
-₹159.87
-18 Dec 2025
-₹157.60
-07 Jan 2026
-₹156.69
-27 Jan 2026
-₹150.68
-15 Feb 2026
-₹153.08
-04 Mar 2026
-₹148.23
-23 Mar 2026
-₹138.59
-12 Apr 2026
-₹146.34
-03 May 2026
-₹152.25
-19 May 2026
-₹151.23
-08 Jun 2026
-₹152.80
-24 Jun 2026
-₹158.07
-14 Jul 2026
-₹160.35
-30 Jul 2026
-₹160.75
-18 Aug 2026
-₹161.36
-03 Sep 2026
-₹160.49
-23 Sep 2026
-₹159.92
-12 Oct 2026
-₹156.02
-01 Nov 2026
-₹150.53
-18 Nov 2026
-₹155.76
-08 Dec 2026
-₹157.90
+11 Dec 2023
+₹126.21
+31 Dec 2023
+₹130.03
+16 Jan 2024
+₹132.15
+06 Feb 2024
+₹138.08
+22 Feb 2024
+₹137.17
+13 Mar 2024
+₹128.21
+01 Apr 2024
+₹135.68
+22 Apr 2024
+₹139.27
+09 May 2024
+₹135.16
+29 May 2024
+₹138.32
+17 Jun 2024
+₹148.99
+04 Jul 2024
+₹154.03
+23 Jul 2024
+₹154.20
+11 Aug 2024
+₹153.64
+28 Aug 2024
+₹158.69
+16 Sep 2024
+₹162.26
+03 Oct 2024
+₹157.71
+22 Oct 2024
+₹153.82
+10 Nov 2024
+₹157.04
+01 Dec 2024
+₹159.19
+18 Dec 2024
+₹160.74
+06 Jan 2025
+₹157.93
+23 Jan 2025
+₹144.99
+10 Feb 2025
+₹138.86
+02 Mar 2025
+₹128.08
+19 Mar 2025
+₹134.49
+07 Apr 2025
+₹132.09
+28 Apr 2025
+₹141.69
+18 May 2025
+₹151.28
+03 Jun 2025
+₹154.82
+22 Jun 2025
+₹154.11
+08 Jul 2025
+₹161.47
+27 Jul 2025
+₹159.64
+12 Aug 2025
+₹158.74
+02 Sep 2025
+₹162.06
+18 Sep 2025
+₹165.87
+08 Oct 2025
+₹160.95
+28 Oct 2025
+₹165.07
+17 Nov 2025
+₹161.91
+03 Dec 2025
+₹159.40
+22 Dec 2025
+₹159.18
+11 Jan 2026
+₹153.87
+29 Jan 2026
+₹152.91
+17 Feb 2026
+₹154.60
+08 Mar 2026
+₹143.64
+26 Mar 2026
+₹138.86
+15 Apr 2026
+₹150.84
+05 May 2026
+₹154.93
+21 May 2026
+₹152.64
+10 Jun 2026
+₹150.44
+29 Jun 2026
+₹156.83
+16 Jul 2026
+₹160.53
+03 Aug 2026
+₹164.01
+20 Aug 2026
+₹161.46
+07 Sep 2026
+₹160.59
+27 Sep 2026
+₹157.26
+14 Oct 2026
+₹155.04
+03 Nov 2026
+₹152.57
+22 Nov 2026
+₹155.31
+10 Dec 2026
+₹156.20
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 09 Dec '26
-₹157.90
+NAV: 11 Dec '26
+₹156.20
 Min. for SIP
 ₹100
 Fund size (AUM)
-₹38,960.36 Cr
+₹40,825.89 Cr
 Expense ratio
 0.79%
 Rating
@@ -260,20 +260,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,229
-+2.42%
+₹1,222
++1.83%
 3 years
 ₹3,600
-₹3,769
-+4.69%
+₹3,746
++4.06%
 5 years
 ₹6,000
-₹7,951
-+32.52%
+₹7,898
++31.63%
 10 years
 ₹12,000
-₹29,215
-+143.46%
+₹29,014
++141.78%
 Holdings (90)
 Name
 Sector
@@ -282,284 +282,288 @@ Assets
 Repo
 Unspecified
 Repo
-9.97%
+8.99%
 Firstsource Solutions Ltd
 Industrials
 Equity
-4.41%
+4.00%
 Aster DM Healthcare Ltd
 Healthcare
 Equity
-3.45%
+3.70%
 Gabriel India Ltd
 Consumer Discretionary
 Equity
-3.36%
+3.41%
 Bank Of Baroda
 Financial
 Equity
-2.87%
+3.25%
 eClerx Services Ltd
 Technology
 Equity
-2.62%
+2.42%
 PVR Ltd
 Consumer Discretionary
 Equity
-2.21%
+2.32%
 Indian Bank
 Financial
 Equity
-2.15%
-Krishna Institute Of Medical Sciences Ltd
-Healthcare
-Equity
-2.01%
-Eris Lifesciences Ltd
-Healthcare
-Equity
-1.92%
+2.28%
 Pearl Global Industries Ltd
 Consumer Discretionary
 Equity
-1.87%
-The Great Eastern Shipping Company Ltd
-Energy & Utilities
+2.28%
+Krishna Institute Of Medical Sciences Ltd
+Healthcare
 Equity
-1.85%
-Home First Finance Company India Ltd
-Financial
+2.13%
+Eris Lifesciences Ltd
+Healthcare
 Equity
-1.84%
-Apar Industries Ltd
-Diversified
-Equity
-1.81%
+2.07%
 The Federal Bank Ltd
 Financial
 Equity
-1.81%
+1.92%
 Vijaya Diagnostic Centre Ltd
 Healthcare
 Equity
-1.71%
+1.78%
+Home First Finance Company India Ltd
+Financial
+Equity
+1.74%
+The Great Eastern Shipping Company Ltd
+Energy & Utilities
+Equity
+1.73%
 Chalet Hotels Ltd
 Consumer Discretionary
 Equity
-1.64%
-Kalpataru Power Transmission Ltd
+1.66%
+Apar Industries Ltd
 Industrials
 Equity
-1.59%
+1.54%
 Sudarshan Chemical Industries Ltd
 Materials
 Equity
-1.48%
+1.54%
+Kalpataru Power Transmission Ltd
+Industrials
+Equity
+1.51%
 City Union Bank Ltd
 Financial
 Equity
-1.47%
-Suprajit Engineering Ltd
-Consumer Discretionary
-Equity
-1.44%
-Akzo Nobel India Ltd
-Materials
-Equity
-1.30%
+1.50%
 Timken India Ltd
 Industrials
 Equity
-1.29%
-Dodla Dairy Ltd
-Consumer Staples
+1.34%
+Suprajit Engineering Ltd
+Consumer Discretionary
 Equity
-1.26%
+1.33%
 Godrej Consumer Products Ltd
 Consumer Staples
 Equity
-1.24%
-Aditya Vision Ltd
-Consumer Discretionary
-Equity
-1.24%
+1.33%
 Power Mech Projects Ltd
 Industrials
 Equity
-1.22%
-Zensar Technologies Ltd
-Technology
+1.32%
+Dodla Dairy Ltd
+Consumer Staples
 Equity
-1.19%
-LG Balakrishnan & Brothers Ltd
-Industrials
+1.31%
+Akzo Nobel India Ltd
+Materials
 Equity
-1.19%
+1.26%
+Aditya Vision Ltd
+Consumer Discretionary
+Equity
+1.21%
 Vardhman Textiles Ltd
 Consumer Discretionary
 Equity
-1.17%
-Sonata Software Ltd
-Technology
-Equity
-1.16%
-Redington Ltd
-Technology
-Equity
-1.14%
+1.21%
 Blue Dart Express Ltd
 Industrials
 Equity
-1.11%
-Voltamp Transformers Ltd
-Industrials
+1.20%
+Fiem Industries Ltd
+Consumer Discretionary
 Equity
-1.07%
-Tega Industries Ltd
-Industrials
+1.16%
+Zensar Technologies Ltd
+Technology
 Equity
-1.01%
-Transport Corporation Of India Ltd
-Industrials
+1.13%
+JK Tyre & Industries Ltd
+Consumer Discretionary
 Equity
-1.01%
-Indigo Paints Ltd
-Materials
+1.12%
+Sonata Software Ltd
+Technology
 Equity
-0.99%
+1.12%
+Redington Ltd
+Technology
+Equity
+1.09%
+LG Balakrishnan & Brothers Ltd
+Consumer Discretionary
+Equity
+1.08%
+UTI Asset Management Company Ltd
+Financial
+Equity
+1.05%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+1.04%
+Vishal Mega Mart Ltd.
+Consumer Discretionary
+Equity
+1.00%
 NRB Bearings Ltd
 Industrials
 Equity
 0.99%
-UTI Asset Management Company Ltd
-Financial
-Equity
-0.99%
-Mahindra CIE Automotive Ltd
-Consumer Discretionary
-Equity
-0.98%
-Fiem Industries Ltd
-Consumer Discretionary
-Equity
-0.98%
 VRL Logistics Ltd
 Industrials
 Equity
-0.96%
-Equitas Small Finance Bank Ltd
-Financial
+0.97%
+Voltamp Transformers Ltd
+Industrials
 Equity
-0.94%
+0.96%
 Shoppers Stop Ltd
 Consumer Discretionary
 Equity
-0.94%
-JK Tyre & Industries Ltd
-Consumer Discretionary
-Equity
-0.94%
-Sharda Cropchem Ltd
+0.95%
+Indigo Paints Ltd
 Materials
 Equity
 0.93%
-Kirloskar Ferrous Industries Ltd
+Sharda Cropchem Ltd
 Materials
 Equity
-0.89%
-Vishal Mega Mart Ltd.
-Consumer Staples
+0.91%
+Tega Industries Ltd
+Industrials
 Equity
-0.89%
+0.91%
 Fortis Healthcare Ltd
 Healthcare
+Equity
+0.90%
+Equitas Small Finance Bank Ltd
+Financial
 Equity
 0.87%
 Lumax Industries Ltd
 Consumer Discretionary
 Equity
-0.79%
-Chambal Fertilisers & Chemicals Ltd
-Materials
-Equity
-0.78%
-DHFL VYSYA HOUSING FINANCE LIMITED EQ
-Financial
-Equity
-0.78%
+0.85%
 Usha Martin Ltd
 Materials
 Equity
+0.85%
+Transport Corporation Of India Ltd
+Industrials
+Equity
+0.80%
+Chambal Fertilisers & Chemicals Ltd
+Materials
+Equity
 0.77%
+DHFL VYSYA HOUSING FINANCE LIMITED EQ
+Financial
+Equity
+0.77%
+Kirloskar Ferrous Industries Ltd
+Materials
+Equity
+0.74%
 SKF India (Industrial) Ltd
 Industrials
 Equity
-0.67%
-Tata Steel Ltd
-Materials
-Equity
-0.66%
+0.68%
 GMM Pfaudler Ltd
 Industrials
 Equity
-0.66%
-Vedant Fashions Ltd
-Consumer Discretionary
+0.68%
+Tata Steel Ltd
+Materials
 Equity
 0.63%
-Unichem Laboratories Ltd
-Healthcare
-Equity
-0.62%
-Redtape Ltd
-Consumer Discretionary
-Equity
-0.60%
-Mastek Ltd
-Technology
-Equity
-0.58%
-Wakefit Innovations Ltd.
-Consumer Discretionary
-Equity
-0.56%
 The Anup Engineering Ltd
 Industrials
 Equity
-0.50%
+0.63%
+Vedant Fashions Ltd
+Consumer Discretionary
+Equity
+0.59%
+Unichem Laboratories Ltd
+Healthcare
+Equity
+0.58%
+Redtape Ltd
+Consumer Discretionary
+Equity
+0.57%
+Mastek Ltd
+Technology
+Equity
+0.56%
+Wakefit Innovations Ltd.
+Consumer Discretionary
+Equity
+0.54%
 Bajaj Consumer Care Ltd
 Consumer Staples
 Equity
 0.48%
-GNA Axles Ltd
-Consumer Discretionary
+Gateway Distriparks Ltd
+Industrials
 Equity
-0.45%
+0.44%
 Bajaj Electricals Ltd
 Consumer Discretionary
 Equity
 0.43%
-Ion Exchange (India) Ltd
-Industrials
-Equity
-0.42%
-KEC International Ltd
-Diversified
-Equity
-0.42%
-PNC Infratech Ltd
-Industrials
-Equity
-0.42%
-SKF India Ltd
-Industrials
-Equity
-0.40%
 Awfis Space Solutions Ltd.
 Industrials
 Equity
-0.40%
-Gateway Distriparks Ltd
+0.43%
+Paras Healthcare Ltd.
+Healthcare
+Equity
+0.42%
+GNA Axles Ltd
+Consumer Discretionary
+Equity
+0.41%
+PNC Infratech Ltd
+Industrials
+Equity
+0.39%
+SKF India Ltd
+Industrials
+Equity
+0.39%
+Jupiter Life Line Hospitals Ltd.
+Healthcare
+Equity
+0.37%
+Gujarat Pipavav Port Ltd
 Industrials
 Equity
 0.37%
@@ -567,46 +571,42 @@ Vesuvius India Ltd
 Industrials
 Equity
 0.36%
-Gujarat Pipavav Port Ltd
+KEC International Ltd
 Industrials
 Equity
 0.36%
 Insecticides (India) Ltd
 Materials
 Equity
+0.36%
+Emami Ltd
+Consumer Staples
+Equity
 0.35%
 La Opala RG Ltd
 Consumer Discretionary
 Equity
+0.35%
+Ion Exchange (India) Ltd
+Industrials
+Equity
 0.33%
-Emami Ltd
-Consumer Staples
-Equity
-0.31%
-Jupiter Life Line Hospitals Ltd.
-Healthcare
-Equity
-0.29%
-G R Infraprojects Ltd
-Industrials
-Equity
-0.29%
-Kei Industries Ltd
-Industrials
-Equity
-0.29%
 IFGL Refractories Ltd
 Industrials
 Equity
-0.27%
-Paras Healthcare Ltd.
-Healthcare
+0.28%
+Kei Industries Ltd
+Industrials
 Equity
-0.26%
+0.28%
+G R Infraprojects Ltd
+Industrials
+Equity
+0.27%
 BEML Ltd
 Industrials
 Equity
-0.21%
+0.24%
 Goodyear India Ltd
 Consumer Discretionary
 Equity
@@ -614,19 +614,19 @@ Equity
 Sula Vineyards Ltd
 Consumer Staples
 Equity
-0.19%
-Carborundum Universal Ltd
-Materials
+0.20%
+Triveni Turbine Ltd
+Industrials
 Equity
 0.17%
 DB Corp Ltd
 Industrials
 Equity
 0.17%
-Triveni Turbine Ltd
-Industrials
+Carborundum Universal Ltd
+Materials
 Equity
-0.15%
+0.16%
 Finolex Cables Ltd
 Industrials
 Equity
@@ -634,11 +634,11 @@ Equity
 TCI Express Ltd
 Industrials
 Equity
-0.06%
+0.04%
 Net Payables
 Unspecified
 Net Payables
--0.15%
+-0.08%
 See All
 Minimum investments
 Min. for 1st investment
@@ -661,10 +661,10 @@ Name
 10Y
 All
 Fund returns
-+7.9%
-+14.1%
++7.7%
++13.7%
++17.7%
 +17.8%
-+17.9%
 Category average (Equity Small Cap)
 +12.6%
 +15.7%
@@ -707,24 +707,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Small Cap Fund Direct Growth
-+28.26%
-+21.38%
-19,339.55
++27.90%
++21.24%
+19,297.84
 ITI Small Cap Fund Direct Growth
-+28.67%
-+20.33%
-3,597.03
++28.01%
++20.02%
+3,936.31
 Bandhan Small Cap Fund Direct Growth
-+14.55%
-+19.83%
-35,203.84
++13.44%
++19.60%
+38,707.51
 Quant Small Cap Fund Direct Plan Growth
-+15.10%
-+12.90%
-33,809.27
++14.26%
++12.79%
+35,265.52
 Nippon India Small Cap Fund Direct Growth
-+13.49%
-+12.10%
++12.36%
++11.88%
 82,507.19
 Compare
 Fund management
@@ -851,7 +851,7 @@ HDFC Innovation Fund Direct Growth
 HDFC Gold Silver Passive FoF Direct Growth
 About HDFC Small Cap Fund Direct Growth
 HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹
-HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 09 Dec 2026 is ₹157.90.
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹9,33,671 Cr and the Latest NAV as of 11 Dec 2026 is ₹156.20.
 The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -892,7 +892,7 @@ Name
 HDFC Small Cap Fund Direct IDCW
 Recently viewed
 HDFC Mid Cap Fund Direct Growth
-+14.39%
++14.10%
 3Y
 FAQs
 How to Invest in HDFC Small Cap Fund Direct Growth?
@@ -905,17 +905,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Small Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Small Cap Fund Direct Growth provide?
-The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.87% since its inception.
+The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.81% since its inception.
 How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 09 Dec 2026...
+The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 11 Dec 2026...
 What is the AUM of HDFC Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Small Cap Fund Direct Growth is ₹38,960.36Cr as of 09 Dec 2026.
+of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 11 Dec 2026.
 How to Redeem HDFC Small Cap Fund Direct Growth?
 If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -928,7 +928,7 @@ Lumpsum
 investment of HDFC Small Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Small Cap Fund Direct Growth?
-The NAV of HDFC Small Cap Fund Direct Growth is ₹157.90 as of 09 Dec 2026.
+The NAV of HDFC Small Cap Fund Direct Growth is ₹156.20 as of 11 Dec 2026.
 What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?
 The
 PE ratio
@@ -981,4 +981,4 @@ PMS
 Bonds
 Credit
 US Stocks
-© 2016-2026 Groww. All r
+© 2016-

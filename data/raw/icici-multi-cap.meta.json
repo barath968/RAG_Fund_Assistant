@@ -2,10 +2,10 @@
   "scheme_id": "icici-multi-cap",
   "source_url": "https://groww.in/mutual-funds/icici-prudential-multi-cap-fund-direct-growth",
   "status": "ok",
-  "fetched_at": "2026-12-09T18:23:41+00:00",
+  "fetched_at": "2026-12-11T21:21:41+00:00",
   "html_path": "data/raw/icici-multi-cap.html",
   "meta_path": "data/raw/icici-multi-cap.meta.json",
   "http_status": 200,
   "error": null,
-  "html_bytes": 656039
+  "html_bytes": 658659
 }

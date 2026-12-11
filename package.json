@@ -1,0 +1,8 @@
+{
+  "name": "rag-fund-assistant",
+  "private": true,
+  "description": "Forces Vercel to treat repo root as a Node static site (FundFacts UI), not FastAPI/Python.",
+  "scripts": {
+    "build": "node src/app/static/write-config.mjs"
+  }
+}

@@ -80,8 +80,16 @@ def fetch_scheme(
 
     try:
         response = page.goto(scheme.url, wait_until="domcontentloaded", timeout=timeout_ms)
-        # Groww is JS-rendered; wait for body content to settle.
-        page.wait_for_load_state("networkidle", timeout=timeout_ms)
+        # Groww keeps long-lived analytics sockets; networkidle often never settles.
+        try:
+            page.wait_for_load_state(
+                "networkidle", timeout=min(timeout_ms, 30_000)
+            )
+        except PlaywrightTimeoutError:
+            logger.warning(
+                "networkidle not reached for %s; continuing with current DOM",
+                scheme.scheme_id,
+            )
         page.wait_for_selector("body", timeout=timeout_ms)
         # Extra beat for client-side hydration of fund facts.
         page.wait_for_timeout(1500)
@@ -151,9 +159,16 @@ def fetch_all(
                 scheme.scheme_id,
                 scheme.url,
             )
-            results.append(
-                fetch_scheme(scheme, page=page, raw_dir=raw_dir, timeout_ms=timeout_ms)
+            outcome = fetch_scheme(
+                scheme, page=page, raw_dir=raw_dir, timeout_ms=timeout_ms
             )
+            if outcome.status == "timeout":
+                logger.warning("Retrying once after timeout: %s", scheme.scheme_id)
+                time.sleep(max(sleep_seconds, 2.0))
+                outcome = fetch_scheme(
+                    scheme, page=page, raw_dir=raw_dir, timeout_ms=timeout_ms
+                )
+            results.append(outcome)
             if index < len(all_schemes) - 1 and sleep_seconds > 0:
                 time.sleep(sleep_seconds)
 

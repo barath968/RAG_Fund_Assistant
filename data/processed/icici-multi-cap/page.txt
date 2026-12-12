@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-2
+1
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-4
+2
 0
 1
 2
@@ -118,91 +118,91 @@ Very High Risk
 9
 %
 3Y annualised
--0.84%
++0.01%
 1D
 NAV by date, 3Y range
 Date
 NAV
-11 Dec 2023
-₹668.45
-31 Dec 2023
-₹699.72
-16 Jan 2024
-₹702.56
-06 Feb 2024
-₹733.56
-22 Feb 2024
-₹746.82
-13 Mar 2024
-₹728.97
-01 Apr 2024
-₹756.68
-22 Apr 2024
-₹762.33
-09 May 2024
-₹759.32
-29 May 2024
-₹776.31
-17 Jun 2024
-₹822.44
-04 Jul 2024
-₹849.15
-23 Jul 2024
-₹859.67
-11 Aug 2024
-₹867.74
-28 Aug 2024
-₹893.25
-16 Sep 2024
-₹910.91
-03 Oct 2024
-₹894.70
-22 Oct 2024
-₹871.18
-10 Nov 2024
-₹864.82
-01 Dec 2024
-₹870.86
+12 Dec 2023
+₹673.23
+01 Jan 2024
+₹699.39
+17 Jan 2024
+₹702.49
+07 Feb 2024
+₹731.58
+25 Feb 2024
+₹743.84
+14 Mar 2024
+₹727.03
+02 Apr 2024
+₹759.28
+23 Apr 2024
+₹765.12
+12 May 2024
+₹762.60
+30 May 2024
+₹775.73
+18 Jun 2024
+₹819.08
+07 Jul 2024
+₹848.35
+24 Jul 2024
+₹861.48
+12 Aug 2024
+₹859.10
+29 Aug 2024
+₹898.34
+17 Sep 2024
+₹907.32
+06 Oct 2024
+₹879.88
+23 Oct 2024
+₹870.15
+11 Nov 2024
+₹855.93
+02 Dec 2024
+₹879.30
 18 Dec 2024
 ₹862.11
-06 Jan 2025
-₹849.34
+07 Jan 2025
+₹845.74
 23 Jan 2025
 ₹815.26
-10 Feb 2025
-₹807.53
+11 Feb 2025
+₹806.08
 02 Mar 2025
 ₹764.99
-19 Mar 2025
-₹806.44
+20 Mar 2025
+₹816.10
 07 Apr 2025
 ₹791.99
-28 Apr 2025
-₹845.93
+29 Apr 2025
+₹843.69
 18 May 2025
 ₹871.66
-03 Jun 2025
-₹874.61
+04 Jun 2025
+₹877.11
 22 Jun 2025
 ₹876.22
-08 Jul 2025
-₹897.90
+09 Jul 2025
+₹895.83
 27 Jul 2025
 ₹882.46
-12 Aug 2025
-₹874.71
+13 Aug 2025
+₹873.32
 02 Sep 2025
 ₹879.53
-18 Sep 2025
-₹899.49
+21 Sep 2025
+₹895.36
 08 Oct 2025
 ₹885.89
-28 Oct 2025
-₹909.99
+29 Oct 2025
+₹906.73
 17 Nov 2025
 ₹904.61
-03 Dec 2025
-₹888.55
+04 Dec 2025
+₹888.67
 22 Dec 2025
 ₹899.54
 11 Jan 2026
@@ -279,12 +279,12 @@ Returns
 +10.31%
 5 years
 ₹6,000
-₹8,359
-+39.32%
+₹8,357
++39.28%
 10 years
 ₹12,000
-₹27,051
-+125.43%
+₹27,037
++125.31%
 Holdings (174)
 Name
 Sector
@@ -1008,7 +1008,7 @@ Name
 10Y
 All
 Fund returns
-+12.2%
++12.1%
 +14.3%
 +15.2%
 +15.7%
@@ -1018,7 +1018,7 @@ Category average (Equity Multi Cap)
 --
 +19.3%
 Rank (Equity Multi Cap)
-15
+16
 6
 --
 --
@@ -1054,24 +1054,24 @@ Name
 3Y
 Fund Size(Cr)
 Axis Multicap Fund Direct Growth
-+20.19%
-+19.14%
++19.67%
++19.15%
 14,021.18
 WhiteOak Capital Multi Cap Fund Direct Growth
-+11.44%
-+16.86%
++11.20%
++16.79%
 4,930.88
 Kotak Multi Cap Fund Direct Growth
-+6.75%
-+14.68%
++6.33%
++14.47%
 33,544.12
 ICICI Prudential Multi Cap Fund Direct Growth
-+8.27%
-+12.24%
++7.54%
++12.12%
 19,469.49
 Nippon India Multi Cap Fund Direct Growth
-+3.59%
-+11.84%
++3.70%
++11.99%
 58,200.05
 Compare
 Fund management
@@ -1151,7 +1151,7 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,06,100 Cr and the Latest NAV as of 11 Dec 2026 is ₹946.24.
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 11 Dec 2026 is ₹946.24.
 The ICICI Prudential Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹5,000. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
@@ -1164,7 +1164,7 @@ ICICI Prudential Mutual Fund
 Rank (total assets)
 #3 in India
 Total AUM
-₹11,06,099.91 Cr
+₹11,93,705.69 Cr
 Date of Incorporation
 11 Oct 1993
 Phone

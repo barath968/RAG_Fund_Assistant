@@ -123,124 +123,124 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-12 Dec 2023
-₹12.20
+13 Dec 2023
+₹12.69
 01 Jan 2024
 ₹12.77
-17 Jan 2024
-₹12.23
+18 Jan 2024
+₹12.28
 07 Feb 2024
 ₹12.04
-25 Feb 2024
-₹12.04
+26 Feb 2024
+₹11.98
 14 Mar 2024
 ₹12.64
-02 Apr 2024
-₹13.26
+03 Apr 2024
+₹13.58
 23 Apr 2024
 ₹13.80
-12 May 2024
-₹14.30
+13 May 2024
+₹14.38
 30 May 2024
 ₹15.77
-18 Jun 2024
-₹15.24
+19 Jun 2024
+₹15.48
 07 Jul 2024
 ₹15.62
-24 Jul 2024
-₹14.02
+25 Jul 2024
+₹14.03
 12 Aug 2024
 ₹13.98
-29 Aug 2024
-₹14.54
+01 Sep 2024
+₹14.14
 17 Sep 2024
 ₹14.80
-06 Oct 2024
-₹15.61
+07 Oct 2024
+₹15.34
 23 Oct 2024
 ₹16.64
-11 Nov 2024
-₹15.04
+12 Nov 2024
+₹15.33
 02 Dec 2024
 ₹15.31
-18 Dec 2024
-₹14.81
+19 Dec 2024
+₹14.50
 07 Jan 2025
 ₹15.21
-23 Jan 2025
-₹15.47
+26 Jan 2025
+₹15.28
 11 Feb 2025
 ₹15.96
-02 Mar 2025
-₹15.97
+03 Mar 2025
+₹16.14
 20 Mar 2025
 ₹16.44
-07 Apr 2025
-₹15.31
+08 Apr 2025
+₹15.41
 29 Apr 2025
 ₹16.00
-18 May 2025
-₹16.19
+19 May 2025
+₹16.14
 04 Jun 2025
 ₹17.54
-22 Jun 2025
-₹18.09
+23 Jun 2025
+₹17.90
 09 Jul 2025
 ₹18.07
-27 Jul 2025
-₹19.01
+28 Jul 2025
+₹19.08
 13 Aug 2025
 ₹19.32
-02 Sep 2025
-₹20.72
+03 Sep 2025
+₹20.77
 21 Sep 2025
 ₹22.36
-08 Oct 2025
-₹28.10
+09 Oct 2025
+₹27.24
 29 Oct 2025
 ₹24.45
-17 Nov 2025
-₹25.45
+18 Nov 2025
+₹26.11
 04 Dec 2025
 ₹29.56
-22 Dec 2025
-₹35.10
+23 Dec 2025
+₹36.36
 11 Jan 2026
 ₹42.27
-29 Jan 2026
-₹51.48
+01 Feb 2026
+₹37.15
 17 Feb 2026
 ₹38.68
-08 Mar 2026
-₹42.74
+09 Mar 2026
+₹44.35
 26 Mar 2026
 ₹36.51
-15 Apr 2026
-₹41.12
+16 Apr 2026
+₹41.17
 05 May 2026
 ₹40.58
-21 May 2026
-₹43.65
+24 May 2026
+₹44.27
 10 Jun 2026
 ₹38.26
-29 Jun 2026
-₹36.83
+30 Jun 2026
+₹36.53
 16 Jul 2026
 ₹35.36
-03 Aug 2026
-₹35.78
+04 Aug 2026
+₹36.87
 20 Aug 2026
 ₹40.18
-07 Sep 2026
-₹38.21
+08 Sep 2026
+₹38.42
 27 Sep 2026
 ₹36.31
-14 Oct 2026
-₹34.07
+15 Oct 2026
+₹34.51
 03 Nov 2026
 ₹30.45
-22 Nov 2026
-₹25.20
+24 Nov 2026
+₹23.98
 10 Dec 2026
 ₹24.92
 1M
@@ -327,13 +327,13 @@ Fund returns
 +26.4%
 +25.0%
 Category average (Commodities Silver)
--41.0%
--11.1%
-+25.1%
+-33.9%
+-16.3%
++28.0%
 +19.9%
 Rank (Commodities Silver)
 --
-10
+11
 5
 --
 Understand terms
@@ -519,11 +519,11 @@ The term
 Expense Ratio
 used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 12 Dec 2026...
+The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 13 Dec 2026...
 What is the AUM of HDFC Silver ETF FoF Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 12 Dec 2026.
+of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 13 Dec 2026.
 How to Redeem HDFC Silver ETF FoF Direct Growth?
 If you want to sell your HDFC Silver ETF FoF Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

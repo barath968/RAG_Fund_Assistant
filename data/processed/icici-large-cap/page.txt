@@ -123,134 +123,134 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-13 Dec 2023
-₹94.56
-01 Jan 2024
-₹96.32
-18 Jan 2024
-₹98.47
-07 Feb 2024
-₹100.75
-26 Feb 2024
-₹102.98
-14 Mar 2024
-₹102.21
-03 Apr 2024
-₹105.06
-23 Apr 2024
-₹105.09
-13 May 2024
-₹105.41
-30 May 2024
-₹106.71
-19 Jun 2024
-₹111.01
-07 Jul 2024
-₹114.95
-25 Jul 2024
-₹117.40
-12 Aug 2024
-₹115.17
-01 Sep 2024
-₹120.24
-17 Sep 2024
-₹120.82
-07 Oct 2024
-₹119.11
-23 Oct 2024
-₹117.00
-12 Nov 2024
-₹112.87
-02 Dec 2024
-₹117.37
-19 Dec 2024
-₹113.52
-07 Jan 2025
-₹113.56
-26 Jan 2025
-₹109.10
-11 Feb 2025
-₹110.18
-03 Mar 2025
-₹105.42
-20 Mar 2025
-₹111.99
-08 Apr 2025
-₹108.07
-29 Apr 2025
-₹116.91
-19 May 2025
-₹118.68
-04 Jun 2025
-₹119.23
-23 Jun 2025
-₹120.35
-09 Jul 2025
-₹122.13
-28 Jul 2025
-₹120.49
-13 Aug 2025
-₹120.34
-03 Sep 2025
-₹120.64
-21 Sep 2025
-₹123.12
-09 Oct 2025
-₹123.07
-29 Oct 2025
-₹125.63
-18 Nov 2025
-₹127.02
-04 Dec 2025
-₹127.84
-23 Dec 2025
-₹127.07
-11 Jan 2026
-₹125.59
-01 Feb 2026
-₹122.40
-17 Feb 2026
-₹126.11
-09 Mar 2026
-₹119.24
-26 Mar 2026
-₹112.42
-16 Apr 2026
+14 Dec 2023
+₹95.40
+02 Jan 2024
+₹95.87
+22 Jan 2024
+₹97.12
+08 Feb 2024
+₹100.90
+27 Feb 2024
+₹101.90
+17 Mar 2024
+₹102.56
+04 Apr 2024
+₹104.89
+24 Apr 2024
+₹105.94
+14 May 2024
+₹105.68
+02 Jun 2024
+₹110.01
+20 Jun 2024
+₹110.67
+08 Jul 2024
+₹115.78
+28 Jul 2024
+₹117.72
+13 Aug 2024
+₹115.02
+02 Sep 2024
+₹120.38
+18 Sep 2024
+₹120.89
+08 Oct 2024
+₹119.42
+24 Oct 2024
+₹115.90
+13 Nov 2024
+₹112.97
+03 Dec 2024
+₹117.31
+22 Dec 2024
+₹114.06
+08 Jan 2025
+₹112.69
+27 Jan 2025
+₹109.61
+12 Feb 2025
+₹110.19
+04 Mar 2025
+₹106.74
+23 Mar 2025
+₹113.37
+10 Apr 2025
+₹109.74
+01 May 2025
+₹116.89
+20 May 2025
+₹119.31
+05 Jun 2025
+₹120.29
+24 Jun 2025
+₹121.14
+10 Jul 2025
+₹121.26
+29 Jul 2025
+₹121.08
+17 Aug 2025
+₹121.74
+04 Sep 2025
+₹120.79
+22 Sep 2025
+₹122.90
+12 Oct 2025
+₹122.85
+30 Oct 2025
+₹125.05
+19 Nov 2025
+₹127.58
+07 Dec 2025
+₹126.77
+25 Dec 2025
+₹126.59
+12 Jan 2026
+₹125.08
+02 Feb 2026
+₹125.27
+18 Feb 2026
+₹124.31
+10 Mar 2026
+₹117.57
+29 Mar 2026
+₹110.11
+19 Apr 2026
+₹120.22
+06 May 2026
+₹119.66
+25 May 2026
+₹117.98
+11 Jun 2026
+₹116.65
+01 Jul 2026
 ₹120.20
-05 May 2026
-₹119.39
-24 May 2026
-₹118.45
-10 Jun 2026
-₹114.42
-30 Jun 2026
-₹119.52
-16 Jul 2026
-₹120.56
-04 Aug 2026
-₹122.27
-20 Aug 2026
-₹120.83
-08 Sep 2026
-₹116.62
-27 Sep 2026
-₹113.83
-15 Oct 2026
-₹114.78
-03 Nov 2026
-₹118.02
-24 Nov 2026
-₹126.55
-10 Dec 2026
-₹126.80
+19 Jul 2026
+₹120.14
+05 Aug 2026
+₹122.08
+23 Aug 2026
+₹120.78
+09 Sep 2026
+₹116.74
+28 Sep 2026
+₹113.24
+18 Oct 2026
+₹113.48
+04 Nov 2026
+₹120.53
+25 Nov 2026
+₹126.62
+13 Dec 2026
+₹126.97
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 11 Dec '26
-₹126.80
+NAV: 14 Dec '26
+₹126.97
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -846,7 +846,7 @@ ICICI Prudential Technology Direct Plan Growth
 ICICI Prudential Innovation Fund Direct Growth
 About ICICI Prudential Large Cap Fund Direct Growth
 ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 11 Dec 2026 is ₹126.80.
+ICICI Prudential Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 14 Dec 2026 is ₹126.97.
 The ICICI Prudential Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
@@ -915,11 +915,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 1.00% as of 13 Dec 2026...
+The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 1.00% as of 14 Dec 2026...
 What is the AUM of ICICI Prudential Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Large Cap Fund Direct Growth is ₹83,737.79Cr as of 13 Dec 2026.
+of ICICI Prudential Large Cap Fund Direct Growth is ₹83,737.79Cr as of 14 Dec 2026.
 How to Redeem ICICI Prudential Large Cap Fund Direct Growth?
 If you want to sell your ICICI Prudential Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -932,7 +932,7 @@ Lumpsum
 investment of ICICI Prudential Large Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Large Cap Fund Direct Growth?
-The NAV of ICICI Prudential Large Cap Fund Direct Growth is ₹126.80 as of 11 Dec 2026.
+The NAV of ICICI Prudential Large Cap Fund Direct Growth is ₹126.97 as of 14 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Large Cap Fund Direct Growth?
 The
 PE ratio

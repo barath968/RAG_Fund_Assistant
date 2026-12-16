@@ -245,8 +245,7 @@ Min. for SIP
 Fund size (AUM)
 ₹21,151.56 Cr
 Expense ratio
-0.69%
-Exclusive of GST & statutory charges
+0.93%
 Rating
 2
 Return calculator
@@ -1023,7 +1022,7 @@ The term
 Expense Ratio
 used for HDFC Multi Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.69% as of 16 Dec 2026...
+The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.93% as of 16 Dec 2026...
 What is the AUM of HDFC Multi Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
@@ -1045,4 +1044,6 @@ What is the PE and PB ratio of HDFC Multi Cap Fund Direct Growth?
 The
 PE ratio
 ratio of HDFC Multi Cap Fund Direct Growth is determined by dividing the market price by
- its earni
+ its earnings per share and the
+PB ratio
+of the

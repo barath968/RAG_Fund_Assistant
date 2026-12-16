@@ -256,8 +256,7 @@ Min. for SIP
 Fund size (AUM)
 ₹8,453.30 Cr
 Expense ratio
-0.85%
-Exclusive of GST & statutory charges
+1.06%
 Rating
 4
 Return calculator
@@ -879,7 +878,7 @@ The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 0.85% as of 16 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 16 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
@@ -1016,4 +1015,8 @@ NIFTY BANK
 NIFTY MIDCAP 150
 KOSPI Index
 Dow Jones Index
-Gift Nift
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+H

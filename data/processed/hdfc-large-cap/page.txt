@@ -71,7 +71,7 @@ Equity
 Large Cap
 Very High Risk
 +
-8
+7
 0
 1
 2
@@ -83,7 +83,7 @@ Very High Risk
 8
 9
 .
-6
+9
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 7
 8
 9
-4
+0
 0
 1
 2
@@ -107,145 +107,145 @@ Very High Risk
 9
 %
 3Y annualised
-+1.08%
+-0.11%
 1D
 NAV by date, 3Y range
 Date
 NAV
-14 Dec 2023
-₹1,035.06
-02 Jan 2024
-₹1,045.20
-22 Jan 2024
-₹1,043.60
-08 Feb 2024
-₹1,070.79
-27 Feb 2024
-₹1,079.96
-17 Mar 2024
-₹1,084.96
-04 Apr 2024
-₹1,113.53
-24 Apr 2024
-₹1,116.77
-14 May 2024
-₹1,105.79
-02 Jun 2024
-₹1,167.75
-20 Jun 2024
-₹1,166.53
-08 Jul 2024
-₹1,214.48
-28 Jul 2024
-₹1,236.22
-13 Aug 2024
-₹1,212.04
-02 Sep 2024
-₹1,263.74
-18 Sep 2024
-₹1,275.59
-08 Oct 2024
-₹1,249.59
-24 Oct 2024
-₹1,204.37
-13 Nov 2024
-₹1,172.43
-03 Dec 2024
-₹1,217.77
-22 Dec 2024
-₹1,180.47
-08 Jan 2025
-₹1,170.39
-27 Jan 2025
-₹1,135.50
-12 Feb 2025
-₹1,141.26
-04 Mar 2025
-₹1,108.37
-23 Mar 2025
-₹1,173.81
-10 Apr 2025
-₹1,130.70
-01 May 2025
-₹1,196.67
-20 May 2025
-₹1,215.73
-05 Jun 2025
-₹1,221.77
-24 Jun 2025
-₹1,232.15
-10 Jul 2025
-₹1,231.99
-29 Jul 2025
-₹1,228.61
-17 Aug 2025
-₹1,227.63
-04 Sep 2025
-₹1,221.90
-22 Sep 2025
-₹1,245.98
-12 Oct 2025
-₹1,240.66
-30 Oct 2025
-₹1,256.68
-19 Nov 2025
-₹1,277.35
-07 Dec 2025
-₹1,264.81
-25 Dec 2025
-₹1,274.41
-12 Jan 2026
-₹1,271.50
-02 Feb 2026
-₹1,268.66
-18 Feb 2026
-₹1,262.62
-10 Mar 2026
-₹1,189.55
-29 Mar 2026
-₹1,107.31
-19 Apr 2026
-₹1,207.10
-06 May 2026
-₹1,208.78
-25 May 2026
-₹1,188.50
-11 Jun 2026
-₹1,186.88
-01 Jul 2026
-₹1,228.50
-19 Jul 2026
-₹1,236.57
-05 Aug 2026
-₹1,260.09
-23 Aug 2026
-₹1,243.69
-09 Sep 2026
-₹1,210.98
-28 Sep 2026
-₹1,165.78
-18 Oct 2026
-₹1,158.61
-04 Nov 2026
-₹1,233.61
-25 Nov 2026
-₹1,296.58
-13 Dec 2026
-₹1,302.04
+17 Dec 2023
+₹1,033.07
+03 Jan 2024
+₹1,055.71
+23 Jan 2024
+₹1,053.87
+11 Feb 2024
+₹1,058.55
+28 Feb 2024
+₹1,083.27
+18 Mar 2024
+₹1,072.38
+07 Apr 2024
+₹1,120.41
+25 Apr 2024
+₹1,112.01
+15 May 2024
+₹1,116.63
+03 Jun 2024
+₹1,085.82
+23 Jun 2024
+₹1,169.10
+09 Jul 2024
+₹1,211.57
+29 Jul 2024
+₹1,238.82
+15 Aug 2024
+₹1,230.73
+03 Sep 2024
+₹1,258.77
+19 Sep 2024
+₹1,294.67
+09 Oct 2024
+₹1,249.13
+27 Oct 2024
+₹1,209.08
+17 Nov 2024
+₹1,168.69
+04 Dec 2024
+₹1,228.75
+23 Dec 2024
+₹1,180.44
+09 Jan 2025
+₹1,160.51
+28 Jan 2025
+₹1,147.34
+13 Feb 2025
+₹1,133.58
+05 Mar 2025
+₹1,118.36
+24 Mar 2025
+₹1,171.43
+14 Apr 2025
+₹1,156.74
+04 May 2025
+₹1,200.05
+21 May 2025
+₹1,206.59
+08 Jun 2025
+₹1,227.77
+25 Jun 2025
+₹1,245.81
+13 Jul 2025
+₹1,233.17
+30 Jul 2025
+₹1,222.70
+18 Aug 2025
+₹1,235.04
+07 Sep 2025
+₹1,226.08
+23 Sep 2025
+₹1,238.50
+13 Oct 2025
+₹1,237.32
+02 Nov 2025
+₹1,262.31
+20 Nov 2025
+₹1,271.14
+08 Dec 2025
+₹1,264.46
+28 Dec 2025
+₹1,270.02
+13 Jan 2026
+₹1,272.84
+03 Feb 2026
+₹1,274.20
+19 Feb 2026
+₹1,266.82
+11 Mar 2026
+₹1,177.04
+30 Mar 2026
+₹1,107.29
+20 Apr 2026
+₹1,218.19
+07 May 2026
+₹1,205.37
+26 May 2026
+₹1,193.44
+14 Jun 2026
+₹1,198.74
+02 Jul 2026
+₹1,234.16
+20 Jul 2026
+₹1,238.22
+06 Aug 2026
+₹1,251.73
+24 Aug 2026
+₹1,249.86
+10 Sep 2026
+₹1,208.62
+29 Sep 2026
+₹1,161.71
+20 Oct 2026
+₹1,150.29
+05 Nov 2026
+₹1,257.17
+26 Nov 2026
+₹1,283.74
+14 Dec 2026
+₹1,300.54
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 14 Dec '26
-₹1,302.04
+NAV: 15 Dec '26
+₹1,300.54
 Min. for SIP
 ₹100
 Fund size (AUM)
 ₹41,863.23 Cr
 Expense ratio
-1.00%
+0.99%
 Rating
 4
 Return calculator
@@ -260,20 +260,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,281
-+6.75%
+₹1,280
++6.67%
 3 years
 ₹3,600
-₹3,921
-+8.92%
+₹3,919
++8.86%
 5 years
 ₹6,000
-₹7,819
-+30.32%
+₹7,813
++30.22%
 10 years
 ₹12,000
-₹23,727
-+97.72%
+₹23,702
++97.52%
 Holdings (50)
 Name
 Sector
@@ -501,9 +501,9 @@ Name
 10Y
 All
 Fund returns
-+8.6%
-+12.2%
-+13.4%
++7.9%
++12.5%
++13.6%
 +13.3%
 Category average (Equity Large Cap)
 +10.4%
@@ -511,9 +511,9 @@ Category average (Equity Large Cap)
 +13.7%
 +13.2%
 Rank (Equity Large Cap)
-55
+53
 9
-15
+14
 --
 Understand terms
 Expense ratio
@@ -545,24 +545,24 @@ Name
 3Y
 Fund Size(Cr)
 Invesco India Large Cap Fund Direct Growth
-+11.60%
-+14.69%
++11.08%
++13.98%
 2,355.46
 Bandhan Large Cap Fund Direct Growth
-+7.62%
-+13.34%
++6.97%
++12.42%
 2,473.86
 Nippon India Large Cap Fund Direct Growth
-+3.68%
-+11.82%
++3.13%
++10.94%
 59,236.23
 DSP Large Cap Fund Direct Growth
-+2.17%
-+11.52%
++1.95%
++10.78%
 7,740.28
 HDFC Large Cap Fund Direct Growth
-+2.65%
-+8.64%
++2.12%
++7.90%
 41,863.23
 Compare
 Fund management
@@ -674,7 +674,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Large Cap Fund Direct Growth
 HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 14 Dec 2026 is ₹1,302.04.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 15 Dec 2026 is ₹1,300.54.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -715,10 +715,10 @@ Name
 HDFC Large Cap Fund Direct IDCW
 Recently viewed
 HDFC Small Cap Fund Direct Growth
-+7.46%
++6.61%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.99%
++13.45%
 3Y
 FAQs
 How to Invest in HDFC Large Cap Fund Direct Growth?
@@ -731,17 +731,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Large Cap Fund Direct Growth provide?
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.26% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.25% since its inception.
 How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 14 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.99% as of 16 Dec 2026...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 14 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 16 Dec 2026.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -754,7 +754,7 @@ Lumpsum
 investment of HDFC Large Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Large Cap Fund Direct Growth?
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,302.04 as of 14 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,300.54 as of 15 Dec 2026.
 What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?
 The
 PE ratio
@@ -808,7 +808,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.3.0
+Version: 8.3.2
 Share Market
 Indices
 F&O

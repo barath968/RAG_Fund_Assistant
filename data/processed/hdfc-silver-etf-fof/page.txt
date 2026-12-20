@@ -82,7 +82,7 @@ Very High Risk
 7
 8
 9
-4
+3
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 8
 9
 .
-5
+8
 0
 1
 2
@@ -105,7 +105,7 @@ Very High Risk
 7
 8
 9
-1
+9
 0
 1
 2
@@ -123,86 +123,86 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-18 Dec 2023
-₹12.70
-07 Jan 2024
-₹12.32
-24 Jan 2024
-₹12.28
-13 Feb 2024
-₹11.89
-29 Feb 2024
-₹12.03
-20 Mar 2024
-₹12.79
-08 Apr 2024
+19 Dec 2023
+₹12.71
+08 Jan 2024
+₹12.40
+28 Jan 2024
+₹12.31
+14 Feb 2024
+₹12.06
+03 Mar 2024
+₹12.15
+21 Mar 2024
+₹12.60
+09 Apr 2024
 ₹14.12
-29 Apr 2024
-₹13.75
-16 May 2024
-₹14.81
-05 Jun 2024
-₹15.51
-24 Jun 2024
-₹15.27
-11 Jul 2024
+01 May 2024
+₹13.74
+20 May 2024
+₹15.92
+06 Jun 2024
 ₹15.66
-30 Jul 2024
-₹14.28
-19 Aug 2024
-₹14.59
-04 Sep 2024
-₹14.19
-23 Sep 2024
-₹15.11
-10 Oct 2024
-₹15.33
-29 Oct 2024
-₹16.71
-18 Nov 2024
-₹15.51
-08 Dec 2024
-₹15.53
+25 Jun 2024
+₹14.96
+14 Jul 2024
+₹15.63
+31 Jul 2024
+₹14.38
+20 Aug 2024
+₹14.52
+05 Sep 2024
+₹14.22
+24 Sep 2024
+₹15.37
+13 Oct 2024
+₹15.46
+30 Oct 2024
+₹16.49
+20 Nov 2024
+₹15.38
+09 Dec 2024
+₹15.73
 26 Dec 2024
 ₹14.97
-13 Jan 2025
-₹15.05
+14 Jan 2025
+₹15.24
 30 Jan 2025
 ₹15.76
-17 Feb 2025
-₹16.27
+18 Feb 2025
+₹16.49
 09 Mar 2025
 ₹16.44
-26 Mar 2025
-₹16.76
+27 Mar 2025
+₹17.03
 16 Apr 2025
 ₹16.10
-06 May 2025
-₹16.24
+07 May 2025
+₹16.27
 25 May 2025
 ₹16.49
-10 Jun 2025
-₹17.95
+11 Jun 2025
+₹17.79
 29 Jun 2025
 ₹17.89
-15 Jul 2025
-₹18.80
+16 Jul 2025
+₹18.68
 03 Aug 2025
 ₹18.89
-20 Aug 2025
-₹19.01
+21 Aug 2025
+₹19.18
 09 Sep 2025
 ₹21.01
-25 Sep 2025
-₹23.21
+28 Sep 2025
+₹24.31
 15 Oct 2025
 ₹27.25
-05 Nov 2025
-₹24.65
+06 Nov 2025
+₹24.67
 24 Nov 2025
 ₹25.94
-10 Dec 2025
-₹31.08
+11 Dec 2025
+₹32.00
 30 Dec 2025
 ₹37.36
 19 Jan 2026
@@ -270,20 +270,20 @@ Historic returns
 Returns
 3 months
 ₹300
-₹266
--11.33%
+₹264
+-12.00%
 6 months
 ₹600
-₹475
--20.83%
+₹470
+-21.67%
 1 year
 ₹1,200
-₹846
--29.50%
+₹836
+-30.33%
 3 years
 ₹3,600
-₹4,503
-+25.08%
+₹4,432
++23.11%
 Holdings (3)
 Name
 Sector
@@ -323,18 +323,18 @@ Name
 All
 Fund returns
 -39.0%
--26.3%
-+24.5%
-+24.5%
+-27.9%
++23.9%
++24.0%
 Category average (Commodities Silver)
--33.9%
--16.3%
-+28.0%
-+19.9%
+-38.1%
+-24.7%
++25.6%
++19.2%
 Rank (Commodities Silver)
 --
 10
-4
+6
 --
 Understand terms
 Expense ratio
@@ -494,13 +494,13 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Large Cap Fund Direct Growth
-+7.79%
++7.92%
 3Y
 HDFC Small Cap Fund Direct Growth
-+6.66%
++6.95%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.36%
++13.60%
 3Y
 FAQs
 How to Invest in HDFC Silver ETF FoF Direct Growth?
@@ -513,17 +513,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Silver ETF FoF Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Silver ETF FoF Direct Growth provide?
-The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 24.53% since its inception.
+The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 24.04% since its inception.
 How much expense ratio is charged by HDFC Silver ETF FoF Direct Growth?
 The term
 Expense Ratio
 used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 19 Dec 2026...
+The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 20 Dec 2026...
 What is the AUM of HDFC Silver ETF FoF Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 19 Dec 2026.
+of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 20 Dec 2026.
 How to Redeem HDFC Silver ETF FoF Direct Growth?
 If you want to sell your HDFC Silver ETF FoF Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

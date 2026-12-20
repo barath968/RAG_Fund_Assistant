@@ -83,7 +83,7 @@ Very High Risk
 8
 9
 .
-0
+1
 0
 1
 2
@@ -94,7 +94,7 @@ Very High Risk
 7
 8
 9
-2
+6
 0
 1
 2
@@ -112,86 +112,86 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-18 Dec 2023
-₹15.80
-07 Jan 2024
-₹15.99
-24 Jan 2024
-₹16.06
-13 Feb 2024
-₹16.53
-29 Feb 2024
-₹16.82
-20 Mar 2024
-₹16.25
-08 Apr 2024
-₹17.14
-29 Apr 2024
-₹17.57
-16 May 2024
-₹17.67
-05 Jun 2024
-₹17.98
-24 Jun 2024
-₹19.16
-11 Jul 2024
-₹19.75
-30 Jul 2024
-₹20.23
-19 Aug 2024
-₹19.97
-04 Sep 2024
-₹20.49
-23 Sep 2024
-₹20.84
-10 Oct 2024
-₹20.29
-29 Oct 2024
-₹19.45
-18 Nov 2024
-₹18.84
-08 Dec 2024
-₹19.99
+19 Dec 2023
+₹15.43
+08 Jan 2024
+₹16.03
+28 Jan 2024
+₹16.31
+14 Feb 2024
+₹16.65
+03 Mar 2024
+₹16.89
+21 Mar 2024
+₹16.35
+09 Apr 2024
+₹17.24
+01 May 2024
+₹17.64
+20 May 2024
+₹17.80
+06 Jun 2024
+₹18.32
+25 Jun 2024
+₹19.19
+14 Jul 2024
+₹19.84
+31 Jul 2024
+₹20.14
+20 Aug 2024
+₹20.07
+05 Sep 2024
+₹20.26
+24 Sep 2024
+₹20.80
+13 Oct 2024
+₹20.38
+30 Oct 2024
+₹19.46
+20 Nov 2024
+₹18.70
+09 Dec 2024
+₹20.06
 26 Dec 2024
 ₹19.52
-13 Jan 2025
-₹18.54
+14 Jan 2025
+₹18.56
 30 Jan 2025
 ₹18.31
-17 Feb 2025
-₹17.20
+18 Feb 2025
+₹17.34
 09 Mar 2025
 ₹17.00
-26 Mar 2025
-₹17.99
+27 Mar 2025
+₹17.89
 16 Apr 2025
 ₹18.12
-06 May 2025
-₹18.47
+07 May 2025
+₹18.28
 25 May 2025
 ₹19.37
-10 Jun 2025
-₹19.88
+11 Jun 2025
+₹19.61
 29 Jun 2025
 ₹20.12
-15 Jul 2025
-₹20.19
+16 Jul 2025
+₹20.18
 03 Aug 2025
 ₹19.52
-20 Aug 2025
-₹19.86
+21 Aug 2025
+₹19.78
 09 Sep 2025
 ₹19.88
-25 Sep 2025
-₹19.49
+28 Sep 2025
+₹19.50
 15 Oct 2025
 ₹20.18
-05 Nov 2025
-₹20.19
+06 Nov 2025
+₹20.21
 24 Nov 2025
 ₹20.17
-10 Dec 2025
-₹20.01
+11 Dec 2025
+₹20.13
 30 Dec 2025
 ₹20.14
 19 Jan 2026
@@ -260,20 +260,20 @@ Historic returns
 Returns
 6 months
 ₹600
-₹621
-+3.50%
+₹623
++3.83%
 1 year
 ₹1,200
-₹1,265
-+5.42%
+₹1,269
++5.75%
 3 years
 ₹3,600
-₹3,892
-+8.11%
+₹3,907
++8.53%
 5 years
 ₹6,000
-₹8,225
-+37.08%
+₹8,257
++37.62%
 Holdings (121)
 Name
 Sector
@@ -785,14 +785,14 @@ Name
 5Y
 All
 Fund returns
-+2.7%
-+9.0%
-+15.8%
-+15.3%
++3.2%
++9.2%
++15.9%
++15.4%
 Category average (Equity Multi Cap)
-+10.3%
-+13.5%
-+14.8%
++10.9%
++12.9%
++15.6%
 +19.4%
 Rank (Equity Multi Cap)
 36
@@ -994,16 +994,16 @@ Name
 HDFC Multi Cap Fund Direct IDCW
 Recently viewed
 HDFC Silver ETF FoF Direct Growth
-+24.51%
++23.89%
 3Y
 HDFC Large Cap Fund Direct Growth
-+7.79%
++7.92%
 3Y
 HDFC Small Cap Fund Direct Growth
-+6.66%
++6.95%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.36%
++13.60%
 3Y
 FAQs
 How to Invest in HDFC Multi Cap Fund Direct Growth?
@@ -1016,17 +1016,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Multi Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Multi Cap Fund Direct Growth provide?
-The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 15.33% since its inception.
+The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 15.42% since its inception.
 How much expense ratio is charged by HDFC Multi Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Multi Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 19 Dec 2026...
+The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 20 Dec 2026...
 What is the AUM of HDFC Multi Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Multi Cap Fund Direct Growth is ₹21,151.56Cr as of 19 Dec 2026.
+of HDFC Multi Cap Fund Direct Growth is ₹21,151.56Cr as of 20 Dec 2026.
 How to Redeem HDFC Multi Cap Fund Direct Growth?
 If you want to sell your HDFC Multi Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

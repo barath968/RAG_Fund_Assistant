@@ -112,124 +112,124 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-19 Dec 2023
-₹93.73
+20 Dec 2023
+₹94.19
 08 Jan 2024
 ₹96.60
-28 Jan 2024
-₹99.63
+29 Jan 2024
+₹98.83
 14 Feb 2024
 ₹101.44
-03 Mar 2024
-₹104.31
+04 Mar 2024
+₹104.30
 21 Mar 2024
 ₹103.41
-09 Apr 2024
-₹106.26
+11 Apr 2024
+₹105.15
 01 May 2024
 ₹106.89
-20 May 2024
-₹107.08
+21 May 2024
+₹107.35
 06 Jun 2024
 ₹109.71
-25 Jun 2024
-₹112.29
+26 Jun 2024
+₹113.13
 14 Jul 2024
 ₹116.52
-31 Jul 2024
-₹118.79
+01 Aug 2024
+₹117.19
 20 Aug 2024
 ₹117.64
-05 Sep 2024
-₹118.62
+08 Sep 2024
+₹118.84
 24 Sep 2024
 ₹123.73
-13 Oct 2024
-₹119.68
+14 Oct 2024
+₹119.65
 30 Oct 2024
 ₹116.11
-20 Nov 2024
-₹112.57
+21 Nov 2024
+₹114.66
 09 Dec 2024
 ₹118.08
-26 Dec 2024
-₹114.30
+29 Dec 2024
+₹113.54
 14 Jan 2025
 ₹110.75
-30 Jan 2025
-₹112.26
+02 Feb 2025
+₹110.98
 18 Feb 2025
 ₹109.70
-09 Mar 2025
-₹106.99
+10 Mar 2025
+₹107.48
 27 Mar 2025
 ₹112.83
-16 Apr 2025
-₹114.44
+20 Apr 2025
+₹115.71
 07 May 2025
 ₹116.08
-25 May 2025
-₹119.97
+26 May 2025
+₹119.22
 11 Jun 2025
 ₹119.79
-29 Jun 2025
-₹122.55
+30 Jun 2025
+₹122.59
 16 Jul 2025
 ₹121.31
-03 Aug 2025
-₹120.04
+04 Aug 2025
+₹119.78
 21 Aug 2025
 ₹121.79
-09 Sep 2025
-₹121.48
+10 Sep 2025
+₹121.70
 28 Sep 2025
 ₹120.77
-15 Oct 2025
-₹124.16
+16 Oct 2025
+₹124.71
 06 Nov 2025
 ₹123.96
-24 Nov 2025
-₹126.45
+25 Nov 2025
+₹127.92
 11 Dec 2025
 ₹127.11
-30 Dec 2025
-₹127.17
+31 Dec 2025
+₹127.46
 19 Jan 2026
 ₹122.74
-05 Feb 2026
-₹125.45
+08 Feb 2026
+₹125.85
 24 Feb 2026
 ₹125.07
-15 Mar 2026
-₹114.81
+16 Mar 2026
+₹115.81
 05 Apr 2026
 ₹112.85
-22 Apr 2026
-₹119.17
+23 Apr 2026
+₹117.64
 12 May 2026
 ₹115.52
-31 May 2026
-₹115.36
+01 Jun 2026
+₹115.49
 17 Jun 2026
 ₹119.66
-06 Jul 2026
-₹121.15
+07 Jul 2026
+₹118.77
 23 Jul 2026
 ₹118.38
-10 Aug 2026
-₹121.67
+11 Aug 2026
+₹121.76
 27 Aug 2026
 ₹120.41
-15 Sep 2026
-₹115.20
+16 Sep 2026
+₹115.79
 05 Oct 2026
 ₹113.86
-22 Oct 2026
-₹111.40
+25 Oct 2026
+₹112.10
 11 Nov 2026
 ₹124.17
-30 Nov 2026
-₹127.03
+01 Dec 2026
+₹126.08
 17 Dec 2026
 ₹126.27
 1M
@@ -904,11 +904,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 1.00% as of 20 Dec 2026...
+The Expense Ratio of ICICI Prudential Large Cap Fund Direct Growth is 1.00% as of 21 Dec 2026...
 What is the AUM of ICICI Prudential Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Large Cap Fund Direct Growth is ₹83,737.79Cr as of 20 Dec 2026.
+of ICICI Prudential Large Cap Fund Direct Growth is ₹83,737.79Cr as of 21 Dec 2026.
 How to Redeem ICICI Prudential Large Cap Fund Direct Growth?
 If you want to sell your ICICI Prudential Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

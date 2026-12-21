@@ -112,124 +112,124 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-19 Dec 2023
-₹79.69
+20 Dec 2023
+₹80.51
 08 Jan 2024
 ₹83.21
-28 Jan 2024
-₹84.40
+29 Jan 2024
+₹84.57
 14 Feb 2024
 ₹84.56
-03 Mar 2024
-₹85.35
+04 Mar 2024
+₹84.87
 21 Mar 2024
 ₹82.38
-09 Apr 2024
-₹86.63
+11 Apr 2024
+₹86.17
 01 May 2024
 ₹88.26
-20 May 2024
-₹90.78
+21 May 2024
+₹91.25
 06 Jun 2024
 ₹92.94
-25 Jun 2024
-₹96.92
+26 Jun 2024
+₹96.79
 14 Jul 2024
 ₹99.54
-31 Jul 2024
-₹101.26
+01 Aug 2024
+₹100.00
 20 Aug 2024
 ₹99.57
-05 Sep 2024
-₹102.42
+08 Sep 2024
+₹101.81
 24 Sep 2024
 ₹102.87
-13 Oct 2024
-₹101.83
+14 Oct 2024
+₹102.44
 30 Oct 2024
 ₹98.84
-20 Nov 2024
-₹93.81
+21 Nov 2024
+₹94.92
 09 Dec 2024
 ₹100.57
-26 Dec 2024
-₹96.13
+29 Dec 2024
+₹95.56
 14 Jan 2025
 ₹92.12
-30 Jan 2025
-₹91.62
+02 Feb 2025
+₹90.42
 18 Feb 2025
 ₹84.74
-09 Mar 2025
-₹83.20
+10 Mar 2025
+₹83.11
 27 Mar 2025
 ₹86.13
-16 Apr 2025
-₹88.15
+20 Apr 2025
+₹89.36
 07 May 2025
 ₹87.74
-25 May 2025
-₹95.32
+26 May 2025
+₹95.50
 11 Jun 2025
 ₹97.32
-29 Jun 2025
-₹99.38
+30 Jun 2025
+₹99.53
 16 Jul 2025
 ₹100.96
-03 Aug 2025
-₹98.17
+04 Aug 2025
+₹98.15
 21 Aug 2025
 ₹99.13
-09 Sep 2025
-₹99.76
+10 Sep 2025
+₹99.88
 28 Sep 2025
 ₹97.20
-15 Oct 2025
-₹98.46
+16 Oct 2025
+₹98.33
 06 Nov 2025
 ₹97.67
-24 Nov 2025
-₹96.78
+25 Nov 2025
+₹97.52
 11 Dec 2025
 ₹96.66
-30 Dec 2025
-₹96.91
+31 Dec 2025
+₹97.04
 19 Jan 2026
 ₹92.10
-05 Feb 2026
-₹94.85
+08 Feb 2026
+₹96.38
 24 Feb 2026
 ₹95.48
-15 Mar 2026
-₹87.88
+16 Mar 2026
+₹88.05
 05 Apr 2026
 ₹87.86
-22 Apr 2026
-₹96.22
+23 Apr 2026
+₹95.05
 12 May 2026
 ₹95.54
-31 May 2026
-₹96.11
+01 Jun 2026
+₹96.53
 17 Jun 2026
 ₹100.78
-06 Jul 2026
-₹100.77
+07 Jul 2026
+₹99.05
 23 Jul 2026
 ₹99.35
-10 Aug 2026
-₹103.71
+11 Aug 2026
+₹103.79
 27 Aug 2026
 ₹104.58
-15 Sep 2026
-₹101.64
+16 Sep 2026
+₹102.69
 05 Oct 2026
 ₹103.20
-22 Oct 2026
-₹95.05
+25 Oct 2026
+₹95.64
 11 Nov 2026
 ₹102.21
-30 Nov 2026
-₹102.34
+01 Dec 2026
+₹101.64
 17 Dec 2026
 ₹102.33
 1M
@@ -975,11 +975,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Small Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Small Cap Fund Direct Growth is 1.14% as of 20 Dec 2026...
+The Expense Ratio of ICICI Prudential Small Cap Fund Direct Growth is 1.14% as of 21 Dec 2026...
 What is the AUM of ICICI Prudential Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Small Cap Fund Direct Growth is ₹9,740.99Cr as of 20 Dec 2026.
+of ICICI Prudential Small Cap Fund Direct Growth is ₹9,740.99Cr as of 21 Dec 2026.
 How to Redeem ICICI Prudential Small Cap Fund Direct Growth?
 If you want to sell your ICICI Prudential Small Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

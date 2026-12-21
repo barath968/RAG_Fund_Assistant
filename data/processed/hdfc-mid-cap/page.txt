@@ -123,124 +123,124 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-19 Dec 2023
-₹155.86
+20 Dec 2023
+₹157.21
 08 Jan 2024
 ₹162.48
-28 Jan 2024
-₹167.15
+29 Jan 2024
+₹166.77
 14 Feb 2024
 ₹171.06
-03 Mar 2024
-₹173.36
+04 Mar 2024
+₹173.01
 21 Mar 2024
 ₹167.72
-09 Apr 2024
-₹177.96
+11 Apr 2024
+₹177.43
 01 May 2024
 ₹180.18
-20 May 2024
-₹184.63
+21 May 2024
+₹185.27
 06 Jun 2024
 ₹188.19
-25 Jun 2024
-₹195.11
+26 Jun 2024
+₹194.96
 14 Jul 2024
 ₹203.22
-31 Jul 2024
-₹207.35
+01 Aug 2024
+₹204.86
 20 Aug 2024
 ₹205.24
-05 Sep 2024
-₹208.42
+08 Sep 2024
+₹207.42
 24 Sep 2024
 ₹213.42
-13 Oct 2024
-₹210.50
+14 Oct 2024
+₹211.67
 30 Oct 2024
 ₹204.58
-20 Nov 2024
-₹198.88
+21 Nov 2024
+₹200.75
 09 Dec 2024
 ₹213.27
-26 Dec 2024
-₹207.73
+29 Dec 2024
+₹208.90
 14 Jan 2025
 ₹196.77
-30 Jan 2025
-₹195.31
+02 Feb 2025
+₹193.04
 18 Feb 2025
 ₹186.04
-09 Mar 2025
-₹181.35
+10 Mar 2025
+₹181.32
 27 Mar 2025
 ₹190.73
-16 Apr 2025
-₹191.42
+20 Apr 2025
+₹194.35
 07 May 2025
 ₹194.01
-25 May 2025
-₹206.70
+26 May 2025
+₹206.93
 11 Jun 2025
 ₹209.78
-29 Jun 2025
-₹216.47
+30 Jun 2025
+₹216.60
 16 Jul 2025
 ₹218.85
-03 Aug 2025
-₹212.02
+04 Aug 2025
+₹211.30
 21 Aug 2025
 ₹214.06
-09 Sep 2025
-₹215.01
+10 Sep 2025
+₹215.47
 28 Sep 2025
 ₹210.70
-15 Oct 2025
-₹218.56
+16 Oct 2025
+₹217.99
 06 Nov 2025
 ₹221.57
-24 Nov 2025
-₹224.15
+25 Nov 2025
+₹226.26
 11 Dec 2025
 ₹223.40
-30 Dec 2025
-₹224.75
+31 Dec 2025
+₹225.02
 19 Jan 2026
 ₹218.90
-05 Feb 2026
-₹223.96
+08 Feb 2026
+₹226.73
 24 Feb 2026
 ₹225.86
-15 Mar 2026
-₹205.63
+16 Mar 2026
+₹206.22
 05 Apr 2026
 ₹204.44
-22 Apr 2026
-₹220.63
+23 Apr 2026
+₹218.07
 12 May 2026
 ₹216.71
-31 May 2026
-₹218.88
+01 Jun 2026
+₹219.67
 17 Jun 2026
 ₹225.63
-06 Jul 2026
-₹231.09
+07 Jul 2026
+₹226.56
 23 Jul 2026
 ₹227.32
-10 Aug 2026
-₹237.10
+11 Aug 2026
+₹236.89
 27 Aug 2026
 ₹237.07
-15 Sep 2026
-₹227.70
+16 Sep 2026
+₹229.51
 05 Oct 2026
 ₹222.03
-22 Oct 2026
-₹213.42
+25 Oct 2026
+₹214.64
 11 Nov 2026
 ₹230.66
-30 Nov 2026
-₹233.62
+01 Dec 2026
+₹231.43
 17 Dec 2026
 ₹235.82
 1M
@@ -853,11 +853,11 @@ The term
 Expense Ratio
 used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 20 Dec 2026...
+The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 21 Dec 2026...
 What is the AUM of HDFC Mid Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 20 Dec 2026.
+of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 21 Dec 2026.
 How to Redeem HDFC Mid Cap Fund Direct Growth?
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

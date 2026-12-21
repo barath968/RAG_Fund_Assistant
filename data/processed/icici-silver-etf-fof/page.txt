@@ -123,92 +123,92 @@ Very High Risk
 NAV by date, 3Y range
 Date
 NAV
-19 Dec 2023
+20 Dec 2023
+₹11.86
+08 Jan 2024
+₹11.47
+29 Jan 2024
+₹11.42
+14 Feb 2024
+₹11.20
+04 Mar 2024
+₹11.51
+25 Mar 2024
 ₹11.75
-07 Jan 2024
-₹11.39
-28 Jan 2024
-₹11.40
-13 Feb 2024
-₹11.00
-03 Mar 2024
-₹11.27
-21 Mar 2024
-₹11.73
-14 Apr 2024
-₹13.21
-02 May 2024
-₹12.73
-23 May 2024
-₹14.23
-10 Jun 2024
-₹13.97
-27 Jun 2024
-₹13.92
-17 Jul 2024
-₹14.50
-04 Aug 2024
-₹12.81
-21 Aug 2024
-₹13.44
-09 Sep 2024
-₹13.02
-26 Sep 2024
-₹14.32
-15 Oct 2024
-₹14.46
+15 Apr 2024
+₹13.27
+05 May 2024
+₹12.93
+26 May 2024
+₹14.40
+11 Jun 2024
+₹14.02
+30 Jun 2024
+₹13.86
+18 Jul 2024
+₹14.13
+05 Aug 2024
+₹12.53
+22 Aug 2024
+₹13.37
+10 Sep 2024
+₹13.17
+29 Sep 2024
+₹14.27
+16 Oct 2024
+₹14.36
 04 Nov 2024
 ₹14.86
-24 Nov 2024
-₹14.07
-10 Dec 2024
-₹14.61
+25 Nov 2024
+₹13.93
+11 Dec 2024
+₹14.73
 30 Dec 2024
 ₹13.56
-15 Jan 2025
-₹14.43
-02 Feb 2025
-₹14.67
+16 Jan 2025
+₹14.16
+03 Feb 2025
+₹14.72
 20 Feb 2025
 ₹15.23
-11 Mar 2025
-₹15.37
-30 Mar 2025
-₹15.76
+12 Mar 2025
+₹15.39
+01 Apr 2025
+₹15.65
 22 Apr 2025
 ₹15.11
-12 May 2025
-₹15.22
-28 May 2025
-₹15.31
+13 May 2025
+₹15.14
+29 May 2025
+₹15.30
 16 Jun 2025
 ₹16.84
-02 Jul 2025
-₹16.80
+03 Jul 2025
+₹16.81
 21 Jul 2025
 ₹17.80
 06 Aug 2025
 ₹17.91
-25 Aug 2025
-₹18.08
+27 Aug 2025
+₹18.24
 15 Sep 2025
 ₹20.30
 02 Oct 2025
 ₹22.47
-22 Oct 2025
-₹22.94
+23 Oct 2025
+₹22.30
 11 Nov 2025
 ₹24.10
 27 Nov 2025
 ₹25.17
-15 Dec 2025
-₹29.71
+16 Dec 2025
+₹30.84
 04 Jan 2026
 ₹36.25
 21 Jan 2026
 ₹44.30
-09 Feb 2026
-₹38.94
+10 Feb 2026
+₹39.52
 01 Mar 2026
 ₹43.90
 18 Mar 2026
@@ -255,8 +255,7 @@ Min. for SIP
 Fund size (AUM)
 ₹4,402.95 Cr
 Expense ratio
-0.17%
-Exclusive of GST & statutory charges
+0.20%
 Rating
 2
 Return calculator
@@ -581,11 +580,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Silver ETF FoF Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Silver ETF FoF Direct Growth is 0.17% as of 20 Dec 2026...
+The Expense Ratio of ICICI Prudential Silver ETF FoF Direct Growth is 0.20% as of 21 Dec 2026...
 What is the AUM of ICICI Prudential Silver ETF FoF Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Silver ETF FoF Direct Growth is ₹4,402.95Cr as of 20 Dec 2026.
+of ICICI Prudential Silver ETF FoF Direct Growth is ₹4,402.95Cr as of 21 Dec 2026.
 How to Redeem ICICI Prudential Silver ETF FoF Direct Growth?
 If you want to sell your ICICI Prudential Silver ETF FoF Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -762,4 +761,6 @@ UPL Futures
 Adani Enterprises Futures
 Gold Future Price
 Natural Gas Future Price
-Zinc Future Pri
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MC

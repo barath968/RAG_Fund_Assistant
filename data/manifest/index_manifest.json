@@ -16,6 +16,6 @@
   "chunk_count": 185,
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "chroma_path": "data/chroma",
-  "last_refresh_date": "2026-12-23",
-  "indexed_at": "2026-12-23T11:49:46+00:00"
+  "last_refresh_date": "2026-12-24",
+  "indexed_at": "2026-12-24T12:00:19+00:00"
 }

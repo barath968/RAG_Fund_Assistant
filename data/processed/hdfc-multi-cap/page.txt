@@ -89,7 +89,7 @@ Very High Risk
 8
 9
 .
-9
+6
 0
 1
 2
@@ -100,7 +100,7 @@ Very High Risk
 7
 8
 9
-3
+2
 0
 1
 2
@@ -113,7 +113,7 @@ Very High Risk
 9
 %
 3Y annualised
-+0.24%
+-0.84%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
@@ -159,86 +159,86 @@ NAV
 ₹19.28
 12 Dec 2024
 ₹20.12
-31 Dec 2024
-₹19.62
+01 Jan 2025
+₹19.89
 19 Jan 2025
 ₹18.77
-04 Feb 2025
-₹18.51
+05 Feb 2025
+₹18.42
 23 Feb 2025
 ₹17.17
-12 Mar 2025
-₹16.84
+16 Mar 2025
+₹16.93
 01 Apr 2025
 ₹17.86
-22 Apr 2025
-₹18.66
+23 Apr 2025
+₹18.62
 12 May 2025
 ₹18.84
-28 May 2025
-₹19.42
+29 May 2025
+₹19.36
 16 Jun 2025
 ₹19.65
-02 Jul 2025
-₹20.15
+03 Jul 2025
+₹20.19
 21 Jul 2025
 ₹20.08
-06 Aug 2025
-₹19.35
+07 Aug 2025
+₹19.15
 27 Aug 2025
 ₹19.37
-14 Sep 2025
-₹20.00
+15 Sep 2025
+₹20.13
 02 Oct 2025
 ₹19.75
-22 Oct 2025
-₹20.33
+23 Oct 2025
+₹20.27
 11 Nov 2025
 ₹20.37
-27 Nov 2025
-₹20.32
+30 Nov 2025
+₹20.29
 16 Dec 2025
 ₹19.93
-04 Jan 2026
-₹20.26
-22 Jan 2026
-₹19.06
-10 Feb 2026
-₹20.14
-01 Mar 2026
-₹19.21
-18 Mar 2026
-₹17.91
-08 Apr 2026
-₹18.64
-27 Apr 2026
-₹19.21
-17 May 2026
-₹18.90
-03 Jun 2026
-₹18.85
-22 Jun 2026
-₹19.63
-09 Jul 2026
-₹19.92
-28 Jul 2026
-₹19.88
-13 Aug 2026
-₹20.15
-01 Sep 2026
-₹19.82
-20 Sep 2026
-₹19.64
-08 Oct 2026
-₹18.73
-27 Oct 2026
-₹18.43
-16 Nov 2026
-₹20.03
-03 Dec 2026
-₹20.33
-22 Dec 2026
-₹20.26
+05 Jan 2026
+₹20.21
+26 Jan 2026
+₹19.08
+11 Feb 2026
+₹19.98
+03 Mar 2026
+₹18.82
+19 Mar 2026
+₹17.99
+09 Apr 2026
+₹18.92
+28 Apr 2026
+₹19.30
+18 May 2026
+₹19.02
+04 Jun 2026
+₹18.87
+23 Jun 2026
+₹19.73
+12 Jul 2026
+₹19.94
+29 Jul 2026
+₹19.89
+16 Aug 2026
+₹20.12
+02 Sep 2026
+₹19.89
+21 Sep 2026
+₹19.59
+11 Oct 2026
+₹18.70
+28 Oct 2026
+₹18.60
+17 Nov 2026
+₹19.86
+06 Dec 2026
+₹20.44
+23 Dec 2026
+₹20.09
 View chart data as table
 1M
 6M
@@ -246,8 +246,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 23 Dec '26
-₹20.26
+NAV: 24 Dec '26
+₹20.09
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -268,20 +268,20 @@ Historic returns
 Returns
 6 months
 ₹600
-₹615
-+2.50%
+₹610
++1.67%
 1 year
 ₹1,200
-₹1,251
-+4.25%
+₹1,241
++3.42%
 3 years
 ₹3,600
-₹3,849
-+6.92%
+₹3,818
++6.06%
 5 years
 ₹6,000
-₹8,125
-+35.42%
+₹8,055
++34.25%
 Holdings (121)
 Name
 Sector
@@ -793,10 +793,10 @@ Name
 5Y
 All
 Fund returns
-+0.1%
-+8.9%
-+15.4%
-+15.0%
+-0.5%
++8.6%
++15.3%
++14.8%
 Category average (Equity Multi Cap)
 +10.9%
 +12.9%
@@ -834,28 +834,28 @@ Name
 Fund Size(Cr)
 Select Axis Multicap Fund Direct Growth to compare
 Axis Multicap Fund Direct Growth
-+17.87%
-+17.94%
++17.39%
++17.66%
 14,021.18
 Select WhiteOak Capital Multi Cap Fund Direct Growth to compare
 WhiteOak Capital Multi Cap Fund Direct Growth
-+9.14%
-+15.95%
++8.56%
++15.60%
 4,930.88
 Select Kotak Multi Cap Fund Direct Growth to compare
 Kotak Multi Cap Fund Direct Growth
-+3.33%
-+13.44%
++2.57%
++13.10%
 33,544.12
 Select Nippon India Multi Cap Fund Direct Growth to compare
 Nippon India Multi Cap Fund Direct Growth
-+1.45%
-+11.27%
++0.82%
++10.99%
 58,200.05
 Select ICICI Prudential Multi Cap Fund Direct Growth to compare
 ICICI Prudential Multi Cap Fund Direct Growth
-+3.88%
-+10.90%
++3.33%
++10.65%
 19,469.49
 Compare
 Fund management
@@ -966,7 +966,7 @@ HDFC Innovation Fund Direct Growth
 HDFC Gold Silver Passive FoF Direct Growth
 About HDFC Multi Cap Fund Direct Growth
 HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of
-HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 23 Dec 2026 is ₹20.26.
+HDFC Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Amar Kalkundrikar is the Current Fund Manager of HDFC Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹20.09.
 The HDFC Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -1007,16 +1007,16 @@ Name
 HDFC Multi Cap Fund Direct IDCW
 Recently viewed
 HDFC Silver ETF FoF Direct Growth
-+22.72%
++23.78%
 3Y
 HDFC Large Cap Fund Direct Growth
-+7.61%
++7.29%
 3Y
 HDFC Small Cap Fund Direct Growth
-+6.80%
++6.61%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.78%
++13.38%
 3Y
 FAQs
 How to Invest in HDFC Multi Cap Fund Direct Growth?
@@ -1029,17 +1029,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Multi Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Multi Cap Fund Direct Growth provide?
-The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 15.04% since its inception.
+The HDFC Multi Cap Fund Direct Growth has been there from 10 Dec 2021 and the average annual returns provided by this fund is 14.84% since its inception.
 How much expense ratio is charged by HDFC Multi Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Multi Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 24 Dec 2026...
+The Expense Ratio of HDFC Multi Cap Fund Direct Growth is 0.94% as of 25 Dec 2026...
 What is the AUM of HDFC Multi Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Multi Cap Fund Direct Growth is ₹21,151.56Cr as of 24 Dec 2026.
+of HDFC Multi Cap Fund Direct Growth is ₹21,151.56Cr as of 25 Dec 2026.
 How to Redeem HDFC Multi Cap Fund Direct Growth?
 If you want to sell your HDFC Multi Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

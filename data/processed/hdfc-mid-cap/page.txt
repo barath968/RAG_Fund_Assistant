@@ -100,7 +100,7 @@ Very High Risk
 8
 9
 .
-7
+3
 0
 1
 2
@@ -124,7 +124,7 @@ Very High Risk
 9
 %
 3Y annualised
-+0.68%
+-1.04%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
@@ -170,86 +170,86 @@ NAV
 ₹204.55
 12 Dec 2024
 ₹212.92
-31 Dec 2024
-₹209.10
+01 Jan 2025
+₹211.22
 19 Jan 2025
 ₹199.23
-04 Feb 2025
-₹197.59
+05 Feb 2025
+₹196.22
 23 Feb 2025
 ₹184.08
-12 Mar 2025
-₹178.72
+16 Mar 2025
+₹179.95
 01 Apr 2025
 ₹189.79
-22 Apr 2025
-₹197.12
+23 Apr 2025
+₹197.24
 12 May 2025
 ₹200.00
-28 May 2025
-₹207.48
+29 May 2025
+₹206.90
 16 Jun 2025
 ₹210.13
-02 Jul 2025
-₹216.56
+03 Jul 2025
+₹217.53
 21 Jul 2025
 ₹217.50
-06 Aug 2025
-₹210.20
+07 Aug 2025
+₹208.66
 27 Aug 2025
 ₹210.12
-14 Sep 2025
-₹215.62
+15 Sep 2025
+₹217.03
 02 Oct 2025
 ₹213.64
-22 Oct 2025
-₹220.42
+23 Oct 2025
+₹219.56
 11 Nov 2025
 ₹224.61
-27 Nov 2025
-₹226.07
+30 Nov 2025
+₹225.84
 16 Dec 2025
 ₹222.00
-04 Jan 2026
-₹226.66
-22 Jan 2026
-₹217.30
-10 Feb 2026
-₹227.18
-01 Mar 2026
-₹220.18
-18 Mar 2026
-₹203.61
-08 Apr 2026
-₹212.58
-27 Apr 2026
-₹220.22
-17 May 2026
-₹217.98
-03 Jun 2026
-₹219.94
-22 Jun 2026
+05 Jan 2026
 ₹226.63
-09 Jul 2026
-₹231.97
-28 Jul 2026
-₹232.81
-13 Aug 2026
-₹236.37
-01 Sep 2026
-₹235.19
-20 Sep 2026
-₹230.67
-08 Oct 2026
-₹219.82
-27 Oct 2026
-₹216.18
-16 Nov 2026
-₹230.56
-03 Dec 2026
-₹231.60
-22 Dec 2026
-₹233.24
+26 Jan 2026
+₹217.85
+11 Feb 2026
+₹226.10
+03 Mar 2026
+₹214.60
+19 Mar 2026
+₹204.94
+09 Apr 2026
+₹215.55
+28 Apr 2026
+₹219.61
+18 May 2026
+₹219.80
+04 Jun 2026
+₹220.33
+23 Jun 2026
+₹227.90
+12 Jul 2026
+₹231.57
+29 Jul 2026
+₹232.75
+16 Aug 2026
+₹236.91
+02 Sep 2026
+₹235.49
+21 Sep 2026
+₹229.93
+11 Oct 2026
+₹219.30
+28 Oct 2026
+₹217.64
+17 Nov 2026
+₹228.63
+06 Dec 2026
+₹233.53
+23 Dec 2026
+₹230.81
 View chart data as table
 1M
 6M
@@ -257,8 +257,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 23 Dec '26
-₹233.24
+NAV: 24 Dec '26
+₹230.81
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -279,20 +279,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,251
-+4.25%
+₹1,239
++3.25%
 3 years
 ₹3,600
-₹4,086
-+13.50%
+₹4,044
++12.33%
 5 years
 ₹6,000
-₹9,046
-+50.77%
+₹8,952
++49.20%
 10 years
 ₹12,000
-₹32,410
-+170.08%
+₹32,066
++167.22%
 Holdings (78)
 Name
 Sector
@@ -632,10 +632,10 @@ Name
 10Y
 All
 Fund returns
-+13.8%
++13.4%
 +19.3%
-+18.4%
-+19.7%
++18.3%
++19.6%
 Category average (Equity Mid Cap)
 +12.6%
 +15.9%
@@ -673,28 +673,28 @@ Name
 Fund Size(Cr)
 Select Invesco India Mid Cap Fund Direct Growth to compare
 Invesco India Mid Cap Fund Direct Growth
-+16.84%
-+23.03%
++16.93%
++22.88%
 18,790.41
 Select HSBC Midcap Fund Direct Growth to compare
 HSBC Midcap Fund Direct Growth
-+19.23%
-+19.92%
++18.70%
++19.60%
 18,512.78
 Select WhiteOak Capital Mid Cap Fund Direct Growth to compare
 WhiteOak Capital Mid Cap Fund Direct Growth
-+11.66%
-+18.08%
++11.11%
++17.72%
 8,759.60
 Select Edelweiss Mid Cap Direct Plan Growth to compare
 Edelweiss Mid Cap Direct Plan Growth
-+3.52%
-+15.92%
++2.96%
++15.53%
 20,753.35
 Select Nippon India Growth Mid Cap Fund Direct Growth to compare
 Nippon India Growth Mid Cap Fund Direct Growth
-+5.89%
-+13.32%
++5.21%
++12.92%
 53,832.19
 Compare
 Fund management
@@ -810,7 +810,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Mid Cap Fund Direct Growth
 HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,0
-HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 23 Dec 2026 is ₹233.24.
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹230.81.
 The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -860,17 +860,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Mid Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Mid Cap Fund Direct Growth provide?
-The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.73% since its inception.
+The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.64% since its inception.
 How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 24 Dec 2026...
+The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 25 Dec 2026...
 What is the AUM of HDFC Mid Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 24 Dec 2026.
+of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 25 Dec 2026.
 How to Redeem HDFC Mid Cap Fund Direct Growth?
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -883,7 +883,7 @@ Lumpsum
 investment of HDFC Mid Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Mid Cap Fund Direct Growth?
-The NAV of HDFC Mid Cap Fund Direct Growth is ₹233.24 as of 23 Dec 2026.
+The NAV of HDFC Mid Cap Fund Direct Growth is ₹230.81 as of 24 Dec 2026.
 What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?
 The
 PE ratio

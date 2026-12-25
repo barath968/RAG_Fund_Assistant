@@ -89,7 +89,7 @@ Very High Risk
 8
 9
 .
-4
+3
 0
 1
 2
@@ -100,7 +100,7 @@ Very High Risk
 7
 8
 9
-8
+3
 0
 1
 2
@@ -113,7 +113,7 @@ Very High Risk
 9
 %
 3Y annualised
-+0.38%
+-0.41%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
@@ -159,86 +159,86 @@ NAV
 ₹96.52
 12 Dec 2024
 ₹99.95
-31 Dec 2024
-₹96.61
+01 Jan 2025
+₹97.42
 19 Jan 2025
 ₹93.47
-04 Feb 2025
-₹91.62
+05 Feb 2025
+₹91.77
 23 Feb 2025
 ₹84.21
-12 Mar 2025
-₹82.23
+16 Mar 2025
+₹82.31
 01 Apr 2025
 ₹86.84
-22 Apr 2025
-₹90.28
+23 Apr 2025
+₹90.43
 12 May 2025
 ₹90.85
-28 May 2025
-₹95.82
+29 May 2025
+₹95.90
 16 Jun 2025
 ₹97.00
-02 Jul 2025
-₹100.00
+03 Jul 2025
+₹100.03
 21 Jul 2025
 ₹100.38
-06 Aug 2025
-₹97.08
+07 Aug 2025
+₹96.77
 27 Aug 2025
 ₹97.41
-14 Sep 2025
-₹100.39
+15 Sep 2025
+₹100.97
 02 Oct 2025
 ₹99.01
-22 Oct 2025
-₹99.16
+23 Oct 2025
+₹98.93
 11 Nov 2025
 ₹98.43
-27 Nov 2025
-₹97.21
+30 Nov 2025
+₹97.44
 16 Dec 2025
 ₹95.81
-04 Jan 2026
-₹97.73
-22 Jan 2026
-₹91.30
-10 Feb 2026
-₹97.01
-01 Mar 2026
-₹93.12
-18 Mar 2026
-₹87.10
-08 Apr 2026
-₹90.32
-27 Apr 2026
-₹96.40
-17 May 2026
-₹95.06
-03 Jun 2026
-₹97.03
-22 Jun 2026
-₹101.71
-09 Jul 2026
-₹100.92
-28 Jul 2026
-₹101.28
-13 Aug 2026
-₹103.91
-01 Sep 2026
-₹103.37
-20 Sep 2026
-₹103.67
-08 Oct 2026
-₹101.28
-27 Oct 2026
-₹97.02
-16 Nov 2026
-₹100.98
-03 Dec 2026
-₹101.37
-22 Dec 2026
-₹100.94
+05 Jan 2026
+₹97.31
+26 Jan 2026
+₹90.98
+11 Feb 2026
+₹96.15
+03 Mar 2026
+₹91.21
+19 Mar 2026
+₹87.23
+09 Apr 2026
+₹91.81
+28 Apr 2026
+₹96.35
+18 May 2026
+₹95.85
+04 Jun 2026
+₹96.84
+23 Jun 2026
+₹101.94
+12 Jul 2026
+₹101.26
+29 Jul 2026
+₹101.07
+16 Aug 2026
+₹104.39
+02 Sep 2026
+₹104.01
+21 Sep 2026
+₹103.66
+11 Oct 2026
+₹101.83
+28 Oct 2026
+₹97.52
+17 Nov 2026
+₹100.24
+06 Dec 2026
+₹101.38
+23 Dec 2026
+₹100.53
 View chart data as table
 1M
 6M
@@ -246,8 +246,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 23 Dec '26
-₹100.94
+NAV: 24 Dec '26
+₹100.53
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -268,20 +268,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,238
-+3.17%
+₹1,233
++2.75%
 3 years
 ₹3,600
-₹3,833
-+6.47%
+₹3,817
++6.03%
 5 years
 ₹6,000
-₹7,809
-+30.15%
+₹7,775
++29.58%
 10 years
 ₹12,000
-₹29,246
-+143.72%
+₹29,122
++142.68%
 Holdings (122)
 Name
 Sector
@@ -797,10 +797,10 @@ Name
 10Y
 All
 Fund returns
-+7.5%
-+13.1%
++7.3%
++13.2%
 +16.9%
-+16.2%
++16.1%
 Category average (Equity Small Cap)
 +12.2%
 +16.1%
@@ -808,7 +808,7 @@ Category average (Equity Small Cap)
 +20.1%
 Rank (Equity Small Cap)
 33
-25
+24
 9
 --
 Understand terms
@@ -838,28 +838,28 @@ Name
 Fund Size(Cr)
 Select Invesco India Small Cap Fund Direct Growth to compare
 Invesco India Small Cap Fund Direct Growth
-+27.01%
-+20.93%
++26.92%
++20.76%
 19,297.84
 Select ITI Small Cap Fund Direct Growth to compare
 ITI Small Cap Fund Direct Growth
-+25.54%
-+19.20%
++24.82%
++18.87%
 3,936.31
 Select Bandhan Small Cap Fund Direct Growth to compare
 Bandhan Small Cap Fund Direct Growth
 +9.45%
-+17.52%
++17.36%
 38,707.51
 Select Quant Small Cap Fund Direct Plan Growth to compare
 Quant Small Cap Fund Direct Plan Growth
-+11.78%
-+11.41%
++11.98%
++11.31%
 35,265.52
 Select Nippon India Small Cap Fund Direct Growth to compare
 Nippon India Small Cap Fund Direct Growth
-+9.93%
-+10.82%
++9.65%
++10.61%
 82,507.19
 Compare
 Fund management
@@ -919,7 +919,7 @@ ICICI Prudential Small Cap Fund Direct Growth
 ICICI Prudential Contra Fund Direct Growth
 About ICICI Prudential Small Cap Fund Direct Growth
 ICICI Prudential Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Rajat Chandak is the Current Fund Manager of ICICI Prudential Small Cap Fund Direct Growth fund. The fund currently has a
-ICICI Prudential Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Rajat Chandak is the Current Fund Manager of ICICI Prudential Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 23 Dec 2026 is ₹100.94.
+ICICI Prudential Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Rajat Chandak is the Current Fund Manager of ICICI Prudential Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 24 Dec 2026 is ₹100.53.
 The ICICI Prudential Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed upto 1 year
 ...Read more
 Investment Objective
@@ -960,16 +960,16 @@ Name
 ICICI Prudential Small Cap Fund Direct IDCW
 Recently viewed
 ICICI Prudential Mid Cap Direct Plan Growth
-+15.95%
++15.59%
 3Y
 HDFC Multi Cap Fund Direct Growth
-+8.93%
++8.62%
 3Y
 HDFC Silver ETF FoF Direct Growth
-+22.72%
++23.78%
 3Y
 HDFC Large Cap Fund Direct Growth
-+7.61%
++7.29%
 3Y
 FAQs
 How to Invest in ICICI Prudential Small Cap Fund Direct Growth?
@@ -982,17 +982,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in ICICI Prudential Small Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does ICICI Prudential Small Cap Fund Direct Growth provide?
-The ICICI Prudential Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.19% since its inception.
+The ICICI Prudential Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 16.15% since its inception.
 How much expense ratio is charged by ICICI Prudential Small Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for ICICI Prudential Small Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Small Cap Fund Direct Growth is 1.14% as of 24 Dec 2026...
+The Expense Ratio of ICICI Prudential Small Cap Fund Direct Growth is 1.14% as of 25 Dec 2026...
 What is the AUM of ICICI Prudential Small Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Small Cap Fund Direct Growth is ₹9,740.99Cr as of 24 Dec 2026.
+of ICICI Prudential Small Cap Fund Direct Growth is ₹9,740.99Cr as of 25 Dec 2026.
 How to Redeem ICICI Prudential Small Cap Fund Direct Growth?
 If you want to sell your ICICI Prudential Small Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -1005,7 +1005,7 @@ Lumpsum
 investment of ICICI Prudential Small Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of ICICI Prudential Small Cap Fund Direct Growth?
-The NAV of ICICI Prudential Small Cap Fund Direct Growth is ₹100.94 as of 23 Dec 2026.
+The NAV of ICICI Prudential Small Cap Fund Direct Growth is ₹100.53 as of 24 Dec 2026.
 What is the PE and PB ratio of ICICI Prudential Small Cap Fund Direct Growth?
 The
 PE ratio

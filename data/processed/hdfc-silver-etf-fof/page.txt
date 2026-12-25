@@ -88,7 +88,7 @@ Very High Risk
 7
 8
 9
-2
+3
 0
 1
 2
@@ -111,7 +111,7 @@ Very High Risk
 7
 8
 9
-2
+8
 0
 1
 2
@@ -124,7 +124,7 @@ Very High Risk
 9
 %
 3Y annualised
-+0.20%
++2.67%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
@@ -170,94 +170,94 @@ NAV
 ₹15.03
 12 Dec 2024
 ₹15.22
-31 Dec 2024
-₹14.63
+01 Jan 2025
+₹14.82
 19 Jan 2025
 ₹15.33
-04 Feb 2025
-₹16.20
+05 Feb 2025
+₹16.04
 23 Feb 2025
 ₹16.29
-12 Mar 2025
-₹16.62
+16 Mar 2025
+₹16.85
 01 Apr 2025
 ₹16.89
-22 Apr 2025
-₹16.35
+23 Apr 2025
+₹16.53
 12 May 2025
 ₹16.45
-28 May 2025
+29 May 2025
 ₹16.47
 16 Jun 2025
 ₹18.17
-02 Jul 2025
+03 Jul 2025
 ₹18.11
 21 Jul 2025
 ₹19.24
-06 Aug 2025
-₹19.32
+07 Aug 2025
+₹19.34
 27 Aug 2025
 ₹19.65
-14 Sep 2025
-₹21.46
+15 Sep 2025
+₹21.73
 02 Oct 2025
 ₹24.30
-22 Oct 2025
-₹24.42
+23 Oct 2025
+₹24.05
 11 Nov 2025
 ₹26.13
-27 Nov 2025
-₹27.24
+30 Nov 2025
+₹29.03
 16 Dec 2025
 ₹33.40
-04 Jan 2026
-₹39.16
-22 Jan 2026
-₹50.87
-10 Feb 2026
-₹42.71
-01 Mar 2026
-₹47.76
-18 Mar 2026
-₹37.79
-08 Apr 2026
-₹38.69
-27 Apr 2026
-₹38.80
-17 May 2026
-₹43.76
-03 Jun 2026
-₹42.61
-22 Jun 2026
-₹37.10
-09 Jul 2026
-₹36.09
-28 Jul 2026
+05 Jan 2026
+₹40.22
+26 Jan 2026
+₹55.79
+11 Feb 2026
+₹42.48
+03 Mar 2026
+₹43.79
+19 Mar 2026
+₹38.03
+09 Apr 2026
+₹39.21
+28 Apr 2026
+₹38.75
+18 May 2026
+₹43.71
+04 Jun 2026
+₹42.06
+23 Jun 2026
+₹36.82
+12 Jul 2026
+₹35.85
+29 Jul 2026
 ₹35.69
-13 Aug 2026
-₹38.19
-01 Sep 2026
-₹37.18
-20 Sep 2026
-₹38.33
-08 Oct 2026
-₹36.17
-27 Oct 2026
-₹31.71
-16 Nov 2026
-₹27.73
-03 Dec 2026
-₹24.74
-22 Dec 2026
-₹23.75
+16 Aug 2026
+₹38.62
+02 Sep 2026
+₹38.00
+21 Sep 2026
+₹37.99
+11 Oct 2026
+₹36.01
+28 Oct 2026
+₹31.02
+17 Nov 2026
+₹26.80
+06 Dec 2026
+₹26.08
+23 Dec 2026
+₹24.38
 View chart data as table
 1M
 6M
 1Y
 3Y
 All
-NAV: 23 Dec '26
-₹23.75
+NAV: 24 Dec '26
+₹24.38
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -278,20 +278,20 @@ Historic returns
 Returns
 3 months
 ₹300
-₹264
--12.00%
+₹269
+-10.33%
 6 months
 ₹600
-₹469
--21.83%
+₹480
+-20.00%
 1 year
 ₹1,200
-₹830
--30.83%
+₹851
+-29.08%
 3 years
 ₹3,600
-₹4,341
-+20.58%
+₹4,451
++23.64%
 Holdings (3)
 Name
 Sector
@@ -330,10 +330,10 @@ Name
 3Y
 All
 Fund returns
--36.0%
--32.3%
-+22.7%
-+23.4%
+-33.8%
+-32.9%
++23.8%
++24.1%
 Category average (Commodities Silver)
 -38.1%
 -24.7%
@@ -341,7 +341,7 @@ Category average (Commodities Silver)
 +19.2%
 Rank (Commodities Silver)
 --
-9
+8
 4
 --
 Understand terms
@@ -464,7 +464,7 @@ HDFC BSE REITS and Commercial Real Estate Index Fund Direct Growth
 HDFC Nifty LargeMidcap250 Plus 8 13 Yr G Sec 70 30 Index Fund Direct Growth
 About HDFC Silver ETF FoF Direct Growth
 HDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of
-HDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 23 Dec 2026 is ₹23.75.
+HDFC Silver ETF FoF Direct Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Silver ETF FoF Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹24.38.
 The HDFC Silver ETF FoF Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 15 days.
 ...Read more
 Investment Objective
@@ -502,13 +502,13 @@ Address
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 Recently viewed
 HDFC Large Cap Fund Direct Growth
-+7.61%
++7.29%
 3Y
 HDFC Small Cap Fund Direct Growth
-+6.80%
++6.61%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+13.78%
++13.38%
 3Y
 FAQs
 How to Invest in HDFC Silver ETF FoF Direct Growth?
@@ -521,17 +521,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Silver ETF FoF Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Silver ETF FoF Direct Growth provide?
-The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 23.36% since its inception.
+The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 24.13% since its inception.
 How much expense ratio is charged by HDFC Silver ETF FoF Direct Growth?
 The term
 Expense Ratio
 used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 24 Dec 2026...
+The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 25 Dec 2026...
 What is the AUM of HDFC Silver ETF FoF Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 24 Dec 2026.
+of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 25 Dec 2026.
 How to Redeem HDFC Silver ETF FoF Direct Growth?
 If you want to sell your HDFC Silver ETF FoF Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -544,7 +544,7 @@ Lumpsum
 investment of HDFC Silver ETF FoF Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Silver ETF FoF Direct Growth?
-The NAV of HDFC Silver ETF FoF Direct Growth is ₹23.75 as of 23 Dec 2026.
+The NAV of HDFC Silver ETF FoF Direct Growth is ₹24.38 as of 24 Dec 2026.
 What is the PE and PB ratio of HDFC Silver ETF FoF Direct Growth?
 The
 PE ratio

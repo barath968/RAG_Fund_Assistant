@@ -514,10 +514,10 @@ Fund returns
 +13.6%
 +13.1%
 Category average (Equity Large Cap)
-+9.4%
-+11.5%
++8.9%
++11.0%
 +13.8%
-+13.1%
++13.0%
 Rank (Equity Large Cap)
 55
 9
@@ -750,11 +750,11 @@ The term
 Expense Ratio
 used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 25 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 26 Dec 2026...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 25 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 26 Dec 2026.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

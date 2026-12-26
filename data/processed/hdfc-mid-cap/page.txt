@@ -264,7 +264,8 @@ Min. for SIP
 Fund size (AUM)
 ₹1,09,847.79 Cr
 Expense ratio
-0.73%
+0.59%
+Exclusive of GST & statutory charges
 Rating
 4
 Return calculator
@@ -637,10 +638,10 @@ Fund returns
 +18.3%
 +19.6%
 Category average (Equity Mid Cap)
-+12.6%
-+15.9%
-+17.4%
-+18.4%
++12.0%
++15.5%
++17.5%
++18.2%
 Rank (Equity Mid Cap)
 13
 4
@@ -866,11 +867,11 @@ The term
 Expense Ratio
 used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 25 Dec 2026...
+The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.59% as of 26 Dec 2026...
 What is the AUM of HDFC Mid Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 25 Dec 2026.
+of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 26 Dec 2026.
 How to Redeem HDFC Mid Cap Fund Direct Growth?
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -994,6 +995,4 @@ Nifty Pvt Bank
 NIFTY Bank Options
 Finnifty Options
 Crude Oil Mini Future Price
-Gold Petal Future Price
-Silver Micro Future Price
-Nic
+Gold Petal Futur

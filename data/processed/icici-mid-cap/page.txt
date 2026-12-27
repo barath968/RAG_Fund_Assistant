@@ -130,86 +130,86 @@ Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-25 Dec 2023
-₹242.90
-11 Jan 2024
-₹255.85
-31 Jan 2024
-₹260.32
-19 Feb 2024
-₹267.65
-06 Mar 2024
-₹266.86
-27 Mar 2024
-₹266.48
-15 Apr 2024
-₹272.41
-06 May 2024
-₹277.90
-23 May 2024
-₹299.48
-11 Jun 2024
-₹312.37
-30 Jun 2024
-₹321.63
-18 Jul 2024
-₹314.62
-05 Aug 2024
-₹309.49
-25 Aug 2024
-₹324.22
-10 Sep 2024
-₹325.66
-29 Sep 2024
-₹336.71
-16 Oct 2024
-₹327.67
-05 Nov 2024
-₹323.22
-25 Nov 2024
-₹315.24
-12 Dec 2024
-₹330.85
+26 Dec 2023
+₹244.10
+14 Jan 2024
+₹256.47
+01 Feb 2024
+₹263.61
+20 Feb 2024
+₹265.79
+10 Mar 2024
+₹265.75
+30 Mar 2024
+₹266.47
+17 Apr 2024
+₹272.28
+07 May 2024
+₹280.26
+26 May 2024
+₹300.17
+12 Jun 2024
+₹314.50
+01 Jul 2024
+₹320.91
+21 Jul 2024
+₹316.72
+06 Aug 2024
+₹315.83
+26 Aug 2024
+₹323.88
+11 Sep 2024
+₹329.37
+30 Sep 2024
+₹337.92
+17 Oct 2024
+₹328.80
+06 Nov 2024
+₹320.80
+26 Nov 2024
+₹316.52
+15 Dec 2024
+₹332.17
 01 Jan 2025
 ₹320.64
-19 Jan 2025
-₹304.13
+20 Jan 2025
+₹298.49
 05 Feb 2025
 ₹297.98
-23 Feb 2025
-₹279.91
+24 Feb 2025
+₹279.24
 16 Mar 2025
 ₹274.22
-01 Apr 2025
-₹289.35
+02 Apr 2025
+₹288.62
 23 Apr 2025
 ₹298.84
-12 May 2025
-₹306.08
+13 May 2025
+₹310.66
 29 May 2025
 ₹321.23
-16 Jun 2025
-₹332.54
+17 Jun 2025
+₹330.84
 03 Jul 2025
 ₹341.21
-21 Jul 2025
-₹341.76
+22 Jul 2025
+₹342.26
 07 Aug 2025
 ₹325.71
-27 Aug 2025
-₹326.66
+28 Aug 2025
+₹324.01
 15 Sep 2025
 ₹339.74
-02 Oct 2025
-₹334.30
+05 Oct 2025
+₹335.60
 23 Oct 2025
 ₹343.90
-11 Nov 2025
-₹351.22
+12 Nov 2025
+₹350.88
 30 Nov 2025
 ₹350.99
-16 Dec 2025
-₹344.91
+17 Dec 2025
+₹345.46
 05 Jan 2026
 ₹359.01
 26 Jan 2026
@@ -891,11 +891,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 26 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 27 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Mid Cap Direct Plan Growth is ₹8,453.30Cr as of 26 Dec 2026.
+of ICICI Prudential Mid Cap Direct Plan Growth is ₹8,453.30Cr as of 27 Dec 2026.
 How to Redeem ICICI Prudential Mid Cap Direct Plan Growth?
 If you want to sell your ICICI Prudential Mid Cap Direct Plan Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

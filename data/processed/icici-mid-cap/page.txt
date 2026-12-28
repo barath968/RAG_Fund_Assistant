@@ -130,124 +130,124 @@ Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-26 Dec 2023
-₹244.10
+27 Dec 2023
+₹246.24
 14 Jan 2024
 ₹256.47
-01 Feb 2024
-₹263.61
+04 Feb 2024
+₹263.86
 20 Feb 2024
 ₹265.79
-10 Mar 2024
-₹265.75
+11 Mar 2024
+₹263.01
 30 Mar 2024
 ₹266.47
-17 Apr 2024
-₹272.28
+18 Apr 2024
+₹271.90
 07 May 2024
 ₹280.26
-26 May 2024
-₹300.17
+27 May 2024
+₹298.04
 12 Jun 2024
 ₹314.50
-01 Jul 2024
-₹320.91
+02 Jul 2024
+₹322.78
 21 Jul 2024
 ₹316.72
-06 Aug 2024
-₹315.83
+07 Aug 2024
+₹314.21
 26 Aug 2024
 ₹323.88
-11 Sep 2024
-₹329.37
+12 Sep 2024
+₹331.62
 30 Sep 2024
 ₹337.92
-17 Oct 2024
-₹328.80
+20 Oct 2024
+₹323.80
 06 Nov 2024
 ₹320.80
-26 Nov 2024
-₹316.52
+27 Nov 2024
+₹315.85
 15 Dec 2024
 ₹332.17
-01 Jan 2025
-₹320.64
+02 Jan 2025
+₹320.00
 20 Jan 2025
 ₹298.49
-05 Feb 2025
-₹297.98
+06 Feb 2025
+₹298.28
 24 Feb 2025
 ₹279.24
-16 Mar 2025
-₹274.22
+17 Mar 2025
+₹279.88
 02 Apr 2025
 ₹288.62
-23 Apr 2025
-₹298.84
+24 Apr 2025
+₹292.80
 13 May 2025
 ₹310.66
-29 May 2025
-₹321.23
+01 Jun 2025
+₹323.17
 17 Jun 2025
 ₹330.84
-03 Jul 2025
-₹341.21
+06 Jul 2025
+₹339.75
 22 Jul 2025
 ₹342.26
-07 Aug 2025
-₹325.71
+10 Aug 2025
+₹327.52
 28 Aug 2025
 ₹324.01
-15 Sep 2025
-₹339.74
+16 Sep 2025
+₹341.34
 05 Oct 2025
 ₹335.60
-23 Oct 2025
-₹343.90
+26 Oct 2025
+₹347.34
 12 Nov 2025
 ₹350.88
-30 Nov 2025
-₹350.99
+01 Dec 2025
+₹349.48
 17 Dec 2025
 ₹345.46
-05 Jan 2026
-₹359.01
+06 Jan 2026
+₹359.69
 26 Jan 2026
 ₹338.63
-11 Feb 2026
-₹367.15
+12 Feb 2026
+₹358.89
 03 Mar 2026
 ₹347.85
-19 Mar 2026
-₹336.37
+22 Mar 2026
+₹323.62
 09 Apr 2026
 ₹357.09
-28 Apr 2026
-₹375.01
+29 Apr 2026
+₹371.42
 18 May 2026
 ₹377.36
-04 Jun 2026
-₹374.63
+07 Jun 2026
+₹366.14
 23 Jun 2026
 ₹385.77
-12 Jul 2026
-₹380.84
+13 Jul 2026
+₹379.92
 29 Jul 2026
 ₹378.77
-16 Aug 2026
-₹392.86
+17 Aug 2026
+₹392.75
 02 Sep 2026
 ₹393.51
-21 Sep 2026
-₹384.97
+22 Sep 2026
+₹388.89
 11 Oct 2026
 ₹365.37
-28 Oct 2026
-₹355.42
+29 Oct 2026
+₹351.92
 17 Nov 2026
 ₹371.83
-06 Dec 2026
-₹381.69
+07 Dec 2026
+₹386.87
 23 Dec 2026
 ₹373.70
 View chart data as table
@@ -891,11 +891,11 @@ The term
 Expense Ratio
 used for ICICI Prudential Mid Cap Direct Plan Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 27 Dec 2026...
+The Expense Ratio of ICICI Prudential Mid Cap Direct Plan Growth is 1.06% as of 28 Dec 2026...
 What is the AUM of ICICI Prudential Mid Cap Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of ICICI Prudential Mid Cap Direct Plan Growth is ₹8,453.30Cr as of 27 Dec 2026.
+of ICICI Prudential Mid Cap Direct Plan Growth is ₹8,453.30Cr as of 28 Dec 2026.
 How to Redeem ICICI Prudential Mid Cap Direct Plan Growth?
 If you want to sell your ICICI Prudential Mid Cap Direct Plan Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

@@ -119,124 +119,124 @@ Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-26 Dec 2023
-₹1,043.74
+27 Dec 2023
+₹1,051.72
 14 Jan 2024
 ₹1,075.84
-01 Feb 2024
-₹1,071.86
+04 Feb 2024
+₹1,072.53
 20 Feb 2024
 ₹1,080.90
-10 Mar 2024
-₹1,108.62
+11 Mar 2024
+₹1,105.48
 30 Mar 2024
 ₹1,101.85
-17 Apr 2024
-₹1,090.46
+18 Apr 2024
+₹1,094.59
 07 May 2024
 ₹1,109.11
-26 May 2024
-₹1,146.47
+27 May 2024
+₹1,142.08
 12 Jun 2024
 ₹1,163.57
-01 Jul 2024
-₹1,191.88
+02 Jul 2024
+₹1,201.30
 21 Jul 2024
 ₹1,215.71
-06 Aug 2024
-₹1,218.77
+07 Aug 2024
+₹1,211.91
 26 Aug 2024
 ₹1,254.39
-11 Sep 2024
-₹1,269.51
+12 Sep 2024
+₹1,266.23
 30 Sep 2024
 ₹1,288.43
-17 Oct 2024
-₹1,247.31
+20 Oct 2024
+₹1,241.02
 06 Nov 2024
 ₹1,204.96
-26 Nov 2024
-₹1,206.56
+27 Nov 2024
+₹1,191.50
 15 Dec 2024
 ₹1,224.70
-01 Jan 2025
-₹1,202.08
+02 Jan 2025
+₹1,195.40
 20 Jan 2025
 ₹1,143.17
-05 Feb 2025
-₹1,167.09
+06 Feb 2025
+₹1,167.58
 24 Feb 2025
 ₹1,119.04
-16 Mar 2025
-₹1,110.96
+17 Mar 2025
+₹1,129.40
 02 Apr 2025
 ₹1,151.84
-23 Apr 2025
-₹1,198.83
+24 Apr 2025
+₹1,187.03
 13 May 2025
 ₹1,206.14
-29 May 2025
-₹1,210.25
+01 Jun 2025
+₹1,208.59
 17 Jun 2025
 ₹1,210.86
-03 Jul 2025
-₹1,243.13
+06 Jul 2025
+₹1,243.37
 22 Jul 2025
 ₹1,244.20
-07 Aug 2025
-₹1,200.39
+10 Aug 2025
+₹1,211.12
 28 Aug 2025
 ₹1,204.70
-15 Sep 2025
-₹1,244.48
+16 Sep 2025
+₹1,247.95
 05 Oct 2025
 ₹1,235.92
-23 Oct 2025
-₹1,259.81
+26 Oct 2025
+₹1,267.40
 12 Nov 2025
 ₹1,268.94
-30 Nov 2025
-₹1,280.14
+01 Dec 2025
+₹1,273.73
 17 Dec 2025
 ₹1,263.33
-05 Jan 2026
-₹1,292.03
+06 Jan 2026
+₹1,296.12
 26 Jan 2026
 ₹1,238.23
-11 Feb 2026
-₹1,282.66
+12 Feb 2026
+₹1,266.99
 03 Mar 2026
 ₹1,222.79
-19 Mar 2026
-₹1,148.33
+22 Mar 2026
+₹1,116.22
 09 Apr 2026
 ₹1,193.34
-28 Apr 2026
-₹1,194.29
+29 Apr 2026
+₹1,186.28
 18 May 2026
 ₹1,171.98
-04 Jun 2026
-₹1,164.81
+07 Jun 2026
+₹1,153.83
 23 Jun 2026
 ₹1,213.71
-12 Jul 2026
-₹1,237.04
+13 Jul 2026
+₹1,228.90
 29 Jul 2026
 ₹1,240.96
-16 Aug 2026
-₹1,245.40
+17 Aug 2026
+₹1,239.61
 02 Sep 2026
 ₹1,231.39
-21 Sep 2026
-₹1,203.46
+22 Sep 2026
+₹1,207.50
 11 Oct 2026
 ₹1,147.42
-28 Oct 2026
-₹1,161.81
+29 Oct 2026
+₹1,164.95
 17 Nov 2026
 ₹1,267.49
-06 Dec 2026
-₹1,289.73
+07 Dec 2026
+₹1,293.01
 23 Dec 2026
 ₹1,272.42
 View chart data as table
@@ -750,11 +750,11 @@ The term
 Expense Ratio
 used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 27 Dec 2026...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 28 Dec 2026...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 27 Dec 2026.
+of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 28 Dec 2026.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your

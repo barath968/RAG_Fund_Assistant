@@ -124,132 +124,132 @@ Very High Risk
 9
 %
 3Y annualised
--1.04%
++0.31%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-27 Dec 2023
-₹160.65
-14 Jan 2024
-₹165.74
-04 Feb 2024
-₹169.77
-20 Feb 2024
-₹171.22
-11 Mar 2024
-₹170.69
-30 Mar 2024
-₹171.26
-18 Apr 2024
-₹173.27
-07 May 2024
-₹176.77
-27 May 2024
-₹186.16
-12 Jun 2024
-₹193.59
-02 Jul 2024
-₹199.75
-21 Jul 2024
-₹201.39
-07 Aug 2024
-₹201.04
-26 Aug 2024
-₹206.86
-12 Sep 2024
-₹212.06
-30 Sep 2024
-₹213.94
-20 Oct 2024
-₹206.51
-06 Nov 2024
-₹206.34
-27 Nov 2024
-₹204.24
-15 Dec 2024
-₹214.13
-02 Jan 2025
-₹210.94
-20 Jan 2025
-₹196.36
-06 Feb 2025
-₹196.64
-24 Feb 2025
-₹183.10
-17 Mar 2025
-₹183.55
-02 Apr 2025
-₹189.68
-24 Apr 2025
-₹194.24
-13 May 2025
-₹202.60
-01 Jun 2025
-₹208.15
-17 Jun 2025
-₹210.02
-06 Jul 2025
-₹217.42
-22 Jul 2025
-₹217.84
-10 Aug 2025
-₹209.81
-28 Aug 2025
-₹209.34
-16 Sep 2025
-₹217.23
-05 Oct 2025
-₹215.39
-26 Oct 2025
-₹221.62
-12 Nov 2025
+28 Dec 2023
+₹161.48
+15 Jan 2024
+₹164.83
+05 Feb 2024
+₹171.80
+21 Feb 2024
+₹172.37
+12 Mar 2024
+₹164.19
+31 Mar 2024
+₹173.67
+21 Apr 2024
+₹174.09
+08 May 2024
+₹174.30
+28 May 2024
+₹185.41
+13 Jun 2024
+₹196.16
+03 Jul 2024
+₹200.70
+22 Jul 2024
+₹200.82
+08 Aug 2024
+₹201.97
+27 Aug 2024
+₹206.56
+15 Sep 2024
+₹211.88
+02 Oct 2024
+₹209.76
+21 Oct 2024
+₹201.88
+07 Nov 2024
+₹204.99
+28 Nov 2024
+₹205.51
+16 Dec 2024
+₹212.24
+05 Jan 2025
+₹206.22
+21 Jan 2025
+₹194.89
+09 Feb 2025
+₹193.17
+26 Feb 2025
+₹182.39
+18 Mar 2025
+₹186.67
+03 Apr 2025
+₹184.71
+27 Apr 2025
+₹196.00
+14 May 2025
+₹203.71
+02 Jun 2025
+₹207.53
+18 Jun 2025
+₹207.64
+07 Jul 2025
+₹217.45
+23 Jul 2025
+₹216.85
+11 Aug 2025
+₹209.87
+31 Aug 2025
+₹211.77
+17 Sep 2025
+₹218.33
+06 Oct 2025
+₹215.97
+27 Oct 2025
+₹221.83
+13 Nov 2025
 ₹224.35
-01 Dec 2025
-₹225.89
-17 Dec 2025
-₹222.13
-06 Jan 2026
-₹226.96
-26 Jan 2026
-₹217.85
-12 Feb 2026
-₹223.49
-03 Mar 2026
-₹214.60
-22 Mar 2026
-₹198.62
-09 Apr 2026
-₹215.55
-29 Apr 2026
-₹217.72
-18 May 2026
-₹219.80
-07 Jun 2026
-₹218.00
-23 Jun 2026
-₹227.90
-13 Jul 2026
-₹230.01
-29 Jul 2026
-₹232.75
-17 Aug 2026
-₹235.87
-02 Sep 2026
-₹235.49
-22 Sep 2026
-₹231.07
-11 Oct 2026
-₹219.30
-29 Oct 2026
-₹215.99
-17 Nov 2026
-₹228.63
-07 Dec 2026
-₹234.40
-23 Dec 2026
-₹230.81
+02 Dec 2025
+₹224.19
+18 Dec 2025
+₹224.13
+07 Jan 2026
+₹223.69
+27 Jan 2026
+₹219.87
+15 Feb 2026
+₹224.57
+04 Mar 2026
+₹217.05
+23 Mar 2026
+₹202.87
+12 Apr 2026
+₹213.69
+03 May 2026
+₹218.53
+19 May 2026
+₹220.39
+08 Jun 2026
+₹220.41
+24 Jun 2026
+₹226.92
+14 Jul 2026
+₹230.53
+30 Jul 2026
+₹233.49
+18 Aug 2026
+₹235.53
+03 Sep 2026
+₹234.58
+23 Sep 2026
+₹226.84
+12 Oct 2026
+₹221.29
+01 Nov 2026
+₹218.23
+18 Nov 2026
+₹230.39
+08 Dec 2026
+₹234.93
+27 Dec 2026
+₹231.53
 View chart data as table
 1M
 6M
@@ -257,8 +257,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 24 Dec '26
-₹230.81
+NAV: 28 Dec '26
+₹231.53
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -673,18 +673,18 @@ Name
 Fund Size(Cr)
 Select Invesco India Mid Cap Fund Direct Growth to compare
 Invesco India Mid Cap Fund Direct Growth
-+16.93%
-+22.88%
++17.95%
++22.76%
 18,790.41
 Select HSBC Midcap Fund Direct Growth to compare
 HSBC Midcap Fund Direct Growth
-+18.70%
-+19.60%
++19.34%
++19.12%
 18,512.78
 Select WhiteOak Capital Mid Cap Fund Direct Growth to compare
 WhiteOak Capital Mid Cap Fund Direct Growth
-+11.11%
-+17.72%
++12.02%
++17.53%
 8,759.60
 Select Edelweiss Mid Cap Direct Plan Growth to compare
 Edelweiss Mid Cap Direct Plan Growth
@@ -693,8 +693,8 @@ Edelweiss Mid Cap Direct Plan Growth
 20,753.35
 Select Nippon India Growth Mid Cap Fund Direct Growth to compare
 Nippon India Growth Mid Cap Fund Direct Growth
-+5.21%
-+12.92%
++5.79%
++12.44%
 53,832.19
 Compare
 Fund management
@@ -810,7 +810,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Mid Cap Fund Direct Growth
 HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,0
-HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 24 Dec 2026 is ₹230.81.
+HDFC Mid Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Mid Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 28 Dec 2026 is ₹231.53.
 The HDFC Mid Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
 ...Read more
 Investment Objective
@@ -866,11 +866,11 @@ The term
 Expense Ratio
 used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 28 Dec 2026...
+The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 29 Dec 2026...
 What is the AUM of HDFC Mid Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 28 Dec 2026.
+of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 29 Dec 2026.
 How to Redeem HDFC Mid Cap Fund Direct Growth?
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -883,7 +883,7 @@ Lumpsum
 investment of HDFC Mid Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Mid Cap Fund Direct Growth?
-The NAV of HDFC Mid Cap Fund Direct Growth is ₹230.81 as of 24 Dec 2026.
+The NAV of HDFC Mid Cap Fund Direct Growth is ₹231.53 as of 28 Dec 2026.
 What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?
 The
 PE ratio
@@ -937,7 +937,7 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.3.4
+Version: 8.3.6
 Share Market
 Indices
 F&O

@@ -77,18 +77,7 @@ Equity
 Multi Cap
 Very High Risk
 +
-1
-0
-1
-2
-3
-4
-5
-6
-7
-8
 9
-0
 0
 1
 2
@@ -100,7 +89,7 @@ Very High Risk
 8
 9
 .
-1
+9
 0
 1
 2
@@ -111,7 +100,7 @@ Very High Risk
 7
 8
 9
-9
+5
 0
 1
 2
@@ -124,132 +113,132 @@ Very High Risk
 9
 %
 3Y annualised
-+0.09%
+-0.40%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-28 Dec 2023
-₹696.06
-15 Jan 2024
-₹710.96
-05 Feb 2024
-₹730.96
-21 Feb 2024
-₹746.36
-12 Mar 2024
-₹718.67
-31 Mar 2024
-₹752.11
-21 Apr 2024
-₹759.96
-08 May 2024
-₹755.11
-28 May 2024
-₹784.16
-13 Jun 2024
-₹819.59
-03 Jul 2024
-₹845.03
-22 Jul 2024
-₹853.60
-08 Aug 2024
-₹866.31
-27 Aug 2024
-₹893.61
-15 Sep 2024
-₹911.91
-02 Oct 2024
-₹901.79
-21 Oct 2024
-₹870.39
-07 Nov 2024
-₹868.87
-28 Nov 2024
-₹866.12
-16 Dec 2024
-₹874.07
-05 Jan 2025
-₹842.95
-21 Jan 2025
-₹819.67
-09 Feb 2025
-₹821.78
-26 Feb 2025
-₹778.92
-18 Mar 2025
-₹799.26
-03 Apr 2025
-₹802.22
-27 Apr 2025
-₹845.37
-14 May 2025
-₹867.54
-02 Jun 2025
-₹872.26
-18 Jun 2025
-₹870.70
-07 Jul 2025
+31 Dec 2023
+₹699.72
+16 Jan 2024
+₹702.56
+06 Feb 2024
+₹733.56
+22 Feb 2024
+₹746.82
+13 Mar 2024
+₹728.97
+01 Apr 2024
+₹756.68
+22 Apr 2024
+₹762.33
+09 May 2024
+₹759.32
+29 May 2024
+₹776.31
+17 Jun 2024
+₹822.44
+04 Jul 2024
+₹849.15
+23 Jul 2024
+₹859.67
+11 Aug 2024
+₹867.74
+28 Aug 2024
+₹893.25
+16 Sep 2024
+₹910.91
+03 Oct 2024
+₹894.70
+22 Oct 2024
+₹871.18
+10 Nov 2024
+₹864.82
+01 Dec 2024
+₹870.86
+17 Dec 2024
+₹868.27
+06 Jan 2025
+₹849.34
+22 Jan 2025
+₹824.57
+10 Feb 2025
+₹807.53
+27 Feb 2025
+₹764.93
+19 Mar 2025
+₹806.44
+06 Apr 2025
+₹779.34
+28 Apr 2025
+₹845.93
+15 May 2025
+₹871.43
+03 Jun 2025
+₹874.61
+19 Jun 2025
+₹876.71
+08 Jul 2025
+₹897.90
+24 Jul 2025
+₹886.37
+12 Aug 2025
+₹874.71
+01 Sep 2025
+₹874.81
+18 Sep 2025
+₹899.49
+07 Oct 2025
+₹881.13
+28 Oct 2025
+₹909.99
+16 Nov 2025
+₹909.62
+03 Dec 2025
+₹888.55
+21 Dec 2025
 ₹898.06
-23 Jul 2025
-₹893.83
-11 Aug 2025
-₹871.41
-31 Aug 2025
-₹873.29
-17 Sep 2025
-₹901.23
-06 Oct 2025
-₹886.07
-27 Oct 2025
-₹904.72
-13 Nov 2025
-₹904.78
-02 Dec 2025
-₹888.13
-18 Dec 2025
-₹890.06
-07 Jan 2026
-₹895.44
-27 Jan 2026
-₹874.87
-15 Feb 2026
-₹902.30
-04 Mar 2026
-₹877.83
-23 Mar 2026
-₹817.36
-12 Apr 2026
-₹880.44
-03 May 2026
-₹925.02
-19 May 2026
-₹930.25
-08 Jun 2026
-₹922.20
-24 Jun 2026
-₹955.15
-14 Jul 2026
-₹957.35
-30 Jul 2026
-₹965.32
-18 Aug 2026
-₹975.12
-03 Sep 2026
-₹974.60
-23 Sep 2026
-₹946.04
-12 Oct 2026
-₹915.01
-01 Nov 2026
-₹892.40
-18 Nov 2026
-₹931.48
-08 Dec 2026
-₹954.15
-27 Dec 2026
-₹929.28
+08 Jan 2026
+₹885.52
+28 Jan 2026
+₹879.50
+16 Feb 2026
+₹903.71
+05 Mar 2026
+₹872.98
+24 Mar 2026
+₹836.81
+14 Apr 2026
+₹900.48
+04 May 2026
+₹926.93
+20 May 2026
+₹934.62
+09 Jun 2026
+₹912.54
+28 Jun 2026
+₹951.12
+15 Jul 2026
+₹958.04
+02 Aug 2026
+₹978.15
+19 Aug 2026
+₹980.24
+06 Sep 2026
+₹970.02
+24 Sep 2026
+₹948.12
+13 Oct 2026
+₹915.05
+02 Nov 2026
+₹900.47
+19 Nov 2026
+₹932.93
+09 Dec 2026
+₹946.17
+28 Dec 2026
+₹925.55
 View chart data as table
 1M
 6M
@@ -257,8 +246,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 28 Dec '26
-₹929.28
+NAV: 29 Dec '26
+₹925.55
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -279,20 +268,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,217
-+1.42%
+₹1,213
++1.08%
 3 years
 ₹3,600
-₹3,891
-+8.08%
+₹3,876
++7.67%
 5 years
 ₹6,000
-₹8,163
-+36.05%
+₹8,129
++35.48%
 10 years
 ₹12,000
-₹26,386
-+119.88%
+₹26,274
++118.95%
 Holdings (174)
 Name
 Sector
@@ -1016,10 +1005,10 @@ Name
 10Y
 All
 Fund returns
-+10.2%
-+14.2%
-+15.3%
-+15.5%
++9.9%
++14.1%
++15.2%
++15.4%
 Category average (Equity Multi Cap)
 +12.4%
 +15.2%
@@ -1027,7 +1016,7 @@ Category average (Equity Multi Cap)
 +19.0%
 Rank (Equity Multi Cap)
 16
-6
+5
 --
 --
 Understand terms
@@ -1063,13 +1052,13 @@ Name
 Fund Size(Cr)
 Select Axis Multicap Fund Direct Growth to compare
 Axis Multicap Fund Direct Growth
-+17.83%
-+17.40%
++18.46%
++17.22%
 14,021.18
 Select WhiteOak Capital Multi Cap Fund Direct Growth to compare
 WhiteOak Capital Multi Cap Fund Direct Growth
-+9.37%
-+15.40%
++9.81%
++15.17%
 4,930.88
 Select Kotak Multi Cap Fund Direct Growth to compare
 Kotak Multi Cap Fund Direct Growth
@@ -1078,13 +1067,13 @@ Kotak Multi Cap Fund Direct Growth
 33,544.12
 Select Nippon India Multi Cap Fund Direct Growth to compare
 Nippon India Multi Cap Fund Direct Growth
-+1.25%
-+10.54%
++1.55%
++10.34%
 58,200.05
 Select ICICI Prudential Multi Cap Fund Direct Growth to compare
 ICICI Prudential Multi Cap Fund Direct Growth
-+3.65%
-+10.19%
++3.59%
++9.95%
 19,469.49
 Compare
 Fund management
@@ -1164,11 +1153,13 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 28 Dec 2026 is ₹929.28.
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 29 Dec 2026 is ₹925.55.
 The ICICI Prudential Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
 The scheme seeks to generate capital appreciation through investments in equity & equity related instrument across large cap, mid cap and small cap stocks of various industries.
 Fund benchmark
 Nifty 500 Multicap 50:25:25 Total Return Index
-Scheme Information Doc
+Scheme Information Document(SID)
+Fund house
+IC

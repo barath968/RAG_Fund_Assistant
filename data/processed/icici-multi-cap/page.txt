@@ -89,7 +89,7 @@ Very High Risk
 8
 9
 .
-3
+8
 0
 1
 2
@@ -100,7 +100,7 @@ Very High Risk
 7
 8
 9
-8
+3
 0
 1
 2
@@ -113,7 +113,7 @@ Very High Risk
 9
 %
 3Y annualised
--1.53%
++1.26%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
@@ -159,86 +159,86 @@ NAV
 ₹870.86
 18 Dec 2024
 ₹862.11
-06 Jan 2025
-₹849.34
+07 Jan 2025
+₹845.74
 23 Jan 2025
 ₹815.26
-10 Feb 2025
-₹807.53
+11 Feb 2025
+₹806.08
 02 Mar 2025
 ₹764.99
-19 Mar 2025
-₹806.44
+20 Mar 2025
+₹816.10
 07 Apr 2025
 ₹791.99
-28 Apr 2025
-₹845.93
+29 Apr 2025
+₹843.69
 18 May 2025
 ₹871.66
-03 Jun 2025
-₹874.61
+04 Jun 2025
+₹877.11
 22 Jun 2025
 ₹876.22
-08 Jul 2025
-₹897.90
+09 Jul 2025
+₹895.83
 27 Jul 2025
 ₹882.46
-12 Aug 2025
-₹874.71
+13 Aug 2025
+₹873.32
 02 Sep 2025
 ₹879.53
-18 Sep 2025
-₹899.49
+21 Sep 2025
+₹895.36
 08 Oct 2025
 ₹885.89
-28 Oct 2025
-₹909.99
+29 Oct 2025
+₹906.73
 17 Nov 2025
 ₹904.61
-03 Dec 2025
-₹888.55
+04 Dec 2025
+₹888.67
 22 Dec 2025
 ₹899.54
-08 Jan 2026
-₹885.52
-29 Jan 2026
-₹876.82
-16 Feb 2026
-₹903.71
-08 Mar 2026
-₹853.98
-24 Mar 2026
-₹836.81
-15 Apr 2026
-₹905.82
-04 May 2026
-₹926.93
-21 May 2026
-₹934.98
-09 Jun 2026
-₹912.54
-29 Jun 2026
-₹952.70
-15 Jul 2026
-₹958.04
-03 Aug 2026
-₹978.95
-19 Aug 2026
-₹980.24
-07 Sep 2026
-₹971.20
-24 Sep 2026
-₹948.12
-14 Oct 2026
-₹909.87
-02 Nov 2026
-₹900.47
-22 Nov 2026
-₹922.41
-09 Dec 2026
-₹946.17
-29 Dec 2026
-₹911.39
+11 Jan 2026
+₹885.05
+01 Feb 2026
+₹866.86
+17 Feb 2026
+₹909.40
+09 Mar 2026
+₹869.27
+26 Mar 2026
+₹821.28
+16 Apr 2026
+₹916.59
+05 May 2026
+₹941.40
+24 May 2026
+₹944.85
+10 Jun 2026
+₹906.77
+30 Jun 2026
+₹954.10
+16 Jul 2026
+₹953.53
+04 Aug 2026
+₹985.14
+20 Aug 2026
+₹982.19
+08 Sep 2026
+₹967.15
+27 Sep 2026
+₹931.41
+15 Oct 2026
+₹909.74
+03 Nov 2026
+₹917.19
+24 Nov 2026
+₹921.83
+10 Dec 2026
+₹946.24
+30 Dec 2026
+₹922.89
 View chart data as table
 1M
 6M
@@ -246,8 +246,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 30 Dec '26
-₹911.39
+NAV: 31 Dec '26
+₹922.89
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -268,20 +268,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,197
--0.25%
+₹1,210
++0.83%
 3 years
 ₹3,600
-₹3,819
-+6.08%
+₹3,864
++7.33%
 5 years
 ₹6,000
-₹8,005
-+33.42%
+₹8,102
++35.03%
 10 years
 ₹12,000
-₹25,860
-+115.50%
+₹26,177
++118.14%
 Holdings (174)
 Name
 Sector
@@ -1005,18 +1005,18 @@ Name
 10Y
 All
 Fund returns
-+9.4%
-+13.7%
-+14.9%
-+15.3%
++9.8%
++13.8%
++15.1%
++15.4%
 Category average (Equity Multi Cap)
 +12.4%
 +15.2%
 --
 +19.0%
 Rank (Equity Multi Cap)
-16
-7
+17
+6
 --
 --
 Understand terms
@@ -1052,28 +1052,28 @@ Name
 Fund Size(Cr)
 Select Axis Multicap Fund Direct Growth to compare
 Axis Multicap Fund Direct Growth
-+18.07%
-+17.00%
++17.38%
++17.12%
 14,021.18
 Select WhiteOak Capital Multi Cap Fund Direct Growth to compare
 WhiteOak Capital Multi Cap Fund Direct Growth
-+9.08%
-+14.83%
++8.97%
++15.12%
 4,930.88
 Select Kotak Multi Cap Fund Direct Growth to compare
 Kotak Multi Cap Fund Direct Growth
-+1.98%
-+11.94%
++1.66%
++12.10%
 33,544.12
 Select Nippon India Multi Cap Fund Direct Growth to compare
 Nippon India Multi Cap Fund Direct Growth
-+0.89%
-+9.98%
++0.76%
++10.23%
 58,200.05
 Select ICICI Prudential Multi Cap Fund Direct Growth to compare
 ICICI Prudential Multi Cap Fund Direct Growth
-+2.10%
-+9.38%
++2.24%
++9.83%
 19,469.49
 Compare
 Fund management
@@ -1153,11 +1153,11 @@ ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Commodities Fund Direct Growth
 About ICICI Prudential Multi Cap Fund Direct Growth
 ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently ha
-ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 30 Dec 2026 is ₹911.39.
+ICICI Prudential Multi Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 11 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Multi Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 31 Dec 2026 is ₹922.89.
 The ICICI Prudential Multi Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1%, if redeemed within 1 month.
 ...Read more
 Investment Objective
 The scheme seeks to generate capital appreciation through investments in equity & equity related instrument across large cap, mid cap and small cap stocks of various industries.
 Fund benchmark
 Nifty 500 Multicap 50:25:25 Total Return Index
-Scheme Informatio
+Scheme Informati

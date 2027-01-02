@@ -89,7 +89,7 @@ Very High Risk
 8
 9
 .
-3
+6
 0
 1
 2
@@ -113,132 +113,132 @@ Very High Risk
 9
 %
 3Y annualised
-+0.89%
+-0.15%
 1D
 Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-31 Dec 2023
-₹1,050.31
-17 Jan 2024
-₹1,049.79
-06 Feb 2024
-₹1,079.83
-25 Feb 2024
-₹1,086.11
-13 Mar 2024
-₹1,091.46
-02 Apr 2024
-₹1,110.50
-22 Apr 2024
-₹1,106.26
-12 May 2024
-₹1,097.70
-29 May 2024
-₹1,125.27
-18 Jun 2024
-₹1,167.46
-04 Jul 2024
-₹1,207.81
-24 Jul 2024
-₹1,214.47
-11 Aug 2024
-₹1,221.74
-29 Aug 2024
-₹1,264.33
-16 Sep 2024
-₹1,275.28
-06 Oct 2024
-₹1,237.65
-22 Oct 2024
-₹1,220.07
-11 Nov 2024
-₹1,187.90
-01 Dec 2024
-₹1,207.46
-18 Dec 2024
-₹1,190.55
-07 Jan 2025
-₹1,176.72
-23 Jan 2025
-₹1,145.10
-11 Feb 2025
-₹1,140.84
-02 Mar 2025
-₹1,097.27
-20 Mar 2025
-₹1,159.80
-07 Apr 2025
-₹1,116.59
-29 Apr 2025
-₹1,198.24
-18 May 2025
-₹1,221.05
-04 Jun 2025
-₹1,210.32
-22 Jun 2025
-₹1,217.50
-09 Jul 2025
-₹1,239.23
-27 Jul 2025
-₹1,220.64
-13 Aug 2025
-₹1,214.91
-02 Sep 2025
-₹1,221.50
-21 Sep 2025
-₹1,246.42
-08 Oct 2025
-₹1,237.53
-29 Oct 2025
-₹1,266.27
-17 Nov 2025
-₹1,270.26
-04 Dec 2025
-₹1,277.34
-22 Dec 2025
-₹1,279.98
-11 Jan 2026
-₹1,272.32
-01 Feb 2026
-₹1,234.97
-17 Feb 2026
-₹1,282.15
-09 Mar 2026
-₹1,211.34
-26 Mar 2026
-₹1,134.54
-16 Apr 2026
-₹1,207.38
-05 May 2026
-₹1,206.94
-24 May 2026
-₹1,194.84
-10 Jun 2026
-₹1,159.48
-30 Jun 2026
-₹1,220.30
-16 Jul 2026
-₹1,239.11
-04 Aug 2026
-₹1,259.65
-20 Aug 2026
-₹1,245.13
-08 Sep 2026
-₹1,209.16
-27 Sep 2026
-₹1,170.11
-15 Oct 2026
-₹1,172.67
-03 Nov 2026
-₹1,207.09
-24 Nov 2026
-₹1,299.21
-10 Dec 2026
-₹1,300.15
-30 Dec 2026
-₹1,275.26
+01 Jan 2024
+₹1,047.90
+18 Jan 2024
+₹1,060.05
+07 Feb 2024
+₹1,071.67
+26 Feb 2024
+₹1,090.74
+14 Mar 2024
+₹1,083.15
+03 Apr 2024
+₹1,112.79
+23 Apr 2024
+₹1,109.29
+13 May 2024
+₹1,102.82
+30 May 2024
+₹1,128.45
+19 Jun 2024
+₹1,169.58
+07 Jul 2024
+₹1,208.81
+25 Jul 2024
+₹1,235.17
+12 Aug 2024
+₹1,212.14
+01 Sep 2024
+₹1,263.01
+17 Sep 2024
+₹1,272.89
+07 Oct 2024
+₹1,249.56
+23 Oct 2024
+₹1,217.95
+12 Nov 2024
+₹1,172.94
+02 Dec 2024
+₹1,215.62
+19 Dec 2024
+₹1,173.19
+08 Jan 2025
+₹1,170.39
+26 Jan 2025
+₹1,131.09
+12 Feb 2025
+₹1,141.26
+03 Mar 2025
+₹1,095.15
+23 Mar 2025
+₹1,173.81
+08 Apr 2025
+₹1,108.97
+01 May 2025
+₹1,196.67
+19 May 2025
+₹1,209.58
+05 Jun 2025
+₹1,221.77
+23 Jun 2025
+₹1,223.83
+10 Jul 2025
+₹1,231.99
+28 Jul 2025
+₹1,227.79
+17 Aug 2025
+₹1,227.63
+03 Sep 2025
+₹1,220.37
+22 Sep 2025
+₹1,245.98
+09 Oct 2025
+₹1,241.75
+30 Oct 2025
+₹1,256.68
+18 Nov 2025
+₹1,272.46
+07 Dec 2025
+₹1,264.81
+23 Dec 2025
+₹1,276.95
+12 Jan 2026
+₹1,271.50
+02 Feb 2026
+₹1,268.66
+18 Feb 2026
+₹1,262.62
+10 Mar 2026
+₹1,189.55
+29 Mar 2026
+₹1,107.31
+19 Apr 2026
+₹1,207.10
+06 May 2026
+₹1,208.78
+25 May 2026
+₹1,188.50
+11 Jun 2026
+₹1,186.88
+01 Jul 2026
+₹1,228.50
+19 Jul 2026
+₹1,236.57
+05 Aug 2026
+₹1,260.09
+23 Aug 2026
+₹1,243.69
+09 Sep 2026
+₹1,210.98
+28 Sep 2026
+₹1,165.78
+18 Oct 2026
+₹1,158.61
+04 Nov 2026
+₹1,233.61
+25 Nov 2026
+₹1,296.58
+13 Dec 2026
+₹1,302.04
+31 Dec 2026
+₹1,273.32
 View chart data as table
 1M
 6M
@@ -246,8 +246,8 @@ View chart data as table
 3Y
 5Y
 All
-NAV: 31 Dec '26
-₹1,275.26
+NAV: 01 Jan '27
+₹1,273.32
 Min. for SIP
 ₹100
 Fund size (AUM)
@@ -268,20 +268,20 @@ Historic returns
 Returns
 1 year
 ₹1,200
-₹1,243
-+3.58%
+₹1,252
++4.33%
 3 years
 ₹3,600
-₹3,806
-+5.72%
+₹3,838
++6.61%
 5 years
 ₹6,000
-₹7,568
-+26.13%
+₹7,632
++27.20%
 10 years
 ₹12,000
-₹22,928
-+91.07%
+₹23,122
++92.68%
 Holdings (50)
 Name
 Sector
@@ -509,10 +509,10 @@ Name
 10Y
 All
 Fund returns
-+6.4%
-+11.9%
-+13.4%
-+13.0%
++6.7%
++12.1%
++13.5%
++13.1%
 Category average (Equity Large Cap)
 +8.9%
 +11.0%
@@ -554,28 +554,28 @@ Name
 Fund Size(Cr)
 Select Invesco India Large Cap Fund Direct Growth to compare
 Invesco India Large Cap Fund Direct Growth
-+9.39%
-+12.43%
++9.04%
++12.38%
 2,355.46
 Select Bandhan Large Cap Fund Direct Growth to compare
 Bandhan Large Cap Fund Direct Growth
-+5.28%
-+11.41%
++4.98%
++11.38%
 2,473.86
 Select Nippon India Large Cap Fund Direct Growth to compare
 Nippon India Large Cap Fund Direct Growth
-+0.78%
-+9.77%
++0.53%
++9.64%
 59,236.23
-Select DSP Large Cap Fund Direct Growth to compare
-DSP Large Cap Fund Direct Growth
--1.27%
-+9.45%
-7,740.28
+Select Edelweiss Large Cap Fund Direct Growth to compare
+Edelweiss Large Cap Fund Direct Growth
++2.07%
++9.04%
+1,561.32
 Select HDFC Large Cap Fund Direct Growth to compare
 HDFC Large Cap Fund Direct Growth
--1.24%
-+6.39%
+-0.37%
++6.69%
 41,863.23
 Compare
 Fund management
@@ -687,7 +687,7 @@ HDFC Children's Fund Direct Plan
 HDFC Innovation Fund Direct Growth
 About HDFC Large Cap Fund Direct Growth
 HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,
-HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 31 Dec 2026 is ₹1,275.26.
+HDFC Large Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 01 Jan 2027 is ₹1,273.32.
 The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
 ...Read more
 Investment Objective
@@ -728,10 +728,10 @@ Name
 HDFC Large Cap Fund Direct IDCW
 Recently viewed
 HDFC Small Cap Fund Direct Growth
-+5.69%
++5.89%
 3Y
 HDFC Mid Cap Fund Direct Growth
-+12.51%
++12.65%
 3Y
 FAQs
 How to Invest in HDFC Large Cap Fund Direct Growth?
@@ -744,17 +744,17 @@ In order to invest, you will have to complete all the KYC formalities which are 
 Once you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your
  investment objective and risk tolerance
 What kind of returns does HDFC Large Cap Fund Direct Growth provide?
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.98% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.05% since its inception.
 How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?
 The term
 Expense Ratio
 used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
  charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 01 Jan 2027...
+The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 02 Jan 2027...
 What is the AUM of HDFC Large Cap Fund Direct Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 01 Jan 2027.
+of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 02 Jan 2027.
 How to Redeem HDFC Large Cap Fund Direct Growth?
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
  web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -767,7 +767,7 @@ Lumpsum
 investment of HDFC Large Cap Fund Direct Growth based on
  your investment objective and risk tolerance.
 What is the NAV of HDFC Large Cap Fund Direct Growth?
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,275.26 as of 31 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,273.32 as of 01 Jan 2027.
 What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?
 The
 PE ratio
@@ -943,4 +943,4 @@ SBI
 Quant
 Mirae Asset
 DSP
-Baroda BNP Par
+Ba
